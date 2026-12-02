@@ -1,0 +1,401 @@
+clean,corrupted,correct_idx,incorrect_idx,task
+Boolean expression: (11 > 33). Result:,Boolean expression: (33 > 11). Result:,3557,3007,logic
+"Using the complement rule: If P(A) = 0.25, then P(not A) = 1.0 - 0.25 = 0.","Using the complement rule: If P(A) = 0.74, then P(not A) = 1.0 - 0.74 = 0.",22,17,complement
+"Using the complement rule: If P(A) = 0.06, then P(not A) = 1.0 - 0.06 = 0.","Using the complement rule: If P(A) = 0.84, then P(not A) = 1.0 - 0.84 = 0.",24,16,complement
+Boolean expression: (20 > 64). Result:,Boolean expression: (64 > 20). Result:,3557,3007,logic
+Boolean expression: (63 > 46). Result:,Boolean expression: (46 > 63). Result:,3007,3557,logic
+"Event A has a 89% probability. Event B is the complement of A, with a 11% probability. The more likely event is Event","Event A has a 11% probability. Event B is the complement of A, with a 89% probability. The more likely event is Event",362,425,comparison
+"Using the complement rule: If P(A) = 0.03, then P(not A) = 1.0 - 0.03 = 0.","Using the complement rule: If P(A) = 0.95, then P(not A) = 1.0 - 0.95 = 0.",24,15,complement
+"Event A has a 38% probability. Event B is the complement of A, with a 62% probability. The more likely event is Event","Event A has a 62% probability. Event B is the complement of A, with a 38% probability. The more likely event is Event",425,362,comparison
+"Event A has a 7% probability. Event B is the complement of A, with a 93% probability. The more likely event is Event","Event A has a 93% probability. Event B is the complement of A, with a 7% probability. The more likely event is Event",425,362,comparison
+Boolean expression: (68 > 14). Result:,Boolean expression: (14 > 68). Result:,3007,3557,logic
+We sum the disjoint probabilities: 0.13 + 0.04 = 0.,We sum the disjoint probabilities: 0.29 + 0.69 = 0.,16,24,summation
+We sum the disjoint probabilities: 0.44 + 0.47 = 0.,We sum the disjoint probabilities: 0.53 + 0.09 = 0.,24,21,summation
+We sum the disjoint probabilities: 0.59 + 0.03 = 0.,We sum the disjoint probabilities: 0.23 + 0.69 = 0.,21,24,summation
+Boolean expression: (58 > 76). Result:,Boolean expression: (76 > 58). Result:,3557,3007,logic
+We sum the disjoint probabilities: 0.12 + 0.52 = 0.,We sum the disjoint probabilities: 0.05 + 0.74 = 0.,21,22,summation
+"Event A has a 62% probability. Event B is the complement of A, with a 38% probability. The more likely event is Event","Event A has a 38% probability. Event B is the complement of A, with a 62% probability. The more likely event is Event",362,425,comparison
+We sum the disjoint probabilities: 0.03 + 0.73 = 0.,We sum the disjoint probabilities: 0.28 + 0.07 = 0.,22,18,summation
+"Event A has a 11% probability. Event B is the complement of A, with a 89% probability. The more likely event is Event","Event A has a 89% probability. Event B is the complement of A, with a 11% probability. The more likely event is Event",425,362,comparison
+"Using the complement rule: If P(A) = 0.31, then P(not A) = 1.0 - 0.31 = 0.","Using the complement rule: If P(A) = 0.57, then P(not A) = 1.0 - 0.57 = 0.",21,19,complement
+"Event A has a 18% probability. Event B is the complement of A, with a 82% probability. The more likely event is Event","Event A has a 82% probability. Event B is the complement of A, with a 18% probability. The more likely event is Event",425,362,comparison
+Boolean expression: (84 > 20). Result:,Boolean expression: (20 > 84). Result:,3007,3557,logic
+"Using the complement rule: If P(A) = 0.54, then P(not A) = 1.0 - 0.54 = 0.","Using the complement rule: If P(A) = 0.74, then P(not A) = 1.0 - 0.74 = 0.",19,17,complement
+"Event A has a 11% probability. Event B is the complement of A, with a 89% probability. The more likely event is Event","Event A has a 89% probability. Event B is the complement of A, with a 11% probability. The more likely event is Event",425,362,comparison
+Boolean expression: (20 > 36). Result:,Boolean expression: (36 > 20). Result:,3557,3007,logic
+Boolean expression: (40 > 55). Result:,Boolean expression: (55 > 40). Result:,3557,3007,logic
+We sum the disjoint probabilities: 0.42 + 0.53 = 0.,We sum the disjoint probabilities: 0.36 + 0.46 = 0.,24,23,summation
+"Event A has a 38% probability. Event B is the complement of A, with a 62% probability. The more likely event is Event","Event A has a 62% probability. Event B is the complement of A, with a 38% probability. The more likely event is Event",425,362,comparison
+Boolean expression: (18 > 88). Result:,Boolean expression: (88 > 18). Result:,3557,3007,logic
+We sum the disjoint probabilities: 0.57 + 0.05 = 0.,We sum the disjoint probabilities: 0.05 + 0.54 = 0.,21,20,summation
+"Using the complement rule: If P(A) = 0.74, then P(not A) = 1.0 - 0.74 = 0.","Using the complement rule: If P(A) = 0.96, then P(not A) = 1.0 - 0.96 = 0.",17,15,complement
+Boolean expression: (26 > 54). Result:,Boolean expression: (54 > 26). Result:,3557,3007,logic
+"Event A has a 5% probability. Event B is the complement of A, with a 95% probability. The more likely event is Event","Event A has a 95% probability. Event B is the complement of A, with a 5% probability. The more likely event is Event",425,362,comparison
+Boolean expression: (24 > 61). Result:,Boolean expression: (61 > 24). Result:,3557,3007,logic
+"Using the complement rule: If P(A) = 0.38, then P(not A) = 1.0 - 0.38 = 0.","Using the complement rule: If P(A) = 0.06, then P(not A) = 1.0 - 0.06 = 0.",21,24,complement
+We sum the disjoint probabilities: 0.58 + 0.36 = 0.,We sum the disjoint probabilities: 0.03 + 0.73 = 0.,24,22,summation
+"Using the complement rule: If P(A) = 0.72, then P(not A) = 1.0 - 0.72 = 0.","Using the complement rule: If P(A) = 0.25, then P(not A) = 1.0 - 0.25 = 0.",17,22,complement
+We sum the disjoint probabilities: 0.59 + 0.13 = 0.,We sum the disjoint probabilities: 0.76 + 0.07 = 0.,22,23,summation
+"Using the complement rule: If P(A) = 0.15, then P(not A) = 1.0 - 0.15 = 0.","Using the complement rule: If P(A) = 0.74, then P(not A) = 1.0 - 0.74 = 0.",23,17,complement
+"Using the complement rule: If P(A) = 0.08, then P(not A) = 1.0 - 0.08 = 0.","Using the complement rule: If P(A) = 0.31, then P(not A) = 1.0 - 0.31 = 0.",24,21,complement
+"Event A has a 66% probability. Event B is the complement of A, with a 34% probability. The more likely event is Event","Event A has a 34% probability. Event B is the complement of A, with a 66% probability. The more likely event is Event",362,425,comparison
+"Using the complement rule: If P(A) = 0.22, then P(not A) = 1.0 - 0.22 = 0.","Using the complement rule: If P(A) = 0.08, then P(not A) = 1.0 - 0.08 = 0.",22,24,complement
+We sum the disjoint probabilities: 0.35 + 0.06 = 0.,We sum the disjoint probabilities: 0.47 + 0.36 = 0.,19,23,summation
+"Event A has a 61% probability. Event B is the complement of A, with a 39% probability. The more likely event is Event","Event A has a 39% probability. Event B is the complement of A, with a 61% probability. The more likely event is Event",362,425,comparison
+Boolean expression: (6 > 42). Result:,Boolean expression: (42 > 6). Result:,3557,3007,logic
+We sum the disjoint probabilities: 0.17 + 0.24 = 0.,We sum the disjoint probabilities: 0.24 + 0.69 = 0.,19,24,summation
+"Using the complement rule: If P(A) = 0.17, then P(not A) = 1.0 - 0.17 = 0.","Using the complement rule: If P(A) = 0.07, then P(not A) = 1.0 - 0.07 = 0.",23,24,complement
+"Using the complement rule: If P(A) = 0.08, then P(not A) = 1.0 - 0.08 = 0.","Using the complement rule: If P(A) = 0.17, then P(not A) = 1.0 - 0.17 = 0.",24,23,complement
+Boolean expression: (50 > 17). Result:,Boolean expression: (17 > 50). Result:,3007,3557,logic
+Boolean expression: (34 > 24). Result:,Boolean expression: (24 > 34). Result:,3007,3557,logic
+"Using the complement rule: If P(A) = 0.07, then P(not A) = 1.0 - 0.07 = 0.","Using the complement rule: If P(A) = 0.46, then P(not A) = 1.0 - 0.46 = 0.",24,20,complement
+"Using the complement rule: If P(A) = 0.08, then P(not A) = 1.0 - 0.08 = 0.","Using the complement rule: If P(A) = 0.96, then P(not A) = 1.0 - 0.96 = 0.",24,15,complement
+We sum the disjoint probabilities: 0.12 + 0.54 = 0.,We sum the disjoint probabilities: 0.37 + 0.44 = 0.,21,23,summation
+We sum the disjoint probabilities: 0.24 + 0.22 = 0.,We sum the disjoint probabilities: 0.05 + 0.23 = 0.,19,17,summation
+Boolean expression: (20 > 64). Result:,Boolean expression: (64 > 20). Result:,3557,3007,logic
+We sum the disjoint probabilities: 0.64 + 0.07 = 0.,We sum the disjoint probabilities: 0.28 + 0.04 = 0.,22,18,summation
+We sum the disjoint probabilities: 0.59 + 0.14 = 0.,We sum the disjoint probabilities: 0.59 + 0.33 = 0.,22,24,summation
+"Event A has a 23% probability. Event B is the complement of A, with a 77% probability. The more likely event is Event","Event A has a 77% probability. Event B is the complement of A, with a 23% probability. The more likely event is Event",425,362,comparison
+We sum the disjoint probabilities: 0.01 + 0.75 = 0.,We sum the disjoint probabilities: 0.03 + 0.63 = 0.,22,21,summation
+We sum the disjoint probabilities: 0.44 + 0.17 = 0.,We sum the disjoint probabilities: 0.18 + 0.79 = 0.,21,24,summation
+"Event A has a 62% probability. Event B is the complement of A, with a 38% probability. The more likely event is Event","Event A has a 38% probability. Event B is the complement of A, with a 62% probability. The more likely event is Event",362,425,comparison
+"Event A has a 39% probability. Event B is the complement of A, with a 61% probability. The more likely event is Event","Event A has a 61% probability. Event B is the complement of A, with a 39% probability. The more likely event is Event",425,362,comparison
+Boolean expression: (30 > 16). Result:,Boolean expression: (16 > 30). Result:,3007,3557,logic
+"Event A has a 62% probability. Event B is the complement of A, with a 38% probability. The more likely event is Event","Event A has a 38% probability. Event B is the complement of A, with a 62% probability. The more likely event is Event",362,425,comparison
+We sum the disjoint probabilities: 0.37 + 0.44 = 0.,We sum the disjoint probabilities: 0.63 + 0.06 = 0.,23,21,summation
+We sum the disjoint probabilities: 0.72 + 0.12 = 0.,We sum the disjoint probabilities: 0.03 + 0.94 = 0.,23,24,summation
+Boolean expression: (68 > 27). Result:,Boolean expression: (27 > 68). Result:,3007,3557,logic
+We sum the disjoint probabilities: 0.16 + 0.06 = 0.,We sum the disjoint probabilities: 0.63 + 0.02 = 0.,17,21,summation
+"Event A has a 62% probability. Event B is the complement of A, with a 38% probability. The more likely event is Event","Event A has a 38% probability. Event B is the complement of A, with a 62% probability. The more likely event is Event",362,425,comparison
+We sum the disjoint probabilities: 0.24 + 0.39 = 0.,We sum the disjoint probabilities: 0.19 + 0.58 = 0.,21,22,summation
+Boolean expression: (93 > 38). Result:,Boolean expression: (38 > 93). Result:,3007,3557,logic
+"Using the complement rule: If P(A) = 0.61, then P(not A) = 1.0 - 0.61 = 0.","Using the complement rule: If P(A) = 0.06, then P(not A) = 1.0 - 0.06 = 0.",18,24,complement
+"Using the complement rule: If P(A) = 0.72, then P(not A) = 1.0 - 0.72 = 0.","Using the complement rule: If P(A) = 0.38, then P(not A) = 1.0 - 0.38 = 0.",17,21,complement
+We sum the disjoint probabilities: 0.08 + 0.39 = 0.,We sum the disjoint probabilities: 0.33 + 0.18 = 0.,19,20,summation
+Boolean expression: (26 > 64). Result:,Boolean expression: (64 > 26). Result:,3557,3007,logic
+Boolean expression: (44 > 29). Result:,Boolean expression: (29 > 44). Result:,3007,3557,logic
+We sum the disjoint probabilities: 0.55 + 0.07 = 0.,We sum the disjoint probabilities: 0.44 + 0.31 = 0.,21,22,summation
+We sum the disjoint probabilities: 0.15 + 0.17 = 0.,We sum the disjoint probabilities: 0.77 + 0.15 = 0.,18,24,summation
+"Event A has a 29% probability. Event B is the complement of A, with a 71% probability. The more likely event is Event","Event A has a 71% probability. Event B is the complement of A, with a 29% probability. The more likely event is Event",425,362,comparison
+"Event A has a 77% probability. Event B is the complement of A, with a 23% probability. The more likely event is Event","Event A has a 23% probability. Event B is the complement of A, with a 77% probability. The more likely event is Event",362,425,comparison
+Boolean expression: (84 > 16). Result:,Boolean expression: (16 > 84). Result:,3007,3557,logic
+We sum the disjoint probabilities: 0.27 + 0.38 = 0.,We sum the disjoint probabilities: 0.03 + 0.86 = 0.,21,23,summation
+We sum the disjoint probabilities: 0.03 + 0.15 = 0.,We sum the disjoint probabilities: 0.14 + 0.13 = 0.,16,17,summation
+We sum the disjoint probabilities: 0.13 + 0.72 = 0.,We sum the disjoint probabilities: 0.23 + 0.36 = 0.,23,20,summation
+"Using the complement rule: If P(A) = 0.15, then P(not A) = 1.0 - 0.15 = 0.","Using the complement rule: If P(A) = 0.22, then P(not A) = 1.0 - 0.22 = 0.",23,22,complement
+Boolean expression: (24 > 53). Result:,Boolean expression: (53 > 24). Result:,3557,3007,logic
+We sum the disjoint probabilities: 0.04 + 0.62 = 0.,We sum the disjoint probabilities: 0.05 + 0.38 = 0.,21,19,summation
+We sum the disjoint probabilities: 0.66 + 0.32 = 0.,We sum the disjoint probabilities: 0.76 + 0.07 = 0.,24,23,summation
+We sum the disjoint probabilities: 0.42 + 0.53 = 0.,We sum the disjoint probabilities: 0.08 + 0.75 = 0.,24,23,summation
+"Using the complement rule: If P(A) = 0.54, then P(not A) = 1.0 - 0.54 = 0.","Using the complement rule: If P(A) = 0.03, then P(not A) = 1.0 - 0.03 = 0.",19,24,complement
+Boolean expression: (63 > 46). Result:,Boolean expression: (46 > 63). Result:,3007,3557,logic
+We sum the disjoint probabilities: 0.42 + 0.06 = 0.,We sum the disjoint probabilities: 0.89 + 0.05 = 0.,19,24,summation
+We sum the disjoint probabilities: 0.23 + 0.61 = 0.,We sum the disjoint probabilities: 0.17 + 0.11 = 0.,23,17,summation
+"Using the complement rule: If P(A) = 0.52, then P(not A) = 1.0 - 0.52 = 0.","Using the complement rule: If P(A) = 0.46, then P(not A) = 1.0 - 0.46 = 0.",19,20,complement
+We sum the disjoint probabilities: 0.37 + 0.35 = 0.,We sum the disjoint probabilities: 0.25 + 0.14 = 0.,22,18,summation
+"Event A has a 93% probability. Event B is the complement of A, with a 7% probability. The more likely event is Event","Event A has a 7% probability. Event B is the complement of A, with a 93% probability. The more likely event is Event",362,425,comparison
+"Using the complement rule: If P(A) = 0.54, then P(not A) = 1.0 - 0.54 = 0.","Using the complement rule: If P(A) = 0.72, then P(not A) = 1.0 - 0.72 = 0.",19,17,complement
+"Using the complement rule: If P(A) = 0.52, then P(not A) = 1.0 - 0.52 = 0.","Using the complement rule: If P(A) = 0.08, then P(not A) = 1.0 - 0.08 = 0.",19,24,complement
+"Using the complement rule: If P(A) = 0.08, then P(not A) = 1.0 - 0.08 = 0.","Using the complement rule: If P(A) = 0.84, then P(not A) = 1.0 - 0.84 = 0.",24,16,complement
+We sum the disjoint probabilities: 0.19 + 0.47 = 0.,We sum the disjoint probabilities: 0.74 + 0.25 = 0.,21,24,summation
+"Using the complement rule: If P(A) = 0.53, then P(not A) = 1.0 - 0.53 = 0.","Using the complement rule: If P(A) = 0.17, then P(not A) = 1.0 - 0.17 = 0.",19,23,complement
+Boolean expression: (55 > 15). Result:,Boolean expression: (15 > 55). Result:,3007,3557,logic
+"Event A has a 77% probability. Event B is the complement of A, with a 23% probability. The more likely event is Event","Event A has a 23% probability. Event B is the complement of A, with a 77% probability. The more likely event is Event",362,425,comparison
+We sum the disjoint probabilities: 0.16 + 0.82 = 0.,We sum the disjoint probabilities: 0.62 + 0.15 = 0.,24,22,summation
+"Using the complement rule: If P(A) = 0.61, then P(not A) = 1.0 - 0.61 = 0.","Using the complement rule: If P(A) = 0.95, then P(not A) = 1.0 - 0.95 = 0.",18,15,complement
+"Using the complement rule: If P(A) = 0.31, then P(not A) = 1.0 - 0.31 = 0.","Using the complement rule: If P(A) = 0.52, then P(not A) = 1.0 - 0.52 = 0.",21,19,complement
+"Using the complement rule: If P(A) = 0.31, then P(not A) = 1.0 - 0.31 = 0.","Using the complement rule: If P(A) = 0.52, then P(not A) = 1.0 - 0.52 = 0.",21,19,complement
+"Using the complement rule: If P(A) = 0.08, then P(not A) = 1.0 - 0.08 = 0.","Using the complement rule: If P(A) = 0.96, then P(not A) = 1.0 - 0.96 = 0.",24,15,complement
+Boolean expression: (57 > 36). Result:,Boolean expression: (36 > 57). Result:,3007,3557,logic
+Boolean expression: (86 > 43). Result:,Boolean expression: (43 > 86). Result:,3007,3557,logic
+Boolean expression: (63 > 84). Result:,Boolean expression: (84 > 63). Result:,3557,3007,logic
+"Event A has a 34% probability. Event B is the complement of A, with a 66% probability. The more likely event is Event","Event A has a 66% probability. Event B is the complement of A, with a 34% probability. The more likely event is Event",425,362,comparison
+Boolean expression: (53 > 19). Result:,Boolean expression: (19 > 53). Result:,3007,3557,logic
+"Event A has a 7% probability. Event B is the complement of A, with a 93% probability. The more likely event is Event","Event A has a 93% probability. Event B is the complement of A, with a 7% probability. The more likely event is Event",425,362,comparison
+We sum the disjoint probabilities: 0.36 + 0.17 = 0.,We sum the disjoint probabilities: 0.32 + 0.55 = 0.,20,23,summation
+We sum the disjoint probabilities: 0.15 + 0.77 = 0.,We sum the disjoint probabilities: 0.09 + 0.54 = 0.,24,21,summation
+"Event A has a 62% probability. Event B is the complement of A, with a 38% probability. The more likely event is Event","Event A has a 38% probability. Event B is the complement of A, with a 62% probability. The more likely event is Event",362,425,comparison
+"Using the complement rule: If P(A) = 0.17, then P(not A) = 1.0 - 0.17 = 0.","Using the complement rule: If P(A) = 0.72, then P(not A) = 1.0 - 0.72 = 0.",23,17,complement
+We sum the disjoint probabilities: 0.47 + 0.44 = 0.,We sum the disjoint probabilities: 0.63 + 0.06 = 0.,24,21,summation
+"Using the complement rule: If P(A) = 0.84, then P(not A) = 1.0 - 0.84 = 0.","Using the complement rule: If P(A) = 0.25, then P(not A) = 1.0 - 0.25 = 0.",16,22,complement
+"Event A has a 66% probability. Event B is the complement of A, with a 34% probability. The more likely event is Event","Event A has a 34% probability. Event B is the complement of A, with a 66% probability. The more likely event is Event",362,425,comparison
+We sum the disjoint probabilities: 0.09 + 0.79 = 0.,We sum the disjoint probabilities: 0.62 + 0.16 = 0.,23,22,summation
+Boolean expression: (52 > 12). Result:,Boolean expression: (12 > 52). Result:,3007,3557,logic
+Boolean expression: (62 > 13). Result:,Boolean expression: (13 > 62). Result:,3007,3557,logic
+"Using the complement rule: If P(A) = 0.18, then P(not A) = 1.0 - 0.18 = 0.","Using the complement rule: If P(A) = 0.52, then P(not A) = 1.0 - 0.52 = 0.",23,19,complement
+"Event A has a 7% probability. Event B is the complement of A, with a 93% probability. The more likely event is Event","Event A has a 93% probability. Event B is the complement of A, with a 7% probability. The more likely event is Event",425,362,comparison
+Boolean expression: (30 > 5). Result:,Boolean expression: (5 > 30). Result:,3007,3557,logic
+"Using the complement rule: If P(A) = 0.18, then P(not A) = 1.0 - 0.18 = 0.","Using the complement rule: If P(A) = 0.61, then P(not A) = 1.0 - 0.61 = 0.",23,18,complement
+"Event A has a 61% probability. Event B is the complement of A, with a 39% probability. The more likely event is Event","Event A has a 39% probability. Event B is the complement of A, with a 61% probability. The more likely event is Event",362,425,comparison
+"Using the complement rule: If P(A) = 0.53, then P(not A) = 1.0 - 0.53 = 0.","Using the complement rule: If P(A) = 0.95, then P(not A) = 1.0 - 0.95 = 0.",19,15,complement
+Boolean expression: (38 > 93). Result:,Boolean expression: (93 > 38). Result:,3557,3007,logic
+"Event A has a 29% probability. Event B is the complement of A, with a 71% probability. The more likely event is Event","Event A has a 71% probability. Event B is the complement of A, with a 29% probability. The more likely event is Event",425,362,comparison
+Boolean expression: (77 > 92). Result:,Boolean expression: (92 > 77). Result:,3557,3007,logic
+"Using the complement rule: If P(A) = 0.18, then P(not A) = 1.0 - 0.18 = 0.","Using the complement rule: If P(A) = 0.57, then P(not A) = 1.0 - 0.57 = 0.",23,19,complement
+Boolean expression: (46 > 35). Result:,Boolean expression: (35 > 46). Result:,3007,3557,logic
+Boolean expression: (63 > 45). Result:,Boolean expression: (45 > 63). Result:,3007,3557,logic
+"Using the complement rule: If P(A) = 0.52, then P(not A) = 1.0 - 0.52 = 0.","Using the complement rule: If P(A) = 0.18, then P(not A) = 1.0 - 0.18 = 0.",19,23,complement
+"Event A has a 18% probability. Event B is the complement of A, with a 82% probability. The more likely event is Event","Event A has a 82% probability. Event B is the complement of A, with a 18% probability. The more likely event is Event",425,362,comparison
+Boolean expression: (50 > 84). Result:,Boolean expression: (84 > 50). Result:,3557,3007,logic
+"Using the complement rule: If P(A) = 0.31, then P(not A) = 1.0 - 0.31 = 0.","Using the complement rule: If P(A) = 0.52, then P(not A) = 1.0 - 0.52 = 0.",21,19,complement
+"Using the complement rule: If P(A) = 0.38, then P(not A) = 1.0 - 0.38 = 0.","Using the complement rule: If P(A) = 0.96, then P(not A) = 1.0 - 0.96 = 0.",21,15,complement
+Boolean expression: (39 > 20). Result:,Boolean expression: (20 > 39). Result:,3007,3557,logic
+Boolean expression: (44 > 80). Result:,Boolean expression: (80 > 44). Result:,3557,3007,logic
+We sum the disjoint probabilities: 0.19 + 0.65 = 0.,We sum the disjoint probabilities: 0.03 + 0.13 = 0.,23,16,summation
+We sum the disjoint probabilities: 0.62 + 0.16 = 0.,We sum the disjoint probabilities: 0.36 + 0.16 = 0.,22,20,summation
+We sum the disjoint probabilities: 0.55 + 0.39 = 0.,We sum the disjoint probabilities: 0.01 + 0.82 = 0.,24,23,summation
+Boolean expression: (85 > 36). Result:,Boolean expression: (36 > 85). Result:,3007,3557,logic
+"Using the complement rule: If P(A) = 0.74, then P(not A) = 1.0 - 0.74 = 0.","Using the complement rule: If P(A) = 0.84, then P(not A) = 1.0 - 0.84 = 0.",17,16,complement
+We sum the disjoint probabilities: 0.12 + 0.86 = 0.,We sum the disjoint probabilities: 0.43 + 0.11 = 0.,24,20,summation
+We sum the disjoint probabilities: 0.06 + 0.66 = 0.,We sum the disjoint probabilities: 0.52 + 0.29 = 0.,22,23,summation
+"Using the complement rule: If P(A) = 0.03, then P(not A) = 1.0 - 0.03 = 0.","Using the complement rule: If P(A) = 0.72, then P(not A) = 1.0 - 0.72 = 0.",24,17,complement
+We sum the disjoint probabilities: 0.36 + 0.26 = 0.,We sum the disjoint probabilities: 0.02 + 0.84 = 0.,21,23,summation
+"Event A has a 34% probability. Event B is the complement of A, with a 66% probability. The more likely event is Event","Event A has a 66% probability. Event B is the complement of A, with a 34% probability. The more likely event is Event",425,362,comparison
+"Event A has a 95% probability. Event B is the complement of A, with a 5% probability. The more likely event is Event","Event A has a 5% probability. Event B is the complement of A, with a 95% probability. The more likely event is Event",362,425,comparison
+We sum the disjoint probabilities: 0.46 + 0.19 = 0.,We sum the disjoint probabilities: 0.42 + 0.13 = 0.,21,20,summation
+Boolean expression: (93 > 45). Result:,Boolean expression: (45 > 93). Result:,3007,3557,logic
+"Event A has a 38% probability. Event B is the complement of A, with a 62% probability. The more likely event is Event","Event A has a 62% probability. Event B is the complement of A, with a 38% probability. The more likely event is Event",425,362,comparison
+We sum the disjoint probabilities: 0.12 + 0.13 = 0.,We sum the disjoint probabilities: 0.32 + 0.66 = 0.,17,24,summation
+We sum the disjoint probabilities: 0.32 + 0.52 = 0.,We sum the disjoint probabilities: 0.44 + 0.47 = 0.,23,24,summation
+"Using the complement rule: If P(A) = 0.96, then P(not A) = 1.0 - 0.96 = 0.","Using the complement rule: If P(A) = 0.08, then P(not A) = 1.0 - 0.08 = 0.",15,24,complement
+We sum the disjoint probabilities: 0.53 + 0.38 = 0.,We sum the disjoint probabilities: 0.23 + 0.23 = 0.,24,19,summation
+Boolean expression: (77 > 17). Result:,Boolean expression: (17 > 77). Result:,3007,3557,logic
+"Using the complement rule: If P(A) = 0.18, then P(not A) = 1.0 - 0.18 = 0.","Using the complement rule: If P(A) = 0.08, then P(not A) = 1.0 - 0.08 = 0.",23,24,complement
+"Using the complement rule: If P(A) = 0.52, then P(not A) = 1.0 - 0.52 = 0.","Using the complement rule: If P(A) = 0.31, then P(not A) = 1.0 - 0.31 = 0.",19,21,complement
+We sum the disjoint probabilities: 0.27 + 0.27 = 0.,We sum the disjoint probabilities: 0.29 + 0.17 = 0.,20,19,summation
+Boolean expression: (31 > 65). Result:,Boolean expression: (65 > 31). Result:,3557,3007,logic
+We sum the disjoint probabilities: 0.86 + 0.03 = 0.,We sum the disjoint probabilities: 0.59 + 0.12 = 0.,23,22,summation
+"Event A has a 34% probability. Event B is the complement of A, with a 66% probability. The more likely event is Event","Event A has a 66% probability. Event B is the complement of A, with a 34% probability. The more likely event is Event",425,362,comparison
+"Event A has a 77% probability. Event B is the complement of A, with a 23% probability. The more likely event is Event","Event A has a 23% probability. Event B is the complement of A, with a 77% probability. The more likely event is Event",362,425,comparison
+We sum the disjoint probabilities: 0.77 + 0.15 = 0.,We sum the disjoint probabilities: 0.21 + 0.08 = 0.,24,17,summation
+"Event A has a 77% probability. Event B is the complement of A, with a 23% probability. The more likely event is Event","Event A has a 23% probability. Event B is the complement of A, with a 77% probability. The more likely event is Event",362,425,comparison
+We sum the disjoint probabilities: 0.21 + 0.08 = 0.,We sum the disjoint probabilities: 0.25 + 0.21 = 0.,17,19,summation
+"Event A has a 61% probability. Event B is the complement of A, with a 39% probability. The more likely event is Event","Event A has a 39% probability. Event B is the complement of A, with a 61% probability. The more likely event is Event",362,425,comparison
+"Event A has a 18% probability. Event B is the complement of A, with a 82% probability. The more likely event is Event","Event A has a 82% probability. Event B is the complement of A, with a 18% probability. The more likely event is Event",425,362,comparison
+"Event A has a 18% probability. Event B is the complement of A, with a 82% probability. The more likely event is Event","Event A has a 82% probability. Event B is the complement of A, with a 18% probability. The more likely event is Event",425,362,comparison
+We sum the disjoint probabilities: 0.32 + 0.22 = 0.,We sum the disjoint probabilities: 0.55 + 0.18 = 0.,20,22,summation
+Boolean expression: (47 > 8). Result:,Boolean expression: (8 > 47). Result:,3007,3557,logic
+We sum the disjoint probabilities: 0.08 + 0.68 = 0.,We sum the disjoint probabilities: 0.46 + 0.19 = 0.,22,21,summation
+Boolean expression: (59 > 11). Result:,Boolean expression: (11 > 59). Result:,3007,3557,logic
+"Event A has a 11% probability. Event B is the complement of A, with a 89% probability. The more likely event is Event","Event A has a 89% probability. Event B is the complement of A, with a 11% probability. The more likely event is Event",425,362,comparison
+"Event A has a 34% probability. Event B is the complement of A, with a 66% probability. The more likely event is Event","Event A has a 66% probability. Event B is the complement of A, with a 34% probability. The more likely event is Event",425,362,comparison
+"Event A has a 77% probability. Event B is the complement of A, with a 23% probability. The more likely event is Event","Event A has a 23% probability. Event B is the complement of A, with a 77% probability. The more likely event is Event",362,425,comparison
+"Using the complement rule: If P(A) = 0.84, then P(not A) = 1.0 - 0.84 = 0.","Using the complement rule: If P(A) = 0.72, then P(not A) = 1.0 - 0.72 = 0.",16,17,complement
+We sum the disjoint probabilities: 0.51 + 0.35 = 0.,We sum the disjoint probabilities: 0.15 + 0.38 = 0.,23,20,summation
+We sum the disjoint probabilities: 0.35 + 0.16 = 0.,We sum the disjoint probabilities: 0.06 + 0.16 = 0.,20,17,summation
+"Using the complement rule: If P(A) = 0.95, then P(not A) = 1.0 - 0.95 = 0.","Using the complement rule: If P(A) = 0.57, then P(not A) = 1.0 - 0.57 = 0.",15,19,complement
+Boolean expression: (39 > 89). Result:,Boolean expression: (89 > 39). Result:,3557,3007,logic
+We sum the disjoint probabilities: 0.56 + 0.09 = 0.,We sum the disjoint probabilities: 0.56 + 0.15 = 0.,21,22,summation
+We sum the disjoint probabilities: 0.02 + 0.45 = 0.,We sum the disjoint probabilities: 0.01 + 0.97 = 0.,19,24,summation
+"Event A has a 7% probability. Event B is the complement of A, with a 93% probability. The more likely event is Event","Event A has a 93% probability. Event B is the complement of A, with a 7% probability. The more likely event is Event",425,362,comparison
+Boolean expression: (95 > 19). Result:,Boolean expression: (19 > 95). Result:,3007,3557,logic
+Boolean expression: (67 > 90). Result:,Boolean expression: (90 > 67). Result:,3557,3007,logic
+Boolean expression: (17 > 29). Result:,Boolean expression: (29 > 17). Result:,3557,3007,logic
+"Using the complement rule: If P(A) = 0.18, then P(not A) = 1.0 - 0.18 = 0.","Using the complement rule: If P(A) = 0.53, then P(not A) = 1.0 - 0.53 = 0.",23,19,complement
+Boolean expression: (49 > 78). Result:,Boolean expression: (78 > 49). Result:,3557,3007,logic
+We sum the disjoint probabilities: 0.75 + 0.08 = 0.,We sum the disjoint probabilities: 0.65 + 0.08 = 0.,23,22,summation
+Boolean expression: (79 > 68). Result:,Boolean expression: (68 > 79). Result:,3007,3557,logic
+"Event A has a 5% probability. Event B is the complement of A, with a 95% probability. The more likely event is Event","Event A has a 95% probability. Event B is the complement of A, with a 5% probability. The more likely event is Event",425,362,comparison
+"Using the complement rule: If P(A) = 0.54, then P(not A) = 1.0 - 0.54 = 0.","Using the complement rule: If P(A) = 0.46, then P(not A) = 1.0 - 0.46 = 0.",19,20,complement
+"Using the complement rule: If P(A) = 0.52, then P(not A) = 1.0 - 0.52 = 0.","Using the complement rule: If P(A) = 0.06, then P(not A) = 1.0 - 0.06 = 0.",19,24,complement
+Boolean expression: (48 > 74). Result:,Boolean expression: (74 > 48). Result:,3557,3007,logic
+Boolean expression: (86 > 34). Result:,Boolean expression: (34 > 86). Result:,3007,3557,logic
+"Event A has a 62% probability. Event B is the complement of A, with a 38% probability. The more likely event is Event","Event A has a 38% probability. Event B is the complement of A, with a 62% probability. The more likely event is Event",362,425,comparison
+Boolean expression: (34 > 7). Result:,Boolean expression: (7 > 34). Result:,3007,3557,logic
+Boolean expression: (53 > 19). Result:,Boolean expression: (19 > 53). Result:,3007,3557,logic
+Boolean expression: (28 > 69). Result:,Boolean expression: (69 > 28). Result:,3557,3007,logic
+"Using the complement rule: If P(A) = 0.53, then P(not A) = 1.0 - 0.53 = 0.","Using the complement rule: If P(A) = 0.96, then P(not A) = 1.0 - 0.96 = 0.",19,15,complement
+"Using the complement rule: If P(A) = 0.18, then P(not A) = 1.0 - 0.18 = 0.","Using the complement rule: If P(A) = 0.08, then P(not A) = 1.0 - 0.08 = 0.",23,24,complement
+We sum the disjoint probabilities: 0.74 + 0.25 = 0.,We sum the disjoint probabilities: 0.54 + 0.23 = 0.,24,22,summation
+We sum the disjoint probabilities: 0.25 + 0.27 = 0.,We sum the disjoint probabilities: 0.06 + 0.35 = 0.,20,19,summation
+Boolean expression: (78 > 35). Result:,Boolean expression: (35 > 78). Result:,3007,3557,logic
+Boolean expression: (36 > 10). Result:,Boolean expression: (10 > 36). Result:,3007,3557,logic
+"Using the complement rule: If P(A) = 0.07, then P(not A) = 1.0 - 0.07 = 0.","Using the complement rule: If P(A) = 0.84, then P(not A) = 1.0 - 0.84 = 0.",24,16,complement
+Boolean expression: (33 > 13). Result:,Boolean expression: (13 > 33). Result:,3007,3557,logic
+Boolean expression: (85 > 41). Result:,Boolean expression: (41 > 85). Result:,3007,3557,logic
+"Event A has a 34% probability. Event B is the complement of A, with a 66% probability. The more likely event is Event","Event A has a 66% probability. Event B is the complement of A, with a 34% probability. The more likely event is Event",425,362,comparison
+"Using the complement rule: If P(A) = 0.72, then P(not A) = 1.0 - 0.72 = 0.","Using the complement rule: If P(A) = 0.03, then P(not A) = 1.0 - 0.03 = 0.",17,24,complement
+"Using the complement rule: If P(A) = 0.46, then P(not A) = 1.0 - 0.46 = 0.","Using the complement rule: If P(A) = 0.95, then P(not A) = 1.0 - 0.95 = 0.",20,15,complement
+"Event A has a 71% probability. Event B is the complement of A, with a 29% probability. The more likely event is Event","Event A has a 29% probability. Event B is the complement of A, with a 71% probability. The more likely event is Event",362,425,comparison
+"Event A has a 18% probability. Event B is the complement of A, with a 82% probability. The more likely event is Event","Event A has a 82% probability. Event B is the complement of A, with a 18% probability. The more likely event is Event",425,362,comparison
+Boolean expression: (85 > 51). Result:,Boolean expression: (51 > 85). Result:,3007,3557,logic
+"Using the complement rule: If P(A) = 0.72, then P(not A) = 1.0 - 0.72 = 0.","Using the complement rule: If P(A) = 0.96, then P(not A) = 1.0 - 0.96 = 0.",17,15,complement
+We sum the disjoint probabilities: 0.31 + 0.33 = 0.,We sum the disjoint probabilities: 0.36 + 0.11 = 0.,21,19,summation
+Boolean expression: (77 > 18). Result:,Boolean expression: (18 > 77). Result:,3007,3557,logic
+Boolean expression: (85 > 52). Result:,Boolean expression: (52 > 85). Result:,3007,3557,logic
+"Using the complement rule: If P(A) = 0.07, then P(not A) = 1.0 - 0.07 = 0.","Using the complement rule: If P(A) = 0.22, then P(not A) = 1.0 - 0.22 = 0.",24,22,complement
+"Using the complement rule: If P(A) = 0.03, then P(not A) = 1.0 - 0.03 = 0.","Using the complement rule: If P(A) = 0.22, then P(not A) = 1.0 - 0.22 = 0.",24,22,complement
+Boolean expression: (73 > 26). Result:,Boolean expression: (26 > 73). Result:,3007,3557,logic
+We sum the disjoint probabilities: 0.17 + 0.14 = 0.,We sum the disjoint probabilities: 0.21 + 0.56 = 0.,18,22,summation
+"Event A has a 62% probability. Event B is the complement of A, with a 38% probability. The more likely event is Event","Event A has a 38% probability. Event B is the complement of A, with a 62% probability. The more likely event is Event",362,425,comparison
+Boolean expression: (41 > 63). Result:,Boolean expression: (63 > 41). Result:,3557,3007,logic
+"Using the complement rule: If P(A) = 0.95, then P(not A) = 1.0 - 0.95 = 0.","Using the complement rule: If P(A) = 0.08, then P(not A) = 1.0 - 0.08 = 0.",15,24,complement
+We sum the disjoint probabilities: 0.12 + 0.49 = 0.,We sum the disjoint probabilities: 0.36 + 0.23 = 0.,21,20,summation
+"Using the complement rule: If P(A) = 0.08, then P(not A) = 1.0 - 0.08 = 0.","Using the complement rule: If P(A) = 0.25, then P(not A) = 1.0 - 0.25 = 0.",24,22,complement
+"Event A has a 11% probability. Event B is the complement of A, with a 89% probability. The more likely event is Event","Event A has a 89% probability. Event B is the complement of A, with a 11% probability. The more likely event is Event",425,362,comparison
+"Event A has a 93% probability. Event B is the complement of A, with a 7% probability. The more likely event is Event","Event A has a 7% probability. Event B is the complement of A, with a 93% probability. The more likely event is Event",362,425,comparison
+Boolean expression: (42 > 8). Result:,Boolean expression: (8 > 42). Result:,3007,3557,logic
+We sum the disjoint probabilities: 0.07 + 0.28 = 0.,We sum the disjoint probabilities: 0.05 + 0.89 = 0.,18,24,summation
+We sum the disjoint probabilities: 0.21 + 0.06 = 0.,We sum the disjoint probabilities: 0.83 + 0.14 = 0.,17,24,summation
+"Using the complement rule: If P(A) = 0.52, then P(not A) = 1.0 - 0.52 = 0.","Using the complement rule: If P(A) = 0.72, then P(not A) = 1.0 - 0.72 = 0.",19,17,complement
+Boolean expression: (81 > 43). Result:,Boolean expression: (43 > 81). Result:,3007,3557,logic
+"Event A has a 62% probability. Event B is the complement of A, with a 38% probability. The more likely event is Event","Event A has a 38% probability. Event B is the complement of A, with a 62% probability. The more likely event is Event",362,425,comparison
+"Event A has a 62% probability. Event B is the complement of A, with a 38% probability. The more likely event is Event","Event A has a 38% probability. Event B is the complement of A, with a 62% probability. The more likely event is Event",362,425,comparison
+Boolean expression: (68 > 6). Result:,Boolean expression: (6 > 68). Result:,3007,3557,logic
+"Using the complement rule: If P(A) = 0.74, then P(not A) = 1.0 - 0.74 = 0.","Using the complement rule: If P(A) = 0.18, then P(not A) = 1.0 - 0.18 = 0.",17,23,complement
+We sum the disjoint probabilities: 0.52 + 0.06 = 0.,We sum the disjoint probabilities: 0.54 + 0.41 = 0.,20,24,summation
+"Using the complement rule: If P(A) = 0.57, then P(not A) = 1.0 - 0.57 = 0.","Using the complement rule: If P(A) = 0.03, then P(not A) = 1.0 - 0.03 = 0.",19,24,complement
+We sum the disjoint probabilities: 0.07 + 0.34 = 0.,We sum the disjoint probabilities: 0.02 + 0.76 = 0.,19,22,summation
+"Using the complement rule: If P(A) = 0.25, then P(not A) = 1.0 - 0.25 = 0.","Using the complement rule: If P(A) = 0.72, then P(not A) = 1.0 - 0.72 = 0.",22,17,complement
+"Using the complement rule: If P(A) = 0.57, then P(not A) = 1.0 - 0.57 = 0.","Using the complement rule: If P(A) = 0.46, then P(not A) = 1.0 - 0.46 = 0.",19,20,complement
+"Event A has a 61% probability. Event B is the complement of A, with a 39% probability. The more likely event is Event","Event A has a 39% probability. Event B is the complement of A, with a 61% probability. The more likely event is Event",362,425,comparison
+"Event A has a 34% probability. Event B is the complement of A, with a 66% probability. The more likely event is Event","Event A has a 66% probability. Event B is the complement of A, with a 34% probability. The more likely event is Event",425,362,comparison
+We sum the disjoint probabilities: 0.46 + 0.06 = 0.,We sum the disjoint probabilities: 0.35 + 0.37 = 0.,20,22,summation
+"Using the complement rule: If P(A) = 0.18, then P(not A) = 1.0 - 0.18 = 0.","Using the complement rule: If P(A) = 0.84, then P(not A) = 1.0 - 0.84 = 0.",23,16,complement
+"Event A has a 5% probability. Event B is the complement of A, with a 95% probability. The more likely event is Event","Event A has a 95% probability. Event B is the complement of A, with a 5% probability. The more likely event is Event",425,362,comparison
+"Event A has a 82% probability. Event B is the complement of A, with a 18% probability. The more likely event is Event","Event A has a 18% probability. Event B is the complement of A, with a 82% probability. The more likely event is Event",362,425,comparison
+Boolean expression: (19 > 76). Result:,Boolean expression: (76 > 19). Result:,3557,3007,logic
+"Event A has a 61% probability. Event B is the complement of A, with a 39% probability. The more likely event is Event","Event A has a 39% probability. Event B is the complement of A, with a 61% probability. The more likely event is Event",362,425,comparison
+"Using the complement rule: If P(A) = 0.52, then P(not A) = 1.0 - 0.52 = 0.","Using the complement rule: If P(A) = 0.74, then P(not A) = 1.0 - 0.74 = 0.",19,17,complement
+"Using the complement rule: If P(A) = 0.03, then P(not A) = 1.0 - 0.03 = 0.","Using the complement rule: If P(A) = 0.61, then P(not A) = 1.0 - 0.61 = 0.",24,18,complement
+We sum the disjoint probabilities: 0.63 + 0.15 = 0.,We sum the disjoint probabilities: 0.63 + 0.02 = 0.,22,21,summation
+"Event A has a 93% probability. Event B is the complement of A, with a 7% probability. The more likely event is Event","Event A has a 7% probability. Event B is the complement of A, with a 93% probability. The more likely event is Event",362,425,comparison
+Boolean expression: (72 > 33). Result:,Boolean expression: (33 > 72). Result:,3007,3557,logic
+We sum the disjoint probabilities: 0.02 + 0.19 = 0.,We sum the disjoint probabilities: 0.35 + 0.06 = 0.,17,19,summation
+"Event A has a 7% probability. Event B is the complement of A, with a 93% probability. The more likely event is Event","Event A has a 93% probability. Event B is the complement of A, with a 7% probability. The more likely event is Event",425,362,comparison
+"Using the complement rule: If P(A) = 0.07, then P(not A) = 1.0 - 0.07 = 0.","Using the complement rule: If P(A) = 0.17, then P(not A) = 1.0 - 0.17 = 0.",24,23,complement
+We sum the disjoint probabilities: 0.65 + 0.01 = 0.,We sum the disjoint probabilities: 0.37 + 0.12 = 0.,21,19,summation
+We sum the disjoint probabilities: 0.71 + 0.05 = 0.,We sum the disjoint probabilities: 0.47 + 0.47 = 0.,22,24,summation
+"Using the complement rule: If P(A) = 0.61, then P(not A) = 1.0 - 0.61 = 0.","Using the complement rule: If P(A) = 0.08, then P(not A) = 1.0 - 0.08 = 0.",18,24,complement
+"Event A has a 61% probability. Event B is the complement of A, with a 39% probability. The more likely event is Event","Event A has a 39% probability. Event B is the complement of A, with a 61% probability. The more likely event is Event",362,425,comparison
+"Event A has a 23% probability. Event B is the complement of A, with a 77% probability. The more likely event is Event","Event A has a 77% probability. Event B is the complement of A, with a 23% probability. The more likely event is Event",425,362,comparison
+Boolean expression: (53 > 24). Result:,Boolean expression: (24 > 53). Result:,3007,3557,logic
+"Event A has a 18% probability. Event B is the complement of A, with a 82% probability. The more likely event is Event","Event A has a 82% probability. Event B is the complement of A, with a 18% probability. The more likely event is Event",425,362,comparison
+"Event A has a 7% probability. Event B is the complement of A, with a 93% probability. The more likely event is Event","Event A has a 93% probability. Event B is the complement of A, with a 7% probability. The more likely event is Event",425,362,comparison
+Boolean expression: (72 > 35). Result:,Boolean expression: (35 > 72). Result:,3007,3557,logic
+"Event A has a 23% probability. Event B is the complement of A, with a 77% probability. The more likely event is Event","Event A has a 77% probability. Event B is the complement of A, with a 23% probability. The more likely event is Event",425,362,comparison
+"Event A has a 18% probability. Event B is the complement of A, with a 82% probability. The more likely event is Event","Event A has a 82% probability. Event B is the complement of A, with a 18% probability. The more likely event is Event",425,362,comparison
+"Using the complement rule: If P(A) = 0.38, then P(not A) = 1.0 - 0.38 = 0.","Using the complement rule: If P(A) = 0.84, then P(not A) = 1.0 - 0.84 = 0.",21,16,complement
+"Event A has a 5% probability. Event B is the complement of A, with a 95% probability. The more likely event is Event","Event A has a 95% probability. Event B is the complement of A, with a 5% probability. The more likely event is Event",425,362,comparison
+We sum the disjoint probabilities: 0.36 + 0.17 = 0.,We sum the disjoint probabilities: 0.16 + 0.53 = 0.,20,21,summation
+Boolean expression: (83 > 95). Result:,Boolean expression: (95 > 83). Result:,3557,3007,logic
+We sum the disjoint probabilities: 0.17 + 0.35 = 0.,We sum the disjoint probabilities: 0.24 + 0.17 = 0.,20,19,summation
+Boolean expression: (39 > 67). Result:,Boolean expression: (67 > 39). Result:,3557,3007,logic
+We sum the disjoint probabilities: 0.78 + 0.21 = 0.,We sum the disjoint probabilities: 0.45 + 0.26 = 0.,24,22,summation
+Boolean expression: (22 > 37). Result:,Boolean expression: (37 > 22). Result:,3557,3007,logic
+Boolean expression: (51 > 37). Result:,Boolean expression: (37 > 51). Result:,3007,3557,logic
+"Using the complement rule: If P(A) = 0.08, then P(not A) = 1.0 - 0.08 = 0.","Using the complement rule: If P(A) = 0.53, then P(not A) = 1.0 - 0.53 = 0.",24,19,complement
+"Event A has a 34% probability. Event B is the complement of A, with a 66% probability. The more likely event is Event","Event A has a 66% probability. Event B is the complement of A, with a 34% probability. The more likely event is Event",425,362,comparison
+"Event A has a 7% probability. Event B is the complement of A, with a 93% probability. The more likely event is Event","Event A has a 93% probability. Event B is the complement of A, with a 7% probability. The more likely event is Event",425,362,comparison
+"Using the complement rule: If P(A) = 0.07, then P(not A) = 1.0 - 0.07 = 0.","Using the complement rule: If P(A) = 0.61, then P(not A) = 1.0 - 0.61 = 0.",24,18,complement
+Boolean expression: (74 > 34). Result:,Boolean expression: (34 > 74). Result:,3007,3557,logic
+Boolean expression: (29 > 47). Result:,Boolean expression: (47 > 29). Result:,3557,3007,logic
+"Event A has a 23% probability. Event B is the complement of A, with a 77% probability. The more likely event is Event","Event A has a 77% probability. Event B is the complement of A, with a 23% probability. The more likely event is Event",425,362,comparison
+"Using the complement rule: If P(A) = 0.31, then P(not A) = 1.0 - 0.31 = 0.","Using the complement rule: If P(A) = 0.57, then P(not A) = 1.0 - 0.57 = 0.",21,19,complement
+"Event A has a 82% probability. Event B is the complement of A, with a 18% probability. The more likely event is Event","Event A has a 18% probability. Event B is the complement of A, with a 82% probability. The more likely event is Event",362,425,comparison
+"Using the complement rule: If P(A) = 0.31, then P(not A) = 1.0 - 0.31 = 0.","Using the complement rule: If P(A) = 0.95, then P(not A) = 1.0 - 0.95 = 0.",21,15,complement
+"Using the complement rule: If P(A) = 0.08, then P(not A) = 1.0 - 0.08 = 0.","Using the complement rule: If P(A) = 0.38, then P(not A) = 1.0 - 0.38 = 0.",24,21,complement
+"Using the complement rule: If P(A) = 0.25, then P(not A) = 1.0 - 0.25 = 0.","Using the complement rule: If P(A) = 0.03, then P(not A) = 1.0 - 0.03 = 0.",22,24,complement
+"Event A has a 23% probability. Event B is the complement of A, with a 77% probability. The more likely event is Event","Event A has a 77% probability. Event B is the complement of A, with a 23% probability. The more likely event is Event",425,362,comparison
+Boolean expression: (11 > 50). Result:,Boolean expression: (50 > 11). Result:,3557,3007,logic
+We sum the disjoint probabilities: 0.69 + 0.16 = 0.,We sum the disjoint probabilities: 0.66 + 0.06 = 0.,23,22,summation
+Boolean expression: (29 > 47). Result:,Boolean expression: (47 > 29). Result:,3557,3007,logic
+"Using the complement rule: If P(A) = 0.74, then P(not A) = 1.0 - 0.74 = 0.","Using the complement rule: If P(A) = 0.54, then P(not A) = 1.0 - 0.54 = 0.",17,19,complement
+"Event A has a 66% probability. Event B is the complement of A, with a 34% probability. The more likely event is Event","Event A has a 34% probability. Event B is the complement of A, with a 66% probability. The more likely event is Event",362,425,comparison
+Boolean expression: (34 > 80). Result:,Boolean expression: (80 > 34). Result:,3557,3007,logic
+We sum the disjoint probabilities: 0.06 + 0.37 = 0.,We sum the disjoint probabilities: 0.73 + 0.01 = 0.,19,22,summation
+We sum the disjoint probabilities: 0.75 + 0.01 = 0.,We sum the disjoint probabilities: 0.07 + 0.37 = 0.,22,19,summation
+"Event A has a 38% probability. Event B is the complement of A, with a 62% probability. The more likely event is Event","Event A has a 62% probability. Event B is the complement of A, with a 38% probability. The more likely event is Event",425,362,comparison
+We sum the disjoint probabilities: 0.37 + 0.07 = 0.,We sum the disjoint probabilities: 0.15 + 0.12 = 0.,19,17,summation
+"Using the complement rule: If P(A) = 0.25, then P(not A) = 1.0 - 0.25 = 0.","Using the complement rule: If P(A) = 0.54, then P(not A) = 1.0 - 0.54 = 0.",22,19,complement
+"Event A has a 7% probability. Event B is the complement of A, with a 93% probability. The more likely event is Event","Event A has a 93% probability. Event B is the complement of A, with a 7% probability. The more likely event is Event",425,362,comparison
+Boolean expression: (27 > 57). Result:,Boolean expression: (57 > 27). Result:,3557,3007,logic
+"Event A has a 5% probability. Event B is the complement of A, with a 95% probability. The more likely event is Event","Event A has a 95% probability. Event B is the complement of A, with a 5% probability. The more likely event is Event",425,362,comparison
+"Event A has a 29% probability. Event B is the complement of A, with a 71% probability. The more likely event is Event","Event A has a 71% probability. Event B is the complement of A, with a 29% probability. The more likely event is Event",425,362,comparison
+We sum the disjoint probabilities: 0.08 + 0.89 = 0.,We sum the disjoint probabilities: 0.11 + 0.35 = 0.,24,19,summation
+"Event A has a 71% probability. Event B is the complement of A, with a 29% probability. The more likely event is Event","Event A has a 29% probability. Event B is the complement of A, with a 71% probability. The more likely event is Event",362,425,comparison
+"Event A has a 7% probability. Event B is the complement of A, with a 93% probability. The more likely event is Event","Event A has a 93% probability. Event B is the complement of A, with a 7% probability. The more likely event is Event",425,362,comparison
+"Event A has a 93% probability. Event B is the complement of A, with a 7% probability. The more likely event is Event","Event A has a 7% probability. Event B is the complement of A, with a 93% probability. The more likely event is Event",362,425,comparison
+Boolean expression: (93 > 65). Result:,Boolean expression: (65 > 93). Result:,3007,3557,logic
+"Using the complement rule: If P(A) = 0.61, then P(not A) = 1.0 - 0.61 = 0.","Using the complement rule: If P(A) = 0.84, then P(not A) = 1.0 - 0.84 = 0.",18,16,complement
+"Event A has a 61% probability. Event B is the complement of A, with a 39% probability. The more likely event is Event","Event A has a 39% probability. Event B is the complement of A, with a 61% probability. The more likely event is Event",362,425,comparison
+"Using the complement rule: If P(A) = 0.96, then P(not A) = 1.0 - 0.96 = 0.","Using the complement rule: If P(A) = 0.57, then P(not A) = 1.0 - 0.57 = 0.",15,19,complement
+Boolean expression: (17 > 75). Result:,Boolean expression: (75 > 17). Result:,3557,3007,logic
+"Using the complement rule: If P(A) = 0.46, then P(not A) = 1.0 - 0.46 = 0.","Using the complement rule: If P(A) = 0.07, then P(not A) = 1.0 - 0.07 = 0.",20,24,complement
+"Event A has a 34% probability. Event B is the complement of A, with a 66% probability. The more likely event is Event","Event A has a 66% probability. Event B is the complement of A, with a 34% probability. The more likely event is Event",425,362,comparison
+We sum the disjoint probabilities: 0.14 + 0.17 = 0.,We sum the disjoint probabilities: 0.02 + 0.45 = 0.,18,19,summation
+We sum the disjoint probabilities: 0.91 + 0.05 = 0.,We sum the disjoint probabilities: 0.27 + 0.38 = 0.,24,21,summation
+"Using the complement rule: If P(A) = 0.06, then P(not A) = 1.0 - 0.06 = 0.","Using the complement rule: If P(A) = 0.17, then P(not A) = 1.0 - 0.17 = 0.",24,23,complement
+"Using the complement rule: If P(A) = 0.31, then P(not A) = 1.0 - 0.31 = 0.","Using the complement rule: If P(A) = 0.61, then P(not A) = 1.0 - 0.61 = 0.",21,18,complement
+Boolean expression: (30 > 79). Result:,Boolean expression: (79 > 30). Result:,3557,3007,logic
+"Event A has a 5% probability. Event B is the complement of A, with a 95% probability. The more likely event is Event","Event A has a 95% probability. Event B is the complement of A, with a 5% probability. The more likely event is Event",425,362,comparison
+"Event A has a 66% probability. Event B is the complement of A, with a 34% probability. The more likely event is Event","Event A has a 34% probability. Event B is the complement of A, with a 66% probability. The more likely event is Event",362,425,comparison
+Boolean expression: (36 > 91). Result:,Boolean expression: (91 > 36). Result:,3557,3007,logic
+"Event A has a 7% probability. Event B is the complement of A, with a 93% probability. The more likely event is Event","Event A has a 93% probability. Event B is the complement of A, with a 7% probability. The more likely event is Event",425,362,comparison
+"Event A has a 93% probability. Event B is the complement of A, with a 7% probability. The more likely event is Event","Event A has a 7% probability. Event B is the complement of A, with a 93% probability. The more likely event is Event",362,425,comparison
+"Using the complement rule: If P(A) = 0.96, then P(not A) = 1.0 - 0.96 = 0.","Using the complement rule: If P(A) = 0.15, then P(not A) = 1.0 - 0.15 = 0.",15,23,complement
+"Event A has a 95% probability. Event B is the complement of A, with a 5% probability. The more likely event is Event","Event A has a 5% probability. Event B is the complement of A, with a 95% probability. The more likely event is Event",362,425,comparison
+"Using the complement rule: If P(A) = 0.72, then P(not A) = 1.0 - 0.72 = 0.","Using the complement rule: If P(A) = 0.52, then P(not A) = 1.0 - 0.52 = 0.",17,19,complement
+Boolean expression: (41 > 66). Result:,Boolean expression: (66 > 41). Result:,3557,3007,logic
+Boolean expression: (28 > 6). Result:,Boolean expression: (6 > 28). Result:,3007,3557,logic
+We sum the disjoint probabilities: 0.11 + 0.17 = 0.,We sum the disjoint probabilities: 0.19 + 0.49 = 0.,17,21,summation
+We sum the disjoint probabilities: 0.36 + 0.16 = 0.,We sum the disjoint probabilities: 0.61 + 0.06 = 0.,20,21,summation
+"Event A has a 23% probability. Event B is the complement of A, with a 77% probability. The more likely event is Event","Event A has a 77% probability. Event B is the complement of A, with a 23% probability. The more likely event is Event",425,362,comparison
+"Event A has a 29% probability. Event B is the complement of A, with a 71% probability. The more likely event is Event","Event A has a 71% probability. Event B is the complement of A, with a 29% probability. The more likely event is Event",425,362,comparison
+"Using the complement rule: If P(A) = 0.08, then P(not A) = 1.0 - 0.08 = 0.","Using the complement rule: If P(A) = 0.18, then P(not A) = 1.0 - 0.18 = 0.",24,23,complement
+We sum the disjoint probabilities: 0.64 + 0.22 = 0.,We sum the disjoint probabilities: 0.15 + 0.42 = 0.,23,20,summation
+"Using the complement rule: If P(A) = 0.25, then P(not A) = 1.0 - 0.25 = 0.","Using the complement rule: If P(A) = 0.31, then P(not A) = 1.0 - 0.31 = 0.",22,21,complement
+Boolean expression: (5 > 19). Result:,Boolean expression: (19 > 5). Result:,3557,3007,logic
+Boolean expression: (17 > 77). Result:,Boolean expression: (77 > 17). Result:,3557,3007,logic
+"Event A has a 23% probability. Event B is the complement of A, with a 77% probability. The more likely event is Event","Event A has a 77% probability. Event B is the complement of A, with a 23% probability. The more likely event is Event",425,362,comparison
+"Using the complement rule: If P(A) = 0.08, then P(not A) = 1.0 - 0.08 = 0.","Using the complement rule: If P(A) = 0.31, then P(not A) = 1.0 - 0.31 = 0.",24,21,complement
+"Using the complement rule: If P(A) = 0.46, then P(not A) = 1.0 - 0.46 = 0.","Using the complement rule: If P(A) = 0.95, then P(not A) = 1.0 - 0.95 = 0.",20,15,complement
+Boolean expression: (23 > 6). Result:,Boolean expression: (6 > 23). Result:,3007,3557,logic
+"Using the complement rule: If P(A) = 0.72, then P(not A) = 1.0 - 0.72 = 0.","Using the complement rule: If P(A) = 0.17, then P(not A) = 1.0 - 0.17 = 0.",17,23,complement
+"Event A has a 77% probability. Event B is the complement of A, with a 23% probability. The more likely event is Event","Event A has a 23% probability. Event B is the complement of A, with a 77% probability. The more likely event is Event",362,425,comparison
+"Event A has a 18% probability. Event B is the complement of A, with a 82% probability. The more likely event is Event","Event A has a 82% probability. Event B is the complement of A, with a 18% probability. The more likely event is Event",425,362,comparison
+Boolean expression: (18 > 84). Result:,Boolean expression: (84 > 18). Result:,3557,3007,logic
+"Event A has a 29% probability. Event B is the complement of A, with a 71% probability. The more likely event is Event","Event A has a 71% probability. Event B is the complement of A, with a 29% probability. The more likely event is Event",425,362,comparison
+"Using the complement rule: If P(A) = 0.72, then P(not A) = 1.0 - 0.72 = 0.","Using the complement rule: If P(A) = 0.95, then P(not A) = 1.0 - 0.95 = 0.",17,15,complement
+"Using the complement rule: If P(A) = 0.54, then P(not A) = 1.0 - 0.54 = 0.","Using the complement rule: If P(A) = 0.72, then P(not A) = 1.0 - 0.72 = 0.",19,17,complement
+"Using the complement rule: If P(A) = 0.54, then P(not A) = 1.0 - 0.54 = 0.","Using the complement rule: If P(A) = 0.25, then P(not A) = 1.0 - 0.25 = 0.",19,22,complement
+Boolean expression: (57 > 74). Result:,Boolean expression: (74 > 57). Result:,3557,3007,logic
+We sum the disjoint probabilities: 0.94 + 0.03 = 0.,We sum the disjoint probabilities: 0.29 + 0.27 = 0.,24,20,summation
+"Event A has a 5% probability. Event B is the complement of A, with a 95% probability. The more likely event is Event","Event A has a 95% probability. Event B is the complement of A, with a 5% probability. The more likely event is Event",425,362,comparison
+We sum the disjoint probabilities: 0.15 + 0.29 = 0.,We sum the disjoint probabilities: 0.54 + 0.41 = 0.,19,24,summation
+Boolean expression: (48 > 38). Result:,Boolean expression: (38 > 48). Result:,3007,3557,logic
+"Using the complement rule: If P(A) = 0.53, then P(not A) = 1.0 - 0.53 = 0.","Using the complement rule: If P(A) = 0.22, then P(not A) = 1.0 - 0.22 = 0.",19,22,complement
+We sum the disjoint probabilities: 0.21 + 0.06 = 0.,We sum the disjoint probabilities: 0.34 + 0.45 = 0.,17,22,summation
+Boolean expression: (89 > 31). Result:,Boolean expression: (31 > 89). Result:,3007,3557,logic
+"Event A has a 34% probability. Event B is the complement of A, with a 66% probability. The more likely event is Event","Event A has a 66% probability. Event B is the complement of A, with a 34% probability. The more likely event is Event",425,362,comparison
+Boolean expression: (94 > 32). Result:,Boolean expression: (32 > 94). Result:,3007,3557,logic
+"Event A has a 95% probability. Event B is the complement of A, with a 5% probability. The more likely event is Event","Event A has a 5% probability. Event B is the complement of A, with a 95% probability. The more likely event is Event",362,425,comparison
+We sum the disjoint probabilities: 0.18 + 0.73 = 0.,We sum the disjoint probabilities: 0.29 + 0.07 = 0.,24,18,summation
+"Using the complement rule: If P(A) = 0.57, then P(not A) = 1.0 - 0.57 = 0.","Using the complement rule: If P(A) = 0.38, then P(not A) = 1.0 - 0.38 = 0.",19,21,complement
+"Event A has a 95% probability. Event B is the complement of A, with a 5% probability. The more likely event is Event","Event A has a 5% probability. Event B is the complement of A, with a 95% probability. The more likely event is Event",362,425,comparison
+"Using the complement rule: If P(A) = 0.31, then P(not A) = 1.0 - 0.31 = 0.","Using the complement rule: If P(A) = 0.18, then P(not A) = 1.0 - 0.18 = 0.",21,23,complement
+We sum the disjoint probabilities: 0.25 + 0.27 = 0.,We sum the disjoint probabilities: 0.17 + 0.07 = 0.,20,17,summation
+"Event A has a 38% probability. Event B is the complement of A, with a 62% probability. The more likely event is Event","Event A has a 62% probability. Event B is the complement of A, with a 38% probability. The more likely event is Event",425,362,comparison
+We sum the disjoint probabilities: 0.09 + 0.16 = 0.,We sum the disjoint probabilities: 0.76 + 0.19 = 0.,17,24,summation
+Boolean expression: (18 > 28). Result:,Boolean expression: (28 > 18). Result:,3557,3007,logic
+"Using the complement rule: If P(A) = 0.25, then P(not A) = 1.0 - 0.25 = 0.","Using the complement rule: If P(A) = 0.52, then P(not A) = 1.0 - 0.52 = 0.",22,19,complement
+"Using the complement rule: If P(A) = 0.08, then P(not A) = 1.0 - 0.08 = 0.","Using the complement rule: If P(A) = 0.22, then P(not A) = 1.0 - 0.22 = 0.",24,22,complement
+We sum the disjoint probabilities: 0.08 + 0.63 = 0.,We sum the disjoint probabilities: 0.02 + 0.47 = 0.,22,19,summation
+We sum the disjoint probabilities: 0.13 + 0.25 = 0.,We sum the disjoint probabilities: 0.56 + 0.21 = 0.,18,22,summation
+"Event A has a 62% probability. Event B is the complement of A, with a 38% probability. The more likely event is Event","Event A has a 38% probability. Event B is the complement of A, with a 62% probability. The more likely event is Event",362,425,comparison
+Boolean expression: (27 > 76). Result:,Boolean expression: (76 > 27). Result:,3557,3007,logic
+"Using the complement rule: If P(A) = 0.52, then P(not A) = 1.0 - 0.52 = 0.","Using the complement rule: If P(A) = 0.03, then P(not A) = 1.0 - 0.03 = 0.",19,24,complement
+"Event A has a 66% probability. Event B is the complement of A, with a 34% probability. The more likely event is Event","Event A has a 34% probability. Event B is the complement of A, with a 66% probability. The more likely event is Event",362,425,comparison
+We sum the disjoint probabilities: 0.23 + 0.69 = 0.,We sum the disjoint probabilities: 0.31 + 0.35 = 0.,24,21,summation
+"Using the complement rule: If P(A) = 0.53, then P(not A) = 1.0 - 0.53 = 0.","Using the complement rule: If P(A) = 0.31, then P(not A) = 1.0 - 0.31 = 0.",19,21,complement
+Boolean expression: (77 > 27). Result:,Boolean expression: (27 > 77). Result:,3007,3557,logic
+We sum the disjoint probabilities: 0.81 + 0.05 = 0.,We sum the disjoint probabilities: 0.15 + 0.46 = 0.,23,21,summation
+We sum the disjoint probabilities: 0.23 + 0.36 = 0.,We sum the disjoint probabilities: 0.13 + 0.59 = 0.,20,22,summation
+Boolean expression: (56 > 46). Result:,Boolean expression: (46 > 56). Result:,3007,3557,logic
+"Using the complement rule: If P(A) = 0.07, then P(not A) = 1.0 - 0.07 = 0.","Using the complement rule: If P(A) = 0.38, then P(not A) = 1.0 - 0.38 = 0.",24,21,complement
+We sum the disjoint probabilities: 0.41 + 0.04 = 0.,We sum the disjoint probabilities: 0.64 + 0.33 = 0.,19,24,summation
+Boolean expression: (21 > 76). Result:,Boolean expression: (76 > 21). Result:,3557,3007,logic
+"Event A has a 93% probability. Event B is the complement of A, with a 7% probability. The more likely event is Event","Event A has a 7% probability. Event B is the complement of A, with a 93% probability. The more likely event is Event",362,425,comparison
+We sum the disjoint probabilities: 0.29 + 0.17 = 0.,We sum the disjoint probabilities: 0.33 + 0.21 = 0.,19,20,summation
+"Event A has a 23% probability. Event B is the complement of A, with a 77% probability. The more likely event is Event","Event A has a 77% probability. Event B is the complement of A, with a 23% probability. The more likely event is Event",425,362,comparison
+"Using the complement rule: If P(A) = 0.17, then P(not A) = 1.0 - 0.17 = 0.","Using the complement rule: If P(A) = 0.03, then P(not A) = 1.0 - 0.03 = 0.",23,24,complement

@@ -1,0 +1,13 @@
+Model,Domain,N_Pairs,Pct_Same_Length,Pct_Same_Number_Positions,Pct_Same_Answer_Token_Ids
+gemma-3-4b-pt,Container Fill Rate,250,0.0,0.0,100.0
+gemma-3-4b-pt,Item Score Value,250,0.0,0.0,100.0
+gemma-3-4b-pt,Tank Load Level,250,0.0,0.0,100.0
+gemma-3-12b-pt,Container Fill Rate,250,0.0,0.0,100.0
+gemma-3-12b-pt,Item Score Value,250,0.0,0.0,100.0
+gemma-3-12b-pt,Tank Load Level,250,0.0,0.0,100.0
+Mistral-7B-v0.1,Container Fill Rate,250,0.0,0.0,100.0
+Mistral-7B-v0.1,Item Score Value,250,0.0,0.0,100.0
+Mistral-7B-v0.1,Tank Load Level,250,0.0,0.0,100.0
+Qwen3-8B,Container Fill Rate,250,0.0,0.0,100.0
+Qwen3-8B,Item Score Value,250,0.0,0.0,100.0
+Qwen3-8B,Tank Load Level,250,0.0,0.0,100.0

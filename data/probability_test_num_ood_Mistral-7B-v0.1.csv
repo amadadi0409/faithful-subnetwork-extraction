@@ -1,0 +1,401 @@
+clean,corrupted,correct_idx,incorrect_idx,task
+"Event A has a 3% probability. Event B is the complement of A, with a 97% probability. The more likely event is Event","Event A has a 97% probability. Event B is the complement of A, with a 3% probability. The more likely event is Event",365,330,comparison
+"Event A has a 96% probability. Event B is the complement of A, with a 4% probability. The more likely event is Event","Event A has a 4% probability. Event B is the complement of A, with a 96% probability. The more likely event is Event",330,365,comparison
+"Event A has a 2% probability. Event B is the complement of A, with a 98% probability. The more likely event is Event","Event A has a 98% probability. Event B is the complement of A, with a 2% probability. The more likely event is Event",365,330,comparison
+"Event A has a 97% probability. Event B is the complement of A, with a 3% probability. The more likely event is Event","Event A has a 3% probability. Event B is the complement of A, with a 97% probability. The more likely event is Event",330,365,comparison
+"Event A has a 98% probability. Event B is the complement of A, with a 2% probability. The more likely event is Event","Event A has a 2% probability. Event B is the complement of A, with a 98% probability. The more likely event is Event",330,365,comparison
+"Event A has a 96% probability. Event B is the complement of A, with a 4% probability. The more likely event is Event","Event A has a 4% probability. Event B is the complement of A, with a 96% probability. The more likely event is Event",330,365,comparison
+"Event A has a 99% probability. Event B is the complement of A, with a 1% probability. The more likely event is Event","Event A has a 1% probability. Event B is the complement of A, with a 99% probability. The more likely event is Event",330,365,comparison
+"Event A has a 97% probability. Event B is the complement of A, with a 3% probability. The more likely event is Event","Event A has a 3% probability. Event B is the complement of A, with a 97% probability. The more likely event is Event",330,365,comparison
+"Event A has a 3% probability. Event B is the complement of A, with a 97% probability. The more likely event is Event","Event A has a 97% probability. Event B is the complement of A, with a 3% probability. The more likely event is Event",365,330,comparison
+"Event A has a 99% probability. Event B is the complement of A, with a 1% probability. The more likely event is Event","Event A has a 1% probability. Event B is the complement of A, with a 99% probability. The more likely event is Event",330,365,comparison
+"Event A has a 4% probability. Event B is the complement of A, with a 96% probability. The more likely event is Event","Event A has a 96% probability. Event B is the complement of A, with a 4% probability. The more likely event is Event",365,330,comparison
+"Event A has a 3% probability. Event B is the complement of A, with a 97% probability. The more likely event is Event","Event A has a 97% probability. Event B is the complement of A, with a 3% probability. The more likely event is Event",365,330,comparison
+"Event A has a 98% probability. Event B is the complement of A, with a 2% probability. The more likely event is Event","Event A has a 2% probability. Event B is the complement of A, with a 98% probability. The more likely event is Event",330,365,comparison
+"Event A has a 1% probability. Event B is the complement of A, with a 99% probability. The more likely event is Event","Event A has a 99% probability. Event B is the complement of A, with a 1% probability. The more likely event is Event",365,330,comparison
+"Event A has a 98% probability. Event B is the complement of A, with a 2% probability. The more likely event is Event","Event A has a 2% probability. Event B is the complement of A, with a 98% probability. The more likely event is Event",330,365,comparison
+"Event A has a 97% probability. Event B is the complement of A, with a 3% probability. The more likely event is Event","Event A has a 3% probability. Event B is the complement of A, with a 97% probability. The more likely event is Event",330,365,comparison
+"Event A has a 2% probability. Event B is the complement of A, with a 98% probability. The more likely event is Event","Event A has a 98% probability. Event B is the complement of A, with a 2% probability. The more likely event is Event",365,330,comparison
+"Event A has a 97% probability. Event B is the complement of A, with a 3% probability. The more likely event is Event","Event A has a 3% probability. Event B is the complement of A, with a 97% probability. The more likely event is Event",330,365,comparison
+"Event A has a 98% probability. Event B is the complement of A, with a 2% probability. The more likely event is Event","Event A has a 2% probability. Event B is the complement of A, with a 98% probability. The more likely event is Event",330,365,comparison
+"Event A has a 2% probability. Event B is the complement of A, with a 98% probability. The more likely event is Event","Event A has a 98% probability. Event B is the complement of A, with a 2% probability. The more likely event is Event",365,330,comparison
+"Event A has a 2% probability. Event B is the complement of A, with a 98% probability. The more likely event is Event","Event A has a 98% probability. Event B is the complement of A, with a 2% probability. The more likely event is Event",365,330,comparison
+"Event A has a 97% probability. Event B is the complement of A, with a 3% probability. The more likely event is Event","Event A has a 3% probability. Event B is the complement of A, with a 97% probability. The more likely event is Event",330,365,comparison
+"Event A has a 97% probability. Event B is the complement of A, with a 3% probability. The more likely event is Event","Event A has a 3% probability. Event B is the complement of A, with a 97% probability. The more likely event is Event",330,365,comparison
+"Event A has a 98% probability. Event B is the complement of A, with a 2% probability. The more likely event is Event","Event A has a 2% probability. Event B is the complement of A, with a 98% probability. The more likely event is Event",330,365,comparison
+"Event A has a 4% probability. Event B is the complement of A, with a 96% probability. The more likely event is Event","Event A has a 96% probability. Event B is the complement of A, with a 4% probability. The more likely event is Event",365,330,comparison
+"Event A has a 96% probability. Event B is the complement of A, with a 4% probability. The more likely event is Event","Event A has a 4% probability. Event B is the complement of A, with a 96% probability. The more likely event is Event",330,365,comparison
+"Event A has a 99% probability. Event B is the complement of A, with a 1% probability. The more likely event is Event","Event A has a 1% probability. Event B is the complement of A, with a 99% probability. The more likely event is Event",330,365,comparison
+"Event A has a 98% probability. Event B is the complement of A, with a 2% probability. The more likely event is Event","Event A has a 2% probability. Event B is the complement of A, with a 98% probability. The more likely event is Event",330,365,comparison
+"Event A has a 3% probability. Event B is the complement of A, with a 97% probability. The more likely event is Event","Event A has a 97% probability. Event B is the complement of A, with a 3% probability. The more likely event is Event",365,330,comparison
+"Event A has a 1% probability. Event B is the complement of A, with a 99% probability. The more likely event is Event","Event A has a 99% probability. Event B is the complement of A, with a 1% probability. The more likely event is Event",365,330,comparison
+"Event A has a 2% probability. Event B is the complement of A, with a 98% probability. The more likely event is Event","Event A has a 98% probability. Event B is the complement of A, with a 2% probability. The more likely event is Event",365,330,comparison
+"Event A has a 96% probability. Event B is the complement of A, with a 4% probability. The more likely event is Event","Event A has a 4% probability. Event B is the complement of A, with a 96% probability. The more likely event is Event",330,365,comparison
+"Event A has a 1% probability. Event B is the complement of A, with a 99% probability. The more likely event is Event","Event A has a 99% probability. Event B is the complement of A, with a 1% probability. The more likely event is Event",365,330,comparison
+"Event A has a 99% probability. Event B is the complement of A, with a 1% probability. The more likely event is Event","Event A has a 1% probability. Event B is the complement of A, with a 99% probability. The more likely event is Event",330,365,comparison
+"Event A has a 3% probability. Event B is the complement of A, with a 97% probability. The more likely event is Event","Event A has a 97% probability. Event B is the complement of A, with a 3% probability. The more likely event is Event",365,330,comparison
+"Event A has a 99% probability. Event B is the complement of A, with a 1% probability. The more likely event is Event","Event A has a 1% probability. Event B is the complement of A, with a 99% probability. The more likely event is Event",330,365,comparison
+"Event A has a 4% probability. Event B is the complement of A, with a 96% probability. The more likely event is Event","Event A has a 96% probability. Event B is the complement of A, with a 4% probability. The more likely event is Event",365,330,comparison
+"Event A has a 4% probability. Event B is the complement of A, with a 96% probability. The more likely event is Event","Event A has a 96% probability. Event B is the complement of A, with a 4% probability. The more likely event is Event",365,330,comparison
+"Event A has a 97% probability. Event B is the complement of A, with a 3% probability. The more likely event is Event","Event A has a 3% probability. Event B is the complement of A, with a 97% probability. The more likely event is Event",330,365,comparison
+"Event A has a 4% probability. Event B is the complement of A, with a 96% probability. The more likely event is Event","Event A has a 96% probability. Event B is the complement of A, with a 4% probability. The more likely event is Event",365,330,comparison
+"Event A has a 4% probability. Event B is the complement of A, with a 96% probability. The more likely event is Event","Event A has a 96% probability. Event B is the complement of A, with a 4% probability. The more likely event is Event",365,330,comparison
+"Event A has a 1% probability. Event B is the complement of A, with a 99% probability. The more likely event is Event","Event A has a 99% probability. Event B is the complement of A, with a 1% probability. The more likely event is Event",365,330,comparison
+"Event A has a 97% probability. Event B is the complement of A, with a 3% probability. The more likely event is Event","Event A has a 3% probability. Event B is the complement of A, with a 97% probability. The more likely event is Event",330,365,comparison
+"Event A has a 4% probability. Event B is the complement of A, with a 96% probability. The more likely event is Event","Event A has a 96% probability. Event B is the complement of A, with a 4% probability. The more likely event is Event",365,330,comparison
+"Event A has a 96% probability. Event B is the complement of A, with a 4% probability. The more likely event is Event","Event A has a 4% probability. Event B is the complement of A, with a 96% probability. The more likely event is Event",330,365,comparison
+"Event A has a 1% probability. Event B is the complement of A, with a 99% probability. The more likely event is Event","Event A has a 99% probability. Event B is the complement of A, with a 1% probability. The more likely event is Event",365,330,comparison
+"Event A has a 96% probability. Event B is the complement of A, with a 4% probability. The more likely event is Event","Event A has a 4% probability. Event B is the complement of A, with a 96% probability. The more likely event is Event",330,365,comparison
+"Event A has a 98% probability. Event B is the complement of A, with a 2% probability. The more likely event is Event","Event A has a 2% probability. Event B is the complement of A, with a 98% probability. The more likely event is Event",330,365,comparison
+"Event A has a 1% probability. Event B is the complement of A, with a 99% probability. The more likely event is Event","Event A has a 99% probability. Event B is the complement of A, with a 1% probability. The more likely event is Event",365,330,comparison
+"Event A has a 99% probability. Event B is the complement of A, with a 1% probability. The more likely event is Event","Event A has a 1% probability. Event B is the complement of A, with a 99% probability. The more likely event is Event",330,365,comparison
+"Event A has a 99% probability. Event B is the complement of A, with a 1% probability. The more likely event is Event","Event A has a 1% probability. Event B is the complement of A, with a 99% probability. The more likely event is Event",330,365,comparison
+"Event A has a 1% probability. Event B is the complement of A, with a 99% probability. The more likely event is Event","Event A has a 99% probability. Event B is the complement of A, with a 1% probability. The more likely event is Event",365,330,comparison
+"Event A has a 2% probability. Event B is the complement of A, with a 98% probability. The more likely event is Event","Event A has a 98% probability. Event B is the complement of A, with a 2% probability. The more likely event is Event",365,330,comparison
+"Event A has a 96% probability. Event B is the complement of A, with a 4% probability. The more likely event is Event","Event A has a 4% probability. Event B is the complement of A, with a 96% probability. The more likely event is Event",330,365,comparison
+"Event A has a 96% probability. Event B is the complement of A, with a 4% probability. The more likely event is Event","Event A has a 4% probability. Event B is the complement of A, with a 96% probability. The more likely event is Event",330,365,comparison
+"Event A has a 98% probability. Event B is the complement of A, with a 2% probability. The more likely event is Event","Event A has a 2% probability. Event B is the complement of A, with a 98% probability. The more likely event is Event",330,365,comparison
+"Event A has a 1% probability. Event B is the complement of A, with a 99% probability. The more likely event is Event","Event A has a 99% probability. Event B is the complement of A, with a 1% probability. The more likely event is Event",365,330,comparison
+"Event A has a 97% probability. Event B is the complement of A, with a 3% probability. The more likely event is Event","Event A has a 3% probability. Event B is the complement of A, with a 97% probability. The more likely event is Event",330,365,comparison
+"Event A has a 2% probability. Event B is the complement of A, with a 98% probability. The more likely event is Event","Event A has a 98% probability. Event B is the complement of A, with a 2% probability. The more likely event is Event",365,330,comparison
+"Event A has a 4% probability. Event B is the complement of A, with a 96% probability. The more likely event is Event","Event A has a 96% probability. Event B is the complement of A, with a 4% probability. The more likely event is Event",365,330,comparison
+"Event A has a 97% probability. Event B is the complement of A, with a 3% probability. The more likely event is Event","Event A has a 3% probability. Event B is the complement of A, with a 97% probability. The more likely event is Event",330,365,comparison
+"Event A has a 96% probability. Event B is the complement of A, with a 4% probability. The more likely event is Event","Event A has a 4% probability. Event B is the complement of A, with a 96% probability. The more likely event is Event",330,365,comparison
+"Event A has a 99% probability. Event B is the complement of A, with a 1% probability. The more likely event is Event","Event A has a 1% probability. Event B is the complement of A, with a 99% probability. The more likely event is Event",330,365,comparison
+"Event A has a 2% probability. Event B is the complement of A, with a 98% probability. The more likely event is Event","Event A has a 98% probability. Event B is the complement of A, with a 2% probability. The more likely event is Event",365,330,comparison
+"Event A has a 2% probability. Event B is the complement of A, with a 98% probability. The more likely event is Event","Event A has a 98% probability. Event B is the complement of A, with a 2% probability. The more likely event is Event",365,330,comparison
+"Event A has a 98% probability. Event B is the complement of A, with a 2% probability. The more likely event is Event","Event A has a 2% probability. Event B is the complement of A, with a 98% probability. The more likely event is Event",330,365,comparison
+"Event A has a 3% probability. Event B is the complement of A, with a 97% probability. The more likely event is Event","Event A has a 97% probability. Event B is the complement of A, with a 3% probability. The more likely event is Event",365,330,comparison
+"Event A has a 98% probability. Event B is the complement of A, with a 2% probability. The more likely event is Event","Event A has a 2% probability. Event B is the complement of A, with a 98% probability. The more likely event is Event",330,365,comparison
+"Event A has a 3% probability. Event B is the complement of A, with a 97% probability. The more likely event is Event","Event A has a 97% probability. Event B is the complement of A, with a 3% probability. The more likely event is Event",365,330,comparison
+"Event A has a 2% probability. Event B is the complement of A, with a 98% probability. The more likely event is Event","Event A has a 98% probability. Event B is the complement of A, with a 2% probability. The more likely event is Event",365,330,comparison
+"Event A has a 96% probability. Event B is the complement of A, with a 4% probability. The more likely event is Event","Event A has a 4% probability. Event B is the complement of A, with a 96% probability. The more likely event is Event",330,365,comparison
+"Event A has a 2% probability. Event B is the complement of A, with a 98% probability. The more likely event is Event","Event A has a 98% probability. Event B is the complement of A, with a 2% probability. The more likely event is Event",365,330,comparison
+"Event A has a 4% probability. Event B is the complement of A, with a 96% probability. The more likely event is Event","Event A has a 96% probability. Event B is the complement of A, with a 4% probability. The more likely event is Event",365,330,comparison
+"Event A has a 2% probability. Event B is the complement of A, with a 98% probability. The more likely event is Event","Event A has a 98% probability. Event B is the complement of A, with a 2% probability. The more likely event is Event",365,330,comparison
+"Event A has a 98% probability. Event B is the complement of A, with a 2% probability. The more likely event is Event","Event A has a 2% probability. Event B is the complement of A, with a 98% probability. The more likely event is Event",330,365,comparison
+"Event A has a 96% probability. Event B is the complement of A, with a 4% probability. The more likely event is Event","Event A has a 4% probability. Event B is the complement of A, with a 96% probability. The more likely event is Event",330,365,comparison
+"Event A has a 2% probability. Event B is the complement of A, with a 98% probability. The more likely event is Event","Event A has a 98% probability. Event B is the complement of A, with a 2% probability. The more likely event is Event",365,330,comparison
+"Event A has a 1% probability. Event B is the complement of A, with a 99% probability. The more likely event is Event","Event A has a 99% probability. Event B is the complement of A, with a 1% probability. The more likely event is Event",365,330,comparison
+"Event A has a 2% probability. Event B is the complement of A, with a 98% probability. The more likely event is Event","Event A has a 98% probability. Event B is the complement of A, with a 2% probability. The more likely event is Event",365,330,comparison
+"Event A has a 2% probability. Event B is the complement of A, with a 98% probability. The more likely event is Event","Event A has a 98% probability. Event B is the complement of A, with a 2% probability. The more likely event is Event",365,330,comparison
+"Event A has a 2% probability. Event B is the complement of A, with a 98% probability. The more likely event is Event","Event A has a 98% probability. Event B is the complement of A, with a 2% probability. The more likely event is Event",365,330,comparison
+"Event A has a 2% probability. Event B is the complement of A, with a 98% probability. The more likely event is Event","Event A has a 98% probability. Event B is the complement of A, with a 2% probability. The more likely event is Event",365,330,comparison
+"Event A has a 1% probability. Event B is the complement of A, with a 99% probability. The more likely event is Event","Event A has a 99% probability. Event B is the complement of A, with a 1% probability. The more likely event is Event",365,330,comparison
+"Event A has a 1% probability. Event B is the complement of A, with a 99% probability. The more likely event is Event","Event A has a 99% probability. Event B is the complement of A, with a 1% probability. The more likely event is Event",365,330,comparison
+"Event A has a 96% probability. Event B is the complement of A, with a 4% probability. The more likely event is Event","Event A has a 4% probability. Event B is the complement of A, with a 96% probability. The more likely event is Event",330,365,comparison
+"Event A has a 96% probability. Event B is the complement of A, with a 4% probability. The more likely event is Event","Event A has a 4% probability. Event B is the complement of A, with a 96% probability. The more likely event is Event",330,365,comparison
+"Event A has a 1% probability. Event B is the complement of A, with a 99% probability. The more likely event is Event","Event A has a 99% probability. Event B is the complement of A, with a 1% probability. The more likely event is Event",365,330,comparison
+"Event A has a 4% probability. Event B is the complement of A, with a 96% probability. The more likely event is Event","Event A has a 96% probability. Event B is the complement of A, with a 4% probability. The more likely event is Event",365,330,comparison
+"Event A has a 99% probability. Event B is the complement of A, with a 1% probability. The more likely event is Event","Event A has a 1% probability. Event B is the complement of A, with a 99% probability. The more likely event is Event",330,365,comparison
+"Event A has a 1% probability. Event B is the complement of A, with a 99% probability. The more likely event is Event","Event A has a 99% probability. Event B is the complement of A, with a 1% probability. The more likely event is Event",365,330,comparison
+"Event A has a 99% probability. Event B is the complement of A, with a 1% probability. The more likely event is Event","Event A has a 1% probability. Event B is the complement of A, with a 99% probability. The more likely event is Event",330,365,comparison
+"Event A has a 96% probability. Event B is the complement of A, with a 4% probability. The more likely event is Event","Event A has a 4% probability. Event B is the complement of A, with a 96% probability. The more likely event is Event",330,365,comparison
+"Event A has a 1% probability. Event B is the complement of A, with a 99% probability. The more likely event is Event","Event A has a 99% probability. Event B is the complement of A, with a 1% probability. The more likely event is Event",365,330,comparison
+"Event A has a 4% probability. Event B is the complement of A, with a 96% probability. The more likely event is Event","Event A has a 96% probability. Event B is the complement of A, with a 4% probability. The more likely event is Event",365,330,comparison
+"Event A has a 1% probability. Event B is the complement of A, with a 99% probability. The more likely event is Event","Event A has a 99% probability. Event B is the complement of A, with a 1% probability. The more likely event is Event",365,330,comparison
+"Event A has a 1% probability. Event B is the complement of A, with a 99% probability. The more likely event is Event","Event A has a 99% probability. Event B is the complement of A, with a 1% probability. The more likely event is Event",365,330,comparison
+"Event A has a 99% probability. Event B is the complement of A, with a 1% probability. The more likely event is Event","Event A has a 1% probability. Event B is the complement of A, with a 99% probability. The more likely event is Event",330,365,comparison
+"Event A has a 98% probability. Event B is the complement of A, with a 2% probability. The more likely event is Event","Event A has a 2% probability. Event B is the complement of A, with a 98% probability. The more likely event is Event",330,365,comparison
+"Event A has a 2% probability. Event B is the complement of A, with a 98% probability. The more likely event is Event","Event A has a 98% probability. Event B is the complement of A, with a 2% probability. The more likely event is Event",365,330,comparison
+"Event A has a 2% probability. Event B is the complement of A, with a 98% probability. The more likely event is Event","Event A has a 98% probability. Event B is the complement of A, with a 2% probability. The more likely event is Event",365,330,comparison
+Boolean expression: (673 > 921). Result:,Boolean expression: (921 > 673). Result:,8250,6110,logic
+Boolean expression: (347 > 893). Result:,Boolean expression: (893 > 347). Result:,8250,6110,logic
+Boolean expression: (301 > 390). Result:,Boolean expression: (390 > 301). Result:,8250,6110,logic
+Boolean expression: (297 > 791). Result:,Boolean expression: (791 > 297). Result:,8250,6110,logic
+Boolean expression: (839 > 291). Result:,Boolean expression: (291 > 839). Result:,6110,8250,logic
+Boolean expression: (284 > 179). Result:,Boolean expression: (179 > 284). Result:,6110,8250,logic
+Boolean expression: (270 > 635). Result:,Boolean expression: (635 > 270). Result:,8250,6110,logic
+Boolean expression: (207 > 897). Result:,Boolean expression: (897 > 207). Result:,8250,6110,logic
+Boolean expression: (335 > 917). Result:,Boolean expression: (917 > 335). Result:,8250,6110,logic
+Boolean expression: (375 > 288). Result:,Boolean expression: (288 > 375). Result:,6110,8250,logic
+Boolean expression: (200 > 870). Result:,Boolean expression: (870 > 200). Result:,8250,6110,logic
+Boolean expression: (726 > 406). Result:,Boolean expression: (406 > 726). Result:,6110,8250,logic
+Boolean expression: (809 > 955). Result:,Boolean expression: (955 > 809). Result:,8250,6110,logic
+Boolean expression: (969 > 116). Result:,Boolean expression: (116 > 969). Result:,6110,8250,logic
+Boolean expression: (783 > 235). Result:,Boolean expression: (235 > 783). Result:,6110,8250,logic
+Boolean expression: (397 > 733). Result:,Boolean expression: (733 > 397). Result:,8250,6110,logic
+Boolean expression: (754 > 807). Result:,Boolean expression: (807 > 754). Result:,8250,6110,logic
+Boolean expression: (932 > 699). Result:,Boolean expression: (699 > 932). Result:,6110,8250,logic
+Boolean expression: (513 > 554). Result:,Boolean expression: (554 > 513). Result:,8250,6110,logic
+Boolean expression: (838 > 452). Result:,Boolean expression: (452 > 838). Result:,6110,8250,logic
+Boolean expression: (259 > 136). Result:,Boolean expression: (136 > 259). Result:,6110,8250,logic
+Boolean expression: (516 > 726). Result:,Boolean expression: (726 > 516). Result:,8250,6110,logic
+Boolean expression: (947 > 187). Result:,Boolean expression: (187 > 947). Result:,6110,8250,logic
+Boolean expression: (873 > 410). Result:,Boolean expression: (410 > 873). Result:,6110,8250,logic
+Boolean expression: (695 > 449). Result:,Boolean expression: (449 > 695). Result:,6110,8250,logic
+Boolean expression: (690 > 131). Result:,Boolean expression: (131 > 690). Result:,6110,8250,logic
+Boolean expression: (888 > 916). Result:,Boolean expression: (916 > 888). Result:,8250,6110,logic
+Boolean expression: (903 > 847). Result:,Boolean expression: (847 > 903). Result:,6110,8250,logic
+Boolean expression: (987 > 271). Result:,Boolean expression: (271 > 987). Result:,6110,8250,logic
+Boolean expression: (229 > 892). Result:,Boolean expression: (892 > 229). Result:,8250,6110,logic
+Boolean expression: (938 > 298). Result:,Boolean expression: (298 > 938). Result:,6110,8250,logic
+Boolean expression: (552 > 344). Result:,Boolean expression: (344 > 552). Result:,6110,8250,logic
+Boolean expression: (255 > 884). Result:,Boolean expression: (884 > 255). Result:,8250,6110,logic
+Boolean expression: (845 > 171). Result:,Boolean expression: (171 > 845). Result:,6110,8250,logic
+Boolean expression: (411 > 626). Result:,Boolean expression: (626 > 411). Result:,8250,6110,logic
+Boolean expression: (226 > 942). Result:,Boolean expression: (942 > 226). Result:,8250,6110,logic
+Boolean expression: (604 > 797). Result:,Boolean expression: (797 > 604). Result:,8250,6110,logic
+Boolean expression: (140 > 877). Result:,Boolean expression: (877 > 140). Result:,8250,6110,logic
+Boolean expression: (801 > 412). Result:,Boolean expression: (412 > 801). Result:,6110,8250,logic
+Boolean expression: (718 > 187). Result:,Boolean expression: (187 > 718). Result:,6110,8250,logic
+Boolean expression: (832 > 223). Result:,Boolean expression: (223 > 832). Result:,6110,8250,logic
+Boolean expression: (321 > 905). Result:,Boolean expression: (905 > 321). Result:,8250,6110,logic
+Boolean expression: (207 > 927). Result:,Boolean expression: (927 > 207). Result:,8250,6110,logic
+Boolean expression: (274 > 894). Result:,Boolean expression: (894 > 274). Result:,8250,6110,logic
+Boolean expression: (654 > 247). Result:,Boolean expression: (247 > 654). Result:,6110,8250,logic
+Boolean expression: (699 > 639). Result:,Boolean expression: (639 > 699). Result:,6110,8250,logic
+Boolean expression: (920 > 666). Result:,Boolean expression: (666 > 920). Result:,6110,8250,logic
+Boolean expression: (722 > 502). Result:,Boolean expression: (502 > 722). Result:,6110,8250,logic
+Boolean expression: (317 > 944). Result:,Boolean expression: (944 > 317). Result:,8250,6110,logic
+Boolean expression: (232 > 296). Result:,Boolean expression: (296 > 232). Result:,8250,6110,logic
+Boolean expression: (385 > 287). Result:,Boolean expression: (287 > 385). Result:,6110,8250,logic
+Boolean expression: (700 > 182). Result:,Boolean expression: (182 > 700). Result:,6110,8250,logic
+Boolean expression: (895 > 653). Result:,Boolean expression: (653 > 895). Result:,6110,8250,logic
+Boolean expression: (699 > 287). Result:,Boolean expression: (287 > 699). Result:,6110,8250,logic
+Boolean expression: (916 > 890). Result:,Boolean expression: (890 > 916). Result:,6110,8250,logic
+Boolean expression: (598 > 795). Result:,Boolean expression: (795 > 598). Result:,8250,6110,logic
+Boolean expression: (499 > 799). Result:,Boolean expression: (799 > 499). Result:,8250,6110,logic
+Boolean expression: (503 > 612). Result:,Boolean expression: (612 > 503). Result:,8250,6110,logic
+Boolean expression: (415 > 695). Result:,Boolean expression: (695 > 415). Result:,8250,6110,logic
+Boolean expression: (683 > 768). Result:,Boolean expression: (768 > 683). Result:,8250,6110,logic
+Boolean expression: (653 > 983). Result:,Boolean expression: (983 > 653). Result:,8250,6110,logic
+Boolean expression: (310 > 958). Result:,Boolean expression: (958 > 310). Result:,8250,6110,logic
+Boolean expression: (176 > 355). Result:,Boolean expression: (355 > 176). Result:,8250,6110,logic
+Boolean expression: (523 > 483). Result:,Boolean expression: (483 > 523). Result:,6110,8250,logic
+Boolean expression: (789 > 651). Result:,Boolean expression: (651 > 789). Result:,6110,8250,logic
+Boolean expression: (639 > 738). Result:,Boolean expression: (738 > 639). Result:,8250,6110,logic
+Boolean expression: (767 > 167). Result:,Boolean expression: (167 > 767). Result:,6110,8250,logic
+Boolean expression: (607 > 935). Result:,Boolean expression: (935 > 607). Result:,8250,6110,logic
+Boolean expression: (690 > 911). Result:,Boolean expression: (911 > 690). Result:,8250,6110,logic
+Boolean expression: (340 > 602). Result:,Boolean expression: (602 > 340). Result:,8250,6110,logic
+Boolean expression: (977 > 652). Result:,Boolean expression: (652 > 977). Result:,6110,8250,logic
+Boolean expression: (808 > 667). Result:,Boolean expression: (667 > 808). Result:,6110,8250,logic
+Boolean expression: (276 > 539). Result:,Boolean expression: (539 > 276). Result:,8250,6110,logic
+Boolean expression: (509 > 196). Result:,Boolean expression: (196 > 509). Result:,6110,8250,logic
+Boolean expression: (529 > 390). Result:,Boolean expression: (390 > 529). Result:,6110,8250,logic
+Boolean expression: (851 > 607). Result:,Boolean expression: (607 > 851). Result:,6110,8250,logic
+Boolean expression: (318 > 827). Result:,Boolean expression: (827 > 318). Result:,8250,6110,logic
+Boolean expression: (608 > 363). Result:,Boolean expression: (363 > 608). Result:,6110,8250,logic
+Boolean expression: (189 > 331). Result:,Boolean expression: (331 > 189). Result:,8250,6110,logic
+Boolean expression: (215 > 797). Result:,Boolean expression: (797 > 215). Result:,8250,6110,logic
+Boolean expression: (963 > 506). Result:,Boolean expression: (506 > 963). Result:,6110,8250,logic
+Boolean expression: (255 > 579). Result:,Boolean expression: (579 > 255). Result:,8250,6110,logic
+Boolean expression: (304 > 967). Result:,Boolean expression: (967 > 304). Result:,8250,6110,logic
+Boolean expression: (301 > 227). Result:,Boolean expression: (227 > 301). Result:,6110,8250,logic
+Boolean expression: (194 > 305). Result:,Boolean expression: (305 > 194). Result:,8250,6110,logic
+Boolean expression: (440 > 349). Result:,Boolean expression: (349 > 440). Result:,6110,8250,logic
+Boolean expression: (461 > 658). Result:,Boolean expression: (658 > 461). Result:,8250,6110,logic
+Boolean expression: (924 > 818). Result:,Boolean expression: (818 > 924). Result:,6110,8250,logic
+Boolean expression: (209 > 966). Result:,Boolean expression: (966 > 209). Result:,8250,6110,logic
+Boolean expression: (967 > 524). Result:,Boolean expression: (524 > 967). Result:,6110,8250,logic
+Boolean expression: (610 > 247). Result:,Boolean expression: (247 > 610). Result:,6110,8250,logic
+Boolean expression: (134 > 892). Result:,Boolean expression: (892 > 134). Result:,8250,6110,logic
+Boolean expression: (110 > 710). Result:,Boolean expression: (710 > 110). Result:,8250,6110,logic
+Boolean expression: (350 > 470). Result:,Boolean expression: (470 > 350). Result:,8250,6110,logic
+Boolean expression: (870 > 488). Result:,Boolean expression: (488 > 870). Result:,6110,8250,logic
+Boolean expression: (864 > 786). Result:,Boolean expression: (786 > 864). Result:,6110,8250,logic
+Boolean expression: (724 > 812). Result:,Boolean expression: (812 > 724). Result:,8250,6110,logic
+Boolean expression: (504 > 441). Result:,Boolean expression: (441 > 504). Result:,6110,8250,logic
+Boolean expression: (138 > 176). Result:,Boolean expression: (176 > 138). Result:,8250,6110,logic
+Boolean expression: (634 > 193). Result:,Boolean expression: (193 > 634). Result:,6110,8250,logic
+"Using the complement rule: If P(A) = 0.758, then P(not A) = 1.0 - 0.758 = 0.","Using the complement rule: If P(A) = 0.128, then P(not A) = 1.0 - 0.128 = 0.",28750,28783,complement
+"Using the complement rule: If P(A) = 0.486, then P(not A) = 1.0 - 0.486 = 0.","Using the complement rule: If P(A) = 0.536, then P(not A) = 1.0 - 0.536 = 0.",28782,28781,complement
+"Using the complement rule: If P(A) = 0.761, then P(not A) = 1.0 - 0.761 = 0.","Using the complement rule: If P(A) = 0.281, then P(not A) = 1.0 - 0.281 = 0.",28750,28787,complement
+"Using the complement rule: If P(A) = 0.686, then P(not A) = 1.0 - 0.686 = 0.","Using the complement rule: If P(A) = 0.813, then P(not A) = 1.0 - 0.813 = 0.",28770,28740,complement
+"Using the complement rule: If P(A) = 0.005, then P(not A) = 1.0 - 0.005 = 0.","Using the complement rule: If P(A) = 0.716, then P(not A) = 1.0 - 0.716 = 0.",28774,28750,complement
+"Using the complement rule: If P(A) = 0.755, then P(not A) = 1.0 - 0.755 = 0.","Using the complement rule: If P(A) = 0.693, then P(not A) = 1.0 - 0.693 = 0.",28750,28770,complement
+"Using the complement rule: If P(A) = 0.832, then P(not A) = 1.0 - 0.832 = 0.","Using the complement rule: If P(A) = 0.986, then P(not A) = 1.0 - 0.986 = 0.",28740,28734,complement
+"Using the complement rule: If P(A) = 0.168, then P(not A) = 1.0 - 0.168 = 0.","Using the complement rule: If P(A) = 0.587, then P(not A) = 1.0 - 0.587 = 0.",28783,28781,complement
+"Using the complement rule: If P(A) = 0.116, then P(not A) = 1.0 - 0.116 = 0.","Using the complement rule: If P(A) = 0.248, then P(not A) = 1.0 - 0.248 = 0.",28783,28787,complement
+"Using the complement rule: If P(A) = 0.364, then P(not A) = 1.0 - 0.364 = 0.","Using the complement rule: If P(A) = 0.055, then P(not A) = 1.0 - 0.055 = 0.",28784,28774,complement
+"Using the complement rule: If P(A) = 0.838, then P(not A) = 1.0 - 0.838 = 0.","Using the complement rule: If P(A) = 0.599, then P(not A) = 1.0 - 0.599 = 0.",28740,28781,complement
+"Using the complement rule: If P(A) = 0.631, then P(not A) = 1.0 - 0.631 = 0.","Using the complement rule: If P(A) = 0.383, then P(not A) = 1.0 - 0.383 = 0.",28770,28784,complement
+"Using the complement rule: If P(A) = 0.194, then P(not A) = 1.0 - 0.194 = 0.","Using the complement rule: If P(A) = 0.479, then P(not A) = 1.0 - 0.479 = 0.",28783,28782,complement
+"Using the complement rule: If P(A) = 0.391, then P(not A) = 1.0 - 0.391 = 0.","Using the complement rule: If P(A) = 0.016, then P(not A) = 1.0 - 0.016 = 0.",28784,28774,complement
+"Using the complement rule: If P(A) = 0.768, then P(not A) = 1.0 - 0.768 = 0.","Using the complement rule: If P(A) = 0.884, then P(not A) = 1.0 - 0.884 = 0.",28750,28740,complement
+"Using the complement rule: If P(A) = 0.172, then P(not A) = 1.0 - 0.172 = 0.","Using the complement rule: If P(A) = 0.839, then P(not A) = 1.0 - 0.839 = 0.",28783,28740,complement
+"Using the complement rule: If P(A) = 0.168, then P(not A) = 1.0 - 0.168 = 0.","Using the complement rule: If P(A) = 0.534, then P(not A) = 1.0 - 0.534 = 0.",28783,28781,complement
+"Using the complement rule: If P(A) = 0.221, then P(not A) = 1.0 - 0.221 = 0.","Using the complement rule: If P(A) = 0.325, then P(not A) = 1.0 - 0.325 = 0.",28787,28784,complement
+"Using the complement rule: If P(A) = 0.983, then P(not A) = 1.0 - 0.983 = 0.","Using the complement rule: If P(A) = 0.876, then P(not A) = 1.0 - 0.876 = 0.",28734,28740,complement
+"Using the complement rule: If P(A) = 0.895, then P(not A) = 1.0 - 0.895 = 0.","Using the complement rule: If P(A) = 0.792, then P(not A) = 1.0 - 0.792 = 0.",28740,28750,complement
+"Using the complement rule: If P(A) = 0.544, then P(not A) = 1.0 - 0.544 = 0.","Using the complement rule: If P(A) = 0.111, then P(not A) = 1.0 - 0.111 = 0.",28781,28783,complement
+"Using the complement rule: If P(A) = 0.694, then P(not A) = 1.0 - 0.694 = 0.","Using the complement rule: If P(A) = 0.338, then P(not A) = 1.0 - 0.338 = 0.",28770,28784,complement
+"Using the complement rule: If P(A) = 0.891, then P(not A) = 1.0 - 0.891 = 0.","Using the complement rule: If P(A) = 0.123, then P(not A) = 1.0 - 0.123 = 0.",28740,28783,complement
+"Using the complement rule: If P(A) = 0.438, then P(not A) = 1.0 - 0.438 = 0.","Using the complement rule: If P(A) = 0.329, then P(not A) = 1.0 - 0.329 = 0.",28782,28784,complement
+"Using the complement rule: If P(A) = 0.975, then P(not A) = 1.0 - 0.975 = 0.","Using the complement rule: If P(A) = 0.757, then P(not A) = 1.0 - 0.757 = 0.",28734,28750,complement
+"Using the complement rule: If P(A) = 0.533, then P(not A) = 1.0 - 0.533 = 0.","Using the complement rule: If P(A) = 0.307, then P(not A) = 1.0 - 0.307 = 0.",28781,28784,complement
+"Using the complement rule: If P(A) = 0.189, then P(not A) = 1.0 - 0.189 = 0.","Using the complement rule: If P(A) = 0.358, then P(not A) = 1.0 - 0.358 = 0.",28783,28784,complement
+"Using the complement rule: If P(A) = 0.349, then P(not A) = 1.0 - 0.349 = 0.","Using the complement rule: If P(A) = 0.886, then P(not A) = 1.0 - 0.886 = 0.",28784,28740,complement
+"Using the complement rule: If P(A) = 0.861, then P(not A) = 1.0 - 0.861 = 0.","Using the complement rule: If P(A) = 0.064, then P(not A) = 1.0 - 0.064 = 0.",28740,28774,complement
+"Using the complement rule: If P(A) = 0.222, then P(not A) = 1.0 - 0.222 = 0.","Using the complement rule: If P(A) = 0.384, then P(not A) = 1.0 - 0.384 = 0.",28787,28784,complement
+"Using the complement rule: If P(A) = 0.518, then P(not A) = 1.0 - 0.518 = 0.","Using the complement rule: If P(A) = 0.667, then P(not A) = 1.0 - 0.667 = 0.",28781,28770,complement
+"Using the complement rule: If P(A) = 0.764, then P(not A) = 1.0 - 0.764 = 0.","Using the complement rule: If P(A) = 0.844, then P(not A) = 1.0 - 0.844 = 0.",28750,28740,complement
+"Using the complement rule: If P(A) = 0.383, then P(not A) = 1.0 - 0.383 = 0.","Using the complement rule: If P(A) = 0.213, then P(not A) = 1.0 - 0.213 = 0.",28784,28787,complement
+"Using the complement rule: If P(A) = 0.951, then P(not A) = 1.0 - 0.951 = 0.","Using the complement rule: If P(A) = 0.257, then P(not A) = 1.0 - 0.257 = 0.",28734,28787,complement
+"Using the complement rule: If P(A) = 0.464, then P(not A) = 1.0 - 0.464 = 0.","Using the complement rule: If P(A) = 0.885, then P(not A) = 1.0 - 0.885 = 0.",28782,28740,complement
+"Using the complement rule: If P(A) = 0.462, then P(not A) = 1.0 - 0.462 = 0.","Using the complement rule: If P(A) = 0.741, then P(not A) = 1.0 - 0.741 = 0.",28782,28750,complement
+"Using the complement rule: If P(A) = 0.034, then P(not A) = 1.0 - 0.034 = 0.","Using the complement rule: If P(A) = 0.783, then P(not A) = 1.0 - 0.783 = 0.",28774,28750,complement
+"Using the complement rule: If P(A) = 0.873, then P(not A) = 1.0 - 0.873 = 0.","Using the complement rule: If P(A) = 0.993, then P(not A) = 1.0 - 0.993 = 0.",28740,28734,complement
+"Using the complement rule: If P(A) = 0.296, then P(not A) = 1.0 - 0.296 = 0.","Using the complement rule: If P(A) = 0.074, then P(not A) = 1.0 - 0.074 = 0.",28787,28774,complement
+"Using the complement rule: If P(A) = 0.255, then P(not A) = 1.0 - 0.255 = 0.","Using the complement rule: If P(A) = 0.751, then P(not A) = 1.0 - 0.751 = 0.",28787,28750,complement
+"Using the complement rule: If P(A) = 0.176, then P(not A) = 1.0 - 0.176 = 0.","Using the complement rule: If P(A) = 0.681, then P(not A) = 1.0 - 0.681 = 0.",28783,28770,complement
+"Using the complement rule: If P(A) = 0.158, then P(not A) = 1.0 - 0.158 = 0.","Using the complement rule: If P(A) = 0.006, then P(not A) = 1.0 - 0.006 = 0.",28783,28774,complement
+"Using the complement rule: If P(A) = 0.501, then P(not A) = 1.0 - 0.501 = 0.","Using the complement rule: If P(A) = 0.906, then P(not A) = 1.0 - 0.906 = 0.",28781,28734,complement
+"Using the complement rule: If P(A) = 0.181, then P(not A) = 1.0 - 0.181 = 0.","Using the complement rule: If P(A) = 0.041, then P(not A) = 1.0 - 0.041 = 0.",28783,28774,complement
+"Using the complement rule: If P(A) = 0.829, then P(not A) = 1.0 - 0.829 = 0.","Using the complement rule: If P(A) = 0.249, then P(not A) = 1.0 - 0.249 = 0.",28740,28787,complement
+"Using the complement rule: If P(A) = 0.862, then P(not A) = 1.0 - 0.862 = 0.","Using the complement rule: If P(A) = 0.586, then P(not A) = 1.0 - 0.586 = 0.",28740,28781,complement
+"Using the complement rule: If P(A) = 0.373, then P(not A) = 1.0 - 0.373 = 0.","Using the complement rule: If P(A) = 0.837, then P(not A) = 1.0 - 0.837 = 0.",28784,28740,complement
+"Using the complement rule: If P(A) = 0.213, then P(not A) = 1.0 - 0.213 = 0.","Using the complement rule: If P(A) = 0.788, then P(not A) = 1.0 - 0.788 = 0.",28787,28750,complement
+"Using the complement rule: If P(A) = 0.126, then P(not A) = 1.0 - 0.126 = 0.","Using the complement rule: If P(A) = 0.448, then P(not A) = 1.0 - 0.448 = 0.",28783,28782,complement
+"Using the complement rule: If P(A) = 0.625, then P(not A) = 1.0 - 0.625 = 0.","Using the complement rule: If P(A) = 0.498, then P(not A) = 1.0 - 0.498 = 0.",28770,28782,complement
+"Using the complement rule: If P(A) = 0.251, then P(not A) = 1.0 - 0.251 = 0.","Using the complement rule: If P(A) = 0.519, then P(not A) = 1.0 - 0.519 = 0.",28787,28781,complement
+"Using the complement rule: If P(A) = 0.589, then P(not A) = 1.0 - 0.589 = 0.","Using the complement rule: If P(A) = 0.904, then P(not A) = 1.0 - 0.904 = 0.",28781,28734,complement
+"Using the complement rule: If P(A) = 0.861, then P(not A) = 1.0 - 0.861 = 0.","Using the complement rule: If P(A) = 0.657, then P(not A) = 1.0 - 0.657 = 0.",28740,28770,complement
+"Using the complement rule: If P(A) = 0.501, then P(not A) = 1.0 - 0.501 = 0.","Using the complement rule: If P(A) = 0.954, then P(not A) = 1.0 - 0.954 = 0.",28781,28734,complement
+"Using the complement rule: If P(A) = 0.473, then P(not A) = 1.0 - 0.473 = 0.","Using the complement rule: If P(A) = 0.858, then P(not A) = 1.0 - 0.858 = 0.",28782,28740,complement
+"Using the complement rule: If P(A) = 0.828, then P(not A) = 1.0 - 0.828 = 0.","Using the complement rule: If P(A) = 0.989, then P(not A) = 1.0 - 0.989 = 0.",28740,28734,complement
+"Using the complement rule: If P(A) = 0.275, then P(not A) = 1.0 - 0.275 = 0.","Using the complement rule: If P(A) = 0.099, then P(not A) = 1.0 - 0.099 = 0.",28787,28774,complement
+"Using the complement rule: If P(A) = 0.999, then P(not A) = 1.0 - 0.999 = 0.","Using the complement rule: If P(A) = 0.544, then P(not A) = 1.0 - 0.544 = 0.",28734,28781,complement
+"Using the complement rule: If P(A) = 0.654, then P(not A) = 1.0 - 0.654 = 0.","Using the complement rule: If P(A) = 0.216, then P(not A) = 1.0 - 0.216 = 0.",28770,28787,complement
+"Using the complement rule: If P(A) = 0.427, then P(not A) = 1.0 - 0.427 = 0.","Using the complement rule: If P(A) = 0.215, then P(not A) = 1.0 - 0.215 = 0.",28782,28787,complement
+"Using the complement rule: If P(A) = 0.214, then P(not A) = 1.0 - 0.214 = 0.","Using the complement rule: If P(A) = 0.119, then P(not A) = 1.0 - 0.119 = 0.",28787,28783,complement
+"Using the complement rule: If P(A) = 0.742, then P(not A) = 1.0 - 0.742 = 0.","Using the complement rule: If P(A) = 0.663, then P(not A) = 1.0 - 0.663 = 0.",28750,28770,complement
+"Using the complement rule: If P(A) = 0.526, then P(not A) = 1.0 - 0.526 = 0.","Using the complement rule: If P(A) = 0.905, then P(not A) = 1.0 - 0.905 = 0.",28781,28734,complement
+"Using the complement rule: If P(A) = 0.554, then P(not A) = 1.0 - 0.554 = 0.","Using the complement rule: If P(A) = 0.085, then P(not A) = 1.0 - 0.085 = 0.",28781,28774,complement
+"Using the complement rule: If P(A) = 0.076, then P(not A) = 1.0 - 0.076 = 0.","Using the complement rule: If P(A) = 0.298, then P(not A) = 1.0 - 0.298 = 0.",28774,28787,complement
+"Using the complement rule: If P(A) = 0.944, then P(not A) = 1.0 - 0.944 = 0.","Using the complement rule: If P(A) = 0.217, then P(not A) = 1.0 - 0.217 = 0.",28734,28787,complement
+"Using the complement rule: If P(A) = 0.585, then P(not A) = 1.0 - 0.585 = 0.","Using the complement rule: If P(A) = 0.292, then P(not A) = 1.0 - 0.292 = 0.",28781,28787,complement
+"Using the complement rule: If P(A) = 0.014, then P(not A) = 1.0 - 0.014 = 0.","Using the complement rule: If P(A) = 0.311, then P(not A) = 1.0 - 0.311 = 0.",28774,28784,complement
+"Using the complement rule: If P(A) = 0.968, then P(not A) = 1.0 - 0.968 = 0.","Using the complement rule: If P(A) = 0.455, then P(not A) = 1.0 - 0.455 = 0.",28734,28782,complement
+"Using the complement rule: If P(A) = 0.492, then P(not A) = 1.0 - 0.492 = 0.","Using the complement rule: If P(A) = 0.225, then P(not A) = 1.0 - 0.225 = 0.",28782,28787,complement
+"Using the complement rule: If P(A) = 0.061, then P(not A) = 1.0 - 0.061 = 0.","Using the complement rule: If P(A) = 0.442, then P(not A) = 1.0 - 0.442 = 0.",28774,28782,complement
+"Using the complement rule: If P(A) = 0.459, then P(not A) = 1.0 - 0.459 = 0.","Using the complement rule: If P(A) = 0.981, then P(not A) = 1.0 - 0.981 = 0.",28782,28734,complement
+"Using the complement rule: If P(A) = 0.869, then P(not A) = 1.0 - 0.869 = 0.","Using the complement rule: If P(A) = 0.992, then P(not A) = 1.0 - 0.992 = 0.",28740,28734,complement
+"Using the complement rule: If P(A) = 0.067, then P(not A) = 1.0 - 0.067 = 0.","Using the complement rule: If P(A) = 0.983, then P(not A) = 1.0 - 0.983 = 0.",28774,28734,complement
+"Using the complement rule: If P(A) = 0.629, then P(not A) = 1.0 - 0.629 = 0.","Using the complement rule: If P(A) = 0.982, then P(not A) = 1.0 - 0.982 = 0.",28770,28734,complement
+"Using the complement rule: If P(A) = 0.623, then P(not A) = 1.0 - 0.623 = 0.","Using the complement rule: If P(A) = 0.074, then P(not A) = 1.0 - 0.074 = 0.",28770,28774,complement
+"Using the complement rule: If P(A) = 0.138, then P(not A) = 1.0 - 0.138 = 0.","Using the complement rule: If P(A) = 0.819, then P(not A) = 1.0 - 0.819 = 0.",28783,28740,complement
+"Using the complement rule: If P(A) = 0.531, then P(not A) = 1.0 - 0.531 = 0.","Using the complement rule: If P(A) = 0.778, then P(not A) = 1.0 - 0.778 = 0.",28781,28750,complement
+"Using the complement rule: If P(A) = 0.686, then P(not A) = 1.0 - 0.686 = 0.","Using the complement rule: If P(A) = 0.513, then P(not A) = 1.0 - 0.513 = 0.",28770,28781,complement
+"Using the complement rule: If P(A) = 0.807, then P(not A) = 1.0 - 0.807 = 0.","Using the complement rule: If P(A) = 0.538, then P(not A) = 1.0 - 0.538 = 0.",28740,28781,complement
+"Using the complement rule: If P(A) = 0.142, then P(not A) = 1.0 - 0.142 = 0.","Using the complement rule: If P(A) = 0.499, then P(not A) = 1.0 - 0.499 = 0.",28783,28782,complement
+"Using the complement rule: If P(A) = 0.986, then P(not A) = 1.0 - 0.986 = 0.","Using the complement rule: If P(A) = 0.621, then P(not A) = 1.0 - 0.621 = 0.",28734,28770,complement
+"Using the complement rule: If P(A) = 0.136, then P(not A) = 1.0 - 0.136 = 0.","Using the complement rule: If P(A) = 0.255, then P(not A) = 1.0 - 0.255 = 0.",28783,28787,complement
+"Using the complement rule: If P(A) = 0.765, then P(not A) = 1.0 - 0.765 = 0.","Using the complement rule: If P(A) = 0.369, then P(not A) = 1.0 - 0.369 = 0.",28750,28784,complement
+"Using the complement rule: If P(A) = 0.708, then P(not A) = 1.0 - 0.708 = 0.","Using the complement rule: If P(A) = 0.661, then P(not A) = 1.0 - 0.661 = 0.",28750,28770,complement
+"Using the complement rule: If P(A) = 0.464, then P(not A) = 1.0 - 0.464 = 0.","Using the complement rule: If P(A) = 0.717, then P(not A) = 1.0 - 0.717 = 0.",28782,28750,complement
+"Using the complement rule: If P(A) = 0.221, then P(not A) = 1.0 - 0.221 = 0.","Using the complement rule: If P(A) = 0.153, then P(not A) = 1.0 - 0.153 = 0.",28787,28783,complement
+"Using the complement rule: If P(A) = 0.084, then P(not A) = 1.0 - 0.084 = 0.","Using the complement rule: If P(A) = 0.525, then P(not A) = 1.0 - 0.525 = 0.",28774,28781,complement
+"Using the complement rule: If P(A) = 0.885, then P(not A) = 1.0 - 0.885 = 0.","Using the complement rule: If P(A) = 0.295, then P(not A) = 1.0 - 0.295 = 0.",28740,28787,complement
+"Using the complement rule: If P(A) = 0.376, then P(not A) = 1.0 - 0.376 = 0.","Using the complement rule: If P(A) = 0.431, then P(not A) = 1.0 - 0.431 = 0.",28784,28782,complement
+"Using the complement rule: If P(A) = 0.644, then P(not A) = 1.0 - 0.644 = 0.","Using the complement rule: If P(A) = 0.284, then P(not A) = 1.0 - 0.284 = 0.",28770,28787,complement
+"Using the complement rule: If P(A) = 0.657, then P(not A) = 1.0 - 0.657 = 0.","Using the complement rule: If P(A) = 0.707, then P(not A) = 1.0 - 0.707 = 0.",28770,28750,complement
+"Using the complement rule: If P(A) = 0.699, then P(not A) = 1.0 - 0.699 = 0.","Using the complement rule: If P(A) = 0.433, then P(not A) = 1.0 - 0.433 = 0.",28770,28782,complement
+"Using the complement rule: If P(A) = 0.265, then P(not A) = 1.0 - 0.265 = 0.","Using the complement rule: If P(A) = 0.842, then P(not A) = 1.0 - 0.842 = 0.",28787,28740,complement
+"Using the complement rule: If P(A) = 0.921, then P(not A) = 1.0 - 0.921 = 0.","Using the complement rule: If P(A) = 0.677, then P(not A) = 1.0 - 0.677 = 0.",28734,28770,complement
+"Using the complement rule: If P(A) = 0.092, then P(not A) = 1.0 - 0.092 = 0.","Using the complement rule: If P(A) = 0.568, then P(not A) = 1.0 - 0.568 = 0.",28774,28781,complement
+"Using the complement rule: If P(A) = 0.828, then P(not A) = 1.0 - 0.828 = 0.","Using the complement rule: If P(A) = 0.017, then P(not A) = 1.0 - 0.017 = 0.",28740,28774,complement
+"Using the complement rule: If P(A) = 0.631, then P(not A) = 1.0 - 0.631 = 0.","Using the complement rule: If P(A) = 0.808, then P(not A) = 1.0 - 0.808 = 0.",28770,28740,complement
+"Using the complement rule: If P(A) = 0.295, then P(not A) = 1.0 - 0.295 = 0.","Using the complement rule: If P(A) = 0.119, then P(not A) = 1.0 - 0.119 = 0.",28787,28783,complement
+"Using the complement rule: If P(A) = 0.971, then P(not A) = 1.0 - 0.971 = 0.","Using the complement rule: If P(A) = 0.283, then P(not A) = 1.0 - 0.283 = 0.",28734,28787,complement
+We sum the disjoint probabilities: 0.819 + 0.023 = 0.,We sum the disjoint probabilities: 0.413 + 0.143 = 0.,28783,28782,summation
+We sum the disjoint probabilities: 0.132 + 0.571 = 0.,We sum the disjoint probabilities: 0.095 + 0.734 = 0.,28787,28783,summation
+We sum the disjoint probabilities: 0.795 + 0.044 = 0.,We sum the disjoint probabilities: 0.089 + 0.865 = 0.,28783,28774,summation
+We sum the disjoint probabilities: 0.468 + 0.273 = 0.,We sum the disjoint probabilities: 0.188 + 0.786 = 0.,28787,28774,summation
+We sum the disjoint probabilities: 0.112 + 0.301 = 0.,We sum the disjoint probabilities: 0.206 + 0.086 = 0.,28781,28750,summation
+We sum the disjoint probabilities: 0.042 + 0.736 = 0.,We sum the disjoint probabilities: 0.056 + 0.507 = 0.,28787,28782,summation
+We sum the disjoint probabilities: 0.046 + 0.163 = 0.,We sum the disjoint probabilities: 0.899 + 0.077 = 0.,28750,28774,summation
+We sum the disjoint probabilities: 0.471 + 0.517 = 0.,We sum the disjoint probabilities: 0.809 + 0.069 = 0.,28774,28783,summation
+We sum the disjoint probabilities: 0.093 + 0.202 = 0.,We sum the disjoint probabilities: 0.136 + 0.057 = 0.,28750,28740,summation
+We sum the disjoint probabilities: 0.137 + 0.041 = 0.,We sum the disjoint probabilities: 0.131 + 0.667 = 0.,28740,28787,summation
+We sum the disjoint probabilities: 0.585 + 0.246 = 0.,We sum the disjoint probabilities: 0.062 + 0.122 = 0.,28783,28740,summation
+We sum the disjoint probabilities: 0.052 + 0.641 = 0.,We sum the disjoint probabilities: 0.084 + 0.904 = 0.,28784,28774,summation
+We sum the disjoint probabilities: 0.399 + 0.204 = 0.,We sum the disjoint probabilities: 0.582 + 0.247 = 0.,28784,28783,summation
+We sum the disjoint probabilities: 0.332 + 0.144 = 0.,We sum the disjoint probabilities: 0.044 + 0.058 = 0.,28781,28740,summation
+We sum the disjoint probabilities: 0.248 + 0.585 = 0.,We sum the disjoint probabilities: 0.413 + 0.496 = 0.,28783,28774,summation
+We sum the disjoint probabilities: 0.205 + 0.493 = 0.,We sum the disjoint probabilities: 0.084 + 0.287 = 0.,28784,28770,summation
+We sum the disjoint probabilities: 0.018 + 0.774 = 0.,We sum the disjoint probabilities: 0.009 + 0.583 = 0.,28787,28782,summation
+We sum the disjoint probabilities: 0.073 + 0.495 = 0.,We sum the disjoint probabilities: 0.281 + 0.643 = 0.,28782,28774,summation
+We sum the disjoint probabilities: 0.169 + 0.642 = 0.,We sum the disjoint probabilities: 0.108 + 0.127 = 0.,28783,28750,summation
+We sum the disjoint probabilities: 0.521 + 0.211 = 0.,We sum the disjoint probabilities: 0.011 + 0.436 = 0.,28787,28781,summation
+We sum the disjoint probabilities: 0.371 + 0.047 = 0.,We sum the disjoint probabilities: 0.196 + 0.558 = 0.,28781,28787,summation
+We sum the disjoint probabilities: 0.882 + 0.083 = 0.,We sum the disjoint probabilities: 0.243 + 0.355 = 0.,28774,28782,summation
+We sum the disjoint probabilities: 0.102 + 0.375 = 0.,We sum the disjoint probabilities: 0.163 + 0.105 = 0.,28781,28750,summation
+We sum the disjoint probabilities: 0.208 + 0.085 = 0.,We sum the disjoint probabilities: 0.447 + 0.145 = 0.,28750,28782,summation
+We sum the disjoint probabilities: 0.318 + 0.023 = 0.,We sum the disjoint probabilities: 0.022 + 0.682 = 0.,28770,28787,summation
+We sum the disjoint probabilities: 0.483 + 0.303 = 0.,We sum the disjoint probabilities: 0.556 + 0.362 = 0.,28787,28774,summation
+We sum the disjoint probabilities: 0.412 + 0.469 = 0.,We sum the disjoint probabilities: 0.011 + 0.143 = 0.,28783,28740,summation
+We sum the disjoint probabilities: 0.411 + 0.277 = 0.,We sum the disjoint probabilities: 0.302 + 0.686 = 0.,28784,28774,summation
+We sum the disjoint probabilities: 0.856 + 0.021 = 0.,We sum the disjoint probabilities: 0.449 + 0.156 = 0.,28783,28784,summation
+We sum the disjoint probabilities: 0.155 + 0.573 = 0.,We sum the disjoint probabilities: 0.038 + 0.305 = 0.,28787,28770,summation
+We sum the disjoint probabilities: 0.013 + 0.548 = 0.,We sum the disjoint probabilities: 0.174 + 0.139 = 0.,28782,28770,summation
+We sum the disjoint probabilities: 0.327 + 0.111 = 0.,We sum the disjoint probabilities: 0.528 + 0.037 = 0.,28781,28782,summation
+We sum the disjoint probabilities: 0.417 + 0.322 = 0.,We sum the disjoint probabilities: 0.334 + 0.594 = 0.,28787,28774,summation
+We sum the disjoint probabilities: 0.367 + 0.559 = 0.,We sum the disjoint probabilities: 0.348 + 0.219 = 0.,28774,28782,summation
+We sum the disjoint probabilities: 0.126 + 0.849 = 0.,We sum the disjoint probabilities: 0.297 + 0.426 = 0.,28774,28787,summation
+We sum the disjoint probabilities: 0.397 + 0.412 = 0.,We sum the disjoint probabilities: 0.264 + 0.292 = 0.,28783,28782,summation
+We sum the disjoint probabilities: 0.206 + 0.589 = 0.,We sum the disjoint probabilities: 0.501 + 0.394 = 0.,28787,28783,summation
+We sum the disjoint probabilities: 0.245 + 0.543 = 0.,We sum the disjoint probabilities: 0.205 + 0.637 = 0.,28787,28783,summation
+We sum the disjoint probabilities: 0.049 + 0.125 = 0.,We sum the disjoint probabilities: 0.407 + 0.025 = 0.,28740,28781,summation
+We sum the disjoint probabilities: 0.009 + 0.248 = 0.,We sum the disjoint probabilities: 0.251 + 0.698 = 0.,28750,28774,summation
+We sum the disjoint probabilities: 0.699 + 0.158 = 0.,We sum the disjoint probabilities: 0.374 + 0.128 = 0.,28783,28782,summation
+We sum the disjoint probabilities: 0.547 + 0.192 = 0.,We sum the disjoint probabilities: 0.297 + 0.369 = 0.,28787,28784,summation
+We sum the disjoint probabilities: 0.142 + 0.165 = 0.,We sum the disjoint probabilities: 0.125 + 0.756 = 0.,28770,28783,summation
+We sum the disjoint probabilities: 0.058 + 0.638 = 0.,We sum the disjoint probabilities: 0.055 + 0.843 = 0.,28784,28783,summation
+We sum the disjoint probabilities: 0.039 + 0.272 = 0.,We sum the disjoint probabilities: 0.396 + 0.191 = 0.,28770,28782,summation
+We sum the disjoint probabilities: 0.547 + 0.327 = 0.,We sum the disjoint probabilities: 0.014 + 0.688 = 0.,28783,28787,summation
+We sum the disjoint probabilities: 0.878 + 0.088 = 0.,We sum the disjoint probabilities: 0.209 + 0.333 = 0.,28774,28782,summation
+We sum the disjoint probabilities: 0.224 + 0.595 = 0.,We sum the disjoint probabilities: 0.697 + 0.036 = 0.,28783,28787,summation
+We sum the disjoint probabilities: 0.336 + 0.159 = 0.,We sum the disjoint probabilities: 0.668 + 0.225 = 0.,28781,28783,summation
+We sum the disjoint probabilities: 0.436 + 0.286 = 0.,We sum the disjoint probabilities: 0.877 + 0.099 = 0.,28787,28774,summation
+We sum the disjoint probabilities: 0.314 + 0.124 = 0.,We sum the disjoint probabilities: 0.037 + 0.905 = 0.,28781,28774,summation
+We sum the disjoint probabilities: 0.097 + 0.748 = 0.,We sum the disjoint probabilities: 0.923 + 0.033 = 0.,28783,28774,summation
+We sum the disjoint probabilities: 0.548 + 0.175 = 0.,We sum the disjoint probabilities: 0.058 + 0.201 = 0.,28787,28750,summation
+We sum the disjoint probabilities: 0.517 + 0.459 = 0.,We sum the disjoint probabilities: 0.392 + 0.176 = 0.,28774,28782,summation
+We sum the disjoint probabilities: 0.434 + 0.078 = 0.,We sum the disjoint probabilities: 0.663 + 0.231 = 0.,28782,28783,summation
+We sum the disjoint probabilities: 0.182 + 0.347 = 0.,We sum the disjoint probabilities: 0.855 + 0.063 = 0.,28782,28774,summation
+We sum the disjoint probabilities: 0.648 + 0.127 = 0.,We sum the disjoint probabilities: 0.075 + 0.372 = 0.,28787,28781,summation
+We sum the disjoint probabilities: 0.038 + 0.885 = 0.,We sum the disjoint probabilities: 0.272 + 0.475 = 0.,28774,28787,summation
+We sum the disjoint probabilities: 0.436 + 0.149 = 0.,We sum the disjoint probabilities: 0.772 + 0.086 = 0.,28782,28783,summation
+We sum the disjoint probabilities: 0.252 + 0.513 = 0.,We sum the disjoint probabilities: 0.697 + 0.299 = 0.,28787,28774,summation
+We sum the disjoint probabilities: 0.245 + 0.414 = 0.,We sum the disjoint probabilities: 0.712 + 0.195 = 0.,28784,28774,summation
+We sum the disjoint probabilities: 0.667 + 0.209 = 0.,We sum the disjoint probabilities: 0.372 + 0.245 = 0.,28783,28784,summation
+We sum the disjoint probabilities: 0.234 + 0.609 = 0.,We sum the disjoint probabilities: 0.052 + 0.647 = 0.,28783,28784,summation
+We sum the disjoint probabilities: 0.693 + 0.292 = 0.,We sum the disjoint probabilities: 0.021 + 0.456 = 0.,28774,28781,summation
+We sum the disjoint probabilities: 0.802 + 0.021 = 0.,We sum the disjoint probabilities: 0.284 + 0.167 = 0.,28783,28781,summation
+We sum the disjoint probabilities: 0.213 + 0.313 = 0.,We sum the disjoint probabilities: 0.699 + 0.013 = 0.,28782,28787,summation
+We sum the disjoint probabilities: 0.231 + 0.427 = 0.,We sum the disjoint probabilities: 0.526 + 0.458 = 0.,28784,28774,summation
+We sum the disjoint probabilities: 0.101 + 0.208 = 0.,We sum the disjoint probabilities: 0.528 + 0.267 = 0.,28770,28787,summation
+We sum the disjoint probabilities: 0.554 + 0.203 = 0.,We sum the disjoint probabilities: 0.761 + 0.191 = 0.,28787,28774,summation
+We sum the disjoint probabilities: 0.054 + 0.429 = 0.,We sum the disjoint probabilities: 0.252 + 0.464 = 0.,28781,28787,summation
+We sum the disjoint probabilities: 0.035 + 0.787 = 0.,We sum the disjoint probabilities: 0.232 + 0.013 = 0.,28783,28750,summation
+We sum the disjoint probabilities: 0.189 + 0.757 = 0.,We sum the disjoint probabilities: 0.046 + 0.126 = 0.,28774,28740,summation
+We sum the disjoint probabilities: 0.713 + 0.103 = 0.,We sum the disjoint probabilities: 0.014 + 0.721 = 0.,28783,28787,summation
+We sum the disjoint probabilities: 0.342 + 0.139 = 0.,We sum the disjoint probabilities: 0.206 + 0.771 = 0.,28781,28774,summation
+We sum the disjoint probabilities: 0.237 + 0.444 = 0.,We sum the disjoint probabilities: 0.555 + 0.428 = 0.,28784,28774,summation
+We sum the disjoint probabilities: 0.301 + 0.645 = 0.,We sum the disjoint probabilities: 0.436 + 0.026 = 0.,28774,28781,summation
+We sum the disjoint probabilities: 0.296 + 0.063 = 0.,We sum the disjoint probabilities: 0.289 + 0.653 = 0.,28770,28774,summation
+We sum the disjoint probabilities: 0.106 + 0.025 = 0.,We sum the disjoint probabilities: 0.622 + 0.141 = 0.,28740,28787,summation
+We sum the disjoint probabilities: 0.102 + 0.687 = 0.,We sum the disjoint probabilities: 0.264 + 0.221 = 0.,28787,28781,summation
+We sum the disjoint probabilities: 0.297 + 0.044 = 0.,We sum the disjoint probabilities: 0.441 + 0.277 = 0.,28770,28787,summation
+We sum the disjoint probabilities: 0.113 + 0.784 = 0.,We sum the disjoint probabilities: 0.171 + 0.503 = 0.,28783,28784,summation
+We sum the disjoint probabilities: 0.412 + 0.499 = 0.,We sum the disjoint probabilities: 0.192 + 0.604 = 0.,28774,28787,summation
+We sum the disjoint probabilities: 0.251 + 0.566 = 0.,We sum the disjoint probabilities: 0.289 + 0.137 = 0.,28783,28781,summation
+We sum the disjoint probabilities: 0.114 + 0.232 = 0.,We sum the disjoint probabilities: 0.106 + 0.078 = 0.,28770,28740,summation
+We sum the disjoint probabilities: 0.535 + 0.048 = 0.,We sum the disjoint probabilities: 0.778 + 0.173 = 0.,28782,28774,summation
+We sum the disjoint probabilities: 0.176 + 0.416 = 0.,We sum the disjoint probabilities: 0.079 + 0.374 = 0.,28782,28781,summation
+We sum the disjoint probabilities: 0.138 + 0.357 = 0.,We sum the disjoint probabilities: 0.274 + 0.634 = 0.,28781,28774,summation
+We sum the disjoint probabilities: 0.333 + 0.506 = 0.,We sum the disjoint probabilities: 0.054 + 0.179 = 0.,28783,28750,summation
+We sum the disjoint probabilities: 0.411 + 0.067 = 0.,We sum the disjoint probabilities: 0.541 + 0.137 = 0.,28781,28784,summation
+We sum the disjoint probabilities: 0.808 + 0.148 = 0.,We sum the disjoint probabilities: 0.052 + 0.406 = 0.,28774,28781,summation
+We sum the disjoint probabilities: 0.157 + 0.036 = 0.,We sum the disjoint probabilities: 0.305 + 0.199 = 0.,28740,28782,summation
+We sum the disjoint probabilities: 0.204 + 0.227 = 0.,We sum the disjoint probabilities: 0.063 + 0.814 = 0.,28781,28783,summation
+We sum the disjoint probabilities: 0.157 + 0.132 = 0.,We sum the disjoint probabilities: 0.326 + 0.058 = 0.,28750,28770,summation
+We sum the disjoint probabilities: 0.746 + 0.037 = 0.,We sum the disjoint probabilities: 0.789 + 0.024 = 0.,28787,28783,summation
+We sum the disjoint probabilities: 0.277 + 0.286 = 0.,We sum the disjoint probabilities: 0.282 + 0.185 = 0.,28782,28781,summation
+We sum the disjoint probabilities: 0.121 + 0.443 = 0.,We sum the disjoint probabilities: 0.978 + 0.017 = 0.,28782,28774,summation
+We sum the disjoint probabilities: 0.106 + 0.847 = 0.,We sum the disjoint probabilities: 0.265 + 0.508 = 0.,28774,28787,summation
+We sum the disjoint probabilities: 0.006 + 0.796 = 0.,We sum the disjoint probabilities: 0.014 + 0.117 = 0.,28783,28740,summation
+We sum the disjoint probabilities: 0.615 + 0.091 = 0.,We sum the disjoint probabilities: 0.551 + 0.133 = 0.,28787,28784,summation
+We sum the disjoint probabilities: 0.253 + 0.453 = 0.,We sum the disjoint probabilities: 0.014 + 0.425 = 0.,28787,28781,summation

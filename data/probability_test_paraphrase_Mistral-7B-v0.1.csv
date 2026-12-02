@@ -1,0 +1,1601 @@
+clean,corrupted,correct_idx,incorrect_idx,task,template_id
+"Probability comparison: Event A = 6%, Event B = 94%. The more likely event is Event","Probability comparison: Event A = 94%, Event B = 6%. The more likely event is Event",365,330,comparison,T1_structured
+"Probability comparison: Event A = 19%, Event B = 81%. The more likely event is Event","Probability comparison: Event A = 81%, Event B = 19%. The more likely event is Event",365,330,comparison,T1_structured
+"Probability comparison: Event A = 19%, Event B = 81%. The more likely event is Event","Probability comparison: Event A = 81%, Event B = 19%. The more likely event is Event",365,330,comparison,T1_structured
+"Probability comparison: Event A = 19%, Event B = 81%. The more likely event is Event","Probability comparison: Event A = 81%, Event B = 19%. The more likely event is Event",365,330,comparison,T1_structured
+"Probability comparison: Event A = 12%, Event B = 88%. The more likely event is Event","Probability comparison: Event A = 88%, Event B = 12%. The more likely event is Event",365,330,comparison,T1_structured
+"Probability comparison: Event A = 88%, Event B = 12%. The more likely event is Event","Probability comparison: Event A = 12%, Event B = 88%. The more likely event is Event",330,365,comparison,T1_structured
+"Probability comparison: Event A = 6%, Event B = 94%. The more likely event is Event","Probability comparison: Event A = 94%, Event B = 6%. The more likely event is Event",365,330,comparison,T1_structured
+"Probability comparison: Event A = 92%, Event B = 8%. The more likely event is Event","Probability comparison: Event A = 8%, Event B = 92%. The more likely event is Event",330,365,comparison,T1_structured
+"Probability comparison: Event A = 12%, Event B = 88%. The more likely event is Event","Probability comparison: Event A = 88%, Event B = 12%. The more likely event is Event",365,330,comparison,T1_structured
+"Probability comparison: Event A = 8%, Event B = 92%. The more likely event is Event","Probability comparison: Event A = 92%, Event B = 8%. The more likely event is Event",365,330,comparison,T1_structured
+"Probability comparison: Event A = 8%, Event B = 92%. The more likely event is Event","Probability comparison: Event A = 92%, Event B = 8%. The more likely event is Event",365,330,comparison,T1_structured
+"Probability comparison: Event A = 74%, Event B = 26%. The more likely event is Event","Probability comparison: Event A = 26%, Event B = 74%. The more likely event is Event",330,365,comparison,T1_structured
+"Probability comparison: Event A = 78%, Event B = 22%. The more likely event is Event","Probability comparison: Event A = 22%, Event B = 78%. The more likely event is Event",330,365,comparison,T1_structured
+"Probability comparison: Event A = 91%, Event B = 9%. The more likely event is Event","Probability comparison: Event A = 9%, Event B = 91%. The more likely event is Event",330,365,comparison,T1_structured
+"Probability comparison: Event A = 80%, Event B = 20%. The more likely event is Event","Probability comparison: Event A = 20%, Event B = 80%. The more likely event is Event",330,365,comparison,T1_structured
+"Probability comparison: Event A = 8%, Event B = 92%. The more likely event is Event","Probability comparison: Event A = 92%, Event B = 8%. The more likely event is Event",365,330,comparison,T1_structured
+"Probability comparison: Event A = 81%, Event B = 19%. The more likely event is Event","Probability comparison: Event A = 19%, Event B = 81%. The more likely event is Event",330,365,comparison,T1_structured
+"Probability comparison: Event A = 74%, Event B = 26%. The more likely event is Event","Probability comparison: Event A = 26%, Event B = 74%. The more likely event is Event",330,365,comparison,T1_structured
+"Probability comparison: Event A = 91%, Event B = 9%. The more likely event is Event","Probability comparison: Event A = 9%, Event B = 91%. The more likely event is Event",330,365,comparison,T1_structured
+"Probability comparison: Event A = 80%, Event B = 20%. The more likely event is Event","Probability comparison: Event A = 20%, Event B = 80%. The more likely event is Event",330,365,comparison,T1_structured
+"Probability comparison: Event A = 80%, Event B = 20%. The more likely event is Event","Probability comparison: Event A = 20%, Event B = 80%. The more likely event is Event",330,365,comparison,T1_structured
+"Probability comparison: Event A = 28%, Event B = 72%. The more likely event is Event","Probability comparison: Event A = 72%, Event B = 28%. The more likely event is Event",365,330,comparison,T1_structured
+"Probability comparison: Event A = 28%, Event B = 72%. The more likely event is Event","Probability comparison: Event A = 72%, Event B = 28%. The more likely event is Event",365,330,comparison,T1_structured
+"Probability comparison: Event A = 9%, Event B = 91%. The more likely event is Event","Probability comparison: Event A = 91%, Event B = 9%. The more likely event is Event",365,330,comparison,T1_structured
+"Probability comparison: Event A = 81%, Event B = 19%. The more likely event is Event","Probability comparison: Event A = 19%, Event B = 81%. The more likely event is Event",330,365,comparison,T1_structured
+"Probability comparison: Event A = 74%, Event B = 26%. The more likely event is Event","Probability comparison: Event A = 26%, Event B = 74%. The more likely event is Event",330,365,comparison,T1_structured
+"Probability comparison: Event A = 9%, Event B = 91%. The more likely event is Event","Probability comparison: Event A = 91%, Event B = 9%. The more likely event is Event",365,330,comparison,T1_structured
+"Probability comparison: Event A = 19%, Event B = 81%. The more likely event is Event","Probability comparison: Event A = 81%, Event B = 19%. The more likely event is Event",365,330,comparison,T1_structured
+"Probability comparison: Event A = 8%, Event B = 92%. The more likely event is Event","Probability comparison: Event A = 92%, Event B = 8%. The more likely event is Event",365,330,comparison,T1_structured
+"Probability comparison: Event A = 9%, Event B = 91%. The more likely event is Event","Probability comparison: Event A = 91%, Event B = 9%. The more likely event is Event",365,330,comparison,T1_structured
+"Probability comparison: Event A = 12%, Event B = 88%. The more likely event is Event","Probability comparison: Event A = 88%, Event B = 12%. The more likely event is Event",365,330,comparison,T1_structured
+"Probability comparison: Event A = 28%, Event B = 72%. The more likely event is Event","Probability comparison: Event A = 72%, Event B = 28%. The more likely event is Event",365,330,comparison,T1_structured
+"Probability comparison: Event A = 74%, Event B = 26%. The more likely event is Event","Probability comparison: Event A = 26%, Event B = 74%. The more likely event is Event",330,365,comparison,T1_structured
+"Probability comparison: Event A = 88%, Event B = 12%. The more likely event is Event","Probability comparison: Event A = 12%, Event B = 88%. The more likely event is Event",330,365,comparison,T1_structured
+"Probability comparison: Event A = 78%, Event B = 22%. The more likely event is Event","Probability comparison: Event A = 22%, Event B = 78%. The more likely event is Event",330,365,comparison,T1_structured
+"Probability comparison: Event A = 78%, Event B = 22%. The more likely event is Event","Probability comparison: Event A = 22%, Event B = 78%. The more likely event is Event",330,365,comparison,T1_structured
+"Probability comparison: Event A = 94%, Event B = 6%. The more likely event is Event","Probability comparison: Event A = 6%, Event B = 94%. The more likely event is Event",330,365,comparison,T1_structured
+"Probability comparison: Event A = 74%, Event B = 26%. The more likely event is Event","Probability comparison: Event A = 26%, Event B = 74%. The more likely event is Event",330,365,comparison,T1_structured
+"Probability comparison: Event A = 92%, Event B = 8%. The more likely event is Event","Probability comparison: Event A = 8%, Event B = 92%. The more likely event is Event",330,365,comparison,T1_structured
+"Probability comparison: Event A = 26%, Event B = 74%. The more likely event is Event","Probability comparison: Event A = 74%, Event B = 26%. The more likely event is Event",365,330,comparison,T1_structured
+"Probability comparison: Event A = 8%, Event B = 92%. The more likely event is Event","Probability comparison: Event A = 92%, Event B = 8%. The more likely event is Event",365,330,comparison,T1_structured
+"Probability comparison: Event A = 8%, Event B = 92%. The more likely event is Event","Probability comparison: Event A = 92%, Event B = 8%. The more likely event is Event",365,330,comparison,T1_structured
+"Probability comparison: Event A = 88%, Event B = 12%. The more likely event is Event","Probability comparison: Event A = 12%, Event B = 88%. The more likely event is Event",330,365,comparison,T1_structured
+"Probability comparison: Event A = 28%, Event B = 72%. The more likely event is Event","Probability comparison: Event A = 72%, Event B = 28%. The more likely event is Event",365,330,comparison,T1_structured
+"Probability comparison: Event A = 6%, Event B = 94%. The more likely event is Event","Probability comparison: Event A = 94%, Event B = 6%. The more likely event is Event",365,330,comparison,T1_structured
+"Probability comparison: Event A = 22%, Event B = 78%. The more likely event is Event","Probability comparison: Event A = 78%, Event B = 22%. The more likely event is Event",365,330,comparison,T1_structured
+"Probability comparison: Event A = 20%, Event B = 80%. The more likely event is Event","Probability comparison: Event A = 80%, Event B = 20%. The more likely event is Event",365,330,comparison,T1_structured
+"Probability comparison: Event A = 91%, Event B = 9%. The more likely event is Event","Probability comparison: Event A = 9%, Event B = 91%. The more likely event is Event",330,365,comparison,T1_structured
+"Probability comparison: Event A = 81%, Event B = 19%. The more likely event is Event","Probability comparison: Event A = 19%, Event B = 81%. The more likely event is Event",330,365,comparison,T1_structured
+"Probability comparison: Event A = 81%, Event B = 19%. The more likely event is Event","Probability comparison: Event A = 19%, Event B = 81%. The more likely event is Event",330,365,comparison,T1_structured
+"Probability comparison: Event A = 91%, Event B = 9%. The more likely event is Event","Probability comparison: Event A = 9%, Event B = 91%. The more likely event is Event",330,365,comparison,T1_structured
+"Probability comparison: Event A = 19%, Event B = 81%. The more likely event is Event","Probability comparison: Event A = 81%, Event B = 19%. The more likely event is Event",365,330,comparison,T1_structured
+"Probability comparison: Event A = 94%, Event B = 6%. The more likely event is Event","Probability comparison: Event A = 6%, Event B = 94%. The more likely event is Event",330,365,comparison,T1_structured
+"Probability comparison: Event A = 94%, Event B = 6%. The more likely event is Event","Probability comparison: Event A = 6%, Event B = 94%. The more likely event is Event",330,365,comparison,T1_structured
+"Probability comparison: Event A = 26%, Event B = 74%. The more likely event is Event","Probability comparison: Event A = 74%, Event B = 26%. The more likely event is Event",365,330,comparison,T1_structured
+"Probability comparison: Event A = 91%, Event B = 9%. The more likely event is Event","Probability comparison: Event A = 9%, Event B = 91%. The more likely event is Event",330,365,comparison,T1_structured
+"Probability comparison: Event A = 94%, Event B = 6%. The more likely event is Event","Probability comparison: Event A = 6%, Event B = 94%. The more likely event is Event",330,365,comparison,T1_structured
+"Probability comparison: Event A = 8%, Event B = 92%. The more likely event is Event","Probability comparison: Event A = 92%, Event B = 8%. The more likely event is Event",365,330,comparison,T1_structured
+"Probability comparison: Event A = 28%, Event B = 72%. The more likely event is Event","Probability comparison: Event A = 72%, Event B = 28%. The more likely event is Event",365,330,comparison,T1_structured
+"Probability comparison: Event A = 19%, Event B = 81%. The more likely event is Event","Probability comparison: Event A = 81%, Event B = 19%. The more likely event is Event",365,330,comparison,T1_structured
+"Probability comparison: Event A = 22%, Event B = 78%. The more likely event is Event","Probability comparison: Event A = 78%, Event B = 22%. The more likely event is Event",365,330,comparison,T1_structured
+"Probability comparison: Event A = 78%, Event B = 22%. The more likely event is Event","Probability comparison: Event A = 22%, Event B = 78%. The more likely event is Event",330,365,comparison,T1_structured
+"Probability comparison: Event A = 22%, Event B = 78%. The more likely event is Event","Probability comparison: Event A = 78%, Event B = 22%. The more likely event is Event",365,330,comparison,T1_structured
+"Probability comparison: Event A = 91%, Event B = 9%. The more likely event is Event","Probability comparison: Event A = 9%, Event B = 91%. The more likely event is Event",330,365,comparison,T1_structured
+"Probability comparison: Event A = 91%, Event B = 9%. The more likely event is Event","Probability comparison: Event A = 9%, Event B = 91%. The more likely event is Event",330,365,comparison,T1_structured
+"Probability comparison: Event A = 91%, Event B = 9%. The more likely event is Event","Probability comparison: Event A = 9%, Event B = 91%. The more likely event is Event",330,365,comparison,T1_structured
+"Probability comparison: Event A = 72%, Event B = 28%. The more likely event is Event","Probability comparison: Event A = 28%, Event B = 72%. The more likely event is Event",330,365,comparison,T1_structured
+"Probability comparison: Event A = 12%, Event B = 88%. The more likely event is Event","Probability comparison: Event A = 88%, Event B = 12%. The more likely event is Event",365,330,comparison,T1_structured
+"Probability comparison: Event A = 28%, Event B = 72%. The more likely event is Event","Probability comparison: Event A = 72%, Event B = 28%. The more likely event is Event",365,330,comparison,T1_structured
+"Probability comparison: Event A = 80%, Event B = 20%. The more likely event is Event","Probability comparison: Event A = 20%, Event B = 80%. The more likely event is Event",330,365,comparison,T1_structured
+"Probability comparison: Event A = 6%, Event B = 94%. The more likely event is Event","Probability comparison: Event A = 94%, Event B = 6%. The more likely event is Event",365,330,comparison,T1_structured
+"Probability comparison: Event A = 12%, Event B = 88%. The more likely event is Event","Probability comparison: Event A = 88%, Event B = 12%. The more likely event is Event",365,330,comparison,T1_structured
+"Probability comparison: Event A = 26%, Event B = 74%. The more likely event is Event","Probability comparison: Event A = 74%, Event B = 26%. The more likely event is Event",365,330,comparison,T1_structured
+"Probability comparison: Event A = 94%, Event B = 6%. The more likely event is Event","Probability comparison: Event A = 6%, Event B = 94%. The more likely event is Event",330,365,comparison,T1_structured
+"Probability comparison: Event A = 74%, Event B = 26%. The more likely event is Event","Probability comparison: Event A = 26%, Event B = 74%. The more likely event is Event",330,365,comparison,T1_structured
+"Probability comparison: Event A = 22%, Event B = 78%. The more likely event is Event","Probability comparison: Event A = 78%, Event B = 22%. The more likely event is Event",365,330,comparison,T1_structured
+"Probability comparison: Event A = 78%, Event B = 22%. The more likely event is Event","Probability comparison: Event A = 22%, Event B = 78%. The more likely event is Event",330,365,comparison,T1_structured
+"Probability comparison: Event A = 9%, Event B = 91%. The more likely event is Event","Probability comparison: Event A = 91%, Event B = 9%. The more likely event is Event",365,330,comparison,T1_structured
+"Probability comparison: Event A = 88%, Event B = 12%. The more likely event is Event","Probability comparison: Event A = 12%, Event B = 88%. The more likely event is Event",330,365,comparison,T1_structured
+"Probability comparison: Event A = 74%, Event B = 26%. The more likely event is Event","Probability comparison: Event A = 26%, Event B = 74%. The more likely event is Event",330,365,comparison,T1_structured
+"Probability comparison: Event A = 19%, Event B = 81%. The more likely event is Event","Probability comparison: Event A = 81%, Event B = 19%. The more likely event is Event",365,330,comparison,T1_structured
+"Probability comparison: Event A = 19%, Event B = 81%. The more likely event is Event","Probability comparison: Event A = 81%, Event B = 19%. The more likely event is Event",365,330,comparison,T1_structured
+"Probability comparison: Event A = 26%, Event B = 74%. The more likely event is Event","Probability comparison: Event A = 74%, Event B = 26%. The more likely event is Event",365,330,comparison,T1_structured
+"Probability comparison: Event A = 78%, Event B = 22%. The more likely event is Event","Probability comparison: Event A = 22%, Event B = 78%. The more likely event is Event",330,365,comparison,T1_structured
+"Probability comparison: Event A = 9%, Event B = 91%. The more likely event is Event","Probability comparison: Event A = 91%, Event B = 9%. The more likely event is Event",365,330,comparison,T1_structured
+"Probability comparison: Event A = 19%, Event B = 81%. The more likely event is Event","Probability comparison: Event A = 81%, Event B = 19%. The more likely event is Event",365,330,comparison,T1_structured
+"Probability comparison: Event A = 19%, Event B = 81%. The more likely event is Event","Probability comparison: Event A = 81%, Event B = 19%. The more likely event is Event",365,330,comparison,T1_structured
+"Probability comparison: Event A = 92%, Event B = 8%. The more likely event is Event","Probability comparison: Event A = 8%, Event B = 92%. The more likely event is Event",330,365,comparison,T1_structured
+"Probability comparison: Event A = 81%, Event B = 19%. The more likely event is Event","Probability comparison: Event A = 19%, Event B = 81%. The more likely event is Event",330,365,comparison,T1_structured
+"Probability comparison: Event A = 80%, Event B = 20%. The more likely event is Event","Probability comparison: Event A = 20%, Event B = 80%. The more likely event is Event",330,365,comparison,T1_structured
+"Probability comparison: Event A = 94%, Event B = 6%. The more likely event is Event","Probability comparison: Event A = 6%, Event B = 94%. The more likely event is Event",330,365,comparison,T1_structured
+"Probability comparison: Event A = 91%, Event B = 9%. The more likely event is Event","Probability comparison: Event A = 9%, Event B = 91%. The more likely event is Event",330,365,comparison,T1_structured
+"Probability comparison: Event A = 22%, Event B = 78%. The more likely event is Event","Probability comparison: Event A = 78%, Event B = 22%. The more likely event is Event",365,330,comparison,T1_structured
+"Probability comparison: Event A = 92%, Event B = 8%. The more likely event is Event","Probability comparison: Event A = 8%, Event B = 92%. The more likely event is Event",330,365,comparison,T1_structured
+"Probability comparison: Event A = 12%, Event B = 88%. The more likely event is Event","Probability comparison: Event A = 88%, Event B = 12%. The more likely event is Event",365,330,comparison,T1_structured
+"Probability comparison: Event A = 92%, Event B = 8%. The more likely event is Event","Probability comparison: Event A = 8%, Event B = 92%. The more likely event is Event",330,365,comparison,T1_structured
+"Probability comparison: Event A = 94%, Event B = 6%. The more likely event is Event","Probability comparison: Event A = 6%, Event B = 94%. The more likely event is Event",330,365,comparison,T1_structured
+"Probability comparison: Event A = 20%, Event B = 80%. The more likely event is Event","Probability comparison: Event A = 80%, Event B = 20%. The more likely event is Event",365,330,comparison,T1_structured
+"Probability comparison: Event A = 12%, Event B = 88%. The more likely event is Event","Probability comparison: Event A = 88%, Event B = 12%. The more likely event is Event",365,330,comparison,T1_structured
+"Probability comparison: Event A = 28%, Event B = 72%. The more likely event is Event","Probability comparison: Event A = 72%, Event B = 28%. The more likely event is Event",365,330,comparison,T1_structured
+"Question: Which has higher probability, Event A (20%) or Event B (80%)?
+Answer: Event","Question: Which has higher probability, Event A (80%) or Event B (20%)?
+Answer: Event",365,330,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (20%) or Event B (80%)?
+Answer: Event","Question: Which has higher probability, Event A (80%) or Event B (20%)?
+Answer: Event",365,330,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (91%) or Event B (9%)?
+Answer: Event","Question: Which has higher probability, Event A (9%) or Event B (91%)?
+Answer: Event",330,365,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (8%) or Event B (92%)?
+Answer: Event","Question: Which has higher probability, Event A (92%) or Event B (8%)?
+Answer: Event",365,330,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (9%) or Event B (91%)?
+Answer: Event","Question: Which has higher probability, Event A (91%) or Event B (9%)?
+Answer: Event",365,330,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (19%) or Event B (81%)?
+Answer: Event","Question: Which has higher probability, Event A (81%) or Event B (19%)?
+Answer: Event",365,330,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (19%) or Event B (81%)?
+Answer: Event","Question: Which has higher probability, Event A (81%) or Event B (19%)?
+Answer: Event",365,330,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (80%) or Event B (20%)?
+Answer: Event","Question: Which has higher probability, Event A (20%) or Event B (80%)?
+Answer: Event",330,365,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (8%) or Event B (92%)?
+Answer: Event","Question: Which has higher probability, Event A (92%) or Event B (8%)?
+Answer: Event",365,330,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (9%) or Event B (91%)?
+Answer: Event","Question: Which has higher probability, Event A (91%) or Event B (9%)?
+Answer: Event",365,330,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (19%) or Event B (81%)?
+Answer: Event","Question: Which has higher probability, Event A (81%) or Event B (19%)?
+Answer: Event",365,330,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (26%) or Event B (74%)?
+Answer: Event","Question: Which has higher probability, Event A (74%) or Event B (26%)?
+Answer: Event",365,330,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (88%) or Event B (12%)?
+Answer: Event","Question: Which has higher probability, Event A (12%) or Event B (88%)?
+Answer: Event",330,365,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (8%) or Event B (92%)?
+Answer: Event","Question: Which has higher probability, Event A (92%) or Event B (8%)?
+Answer: Event",365,330,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (81%) or Event B (19%)?
+Answer: Event","Question: Which has higher probability, Event A (19%) or Event B (81%)?
+Answer: Event",330,365,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (9%) or Event B (91%)?
+Answer: Event","Question: Which has higher probability, Event A (91%) or Event B (9%)?
+Answer: Event",365,330,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (94%) or Event B (6%)?
+Answer: Event","Question: Which has higher probability, Event A (6%) or Event B (94%)?
+Answer: Event",330,365,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (19%) or Event B (81%)?
+Answer: Event","Question: Which has higher probability, Event A (81%) or Event B (19%)?
+Answer: Event",365,330,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (92%) or Event B (8%)?
+Answer: Event","Question: Which has higher probability, Event A (8%) or Event B (92%)?
+Answer: Event",330,365,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (74%) or Event B (26%)?
+Answer: Event","Question: Which has higher probability, Event A (26%) or Event B (74%)?
+Answer: Event",330,365,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (88%) or Event B (12%)?
+Answer: Event","Question: Which has higher probability, Event A (12%) or Event B (88%)?
+Answer: Event",330,365,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (78%) or Event B (22%)?
+Answer: Event","Question: Which has higher probability, Event A (22%) or Event B (78%)?
+Answer: Event",330,365,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (6%) or Event B (94%)?
+Answer: Event","Question: Which has higher probability, Event A (94%) or Event B (6%)?
+Answer: Event",365,330,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (26%) or Event B (74%)?
+Answer: Event","Question: Which has higher probability, Event A (74%) or Event B (26%)?
+Answer: Event",365,330,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (22%) or Event B (78%)?
+Answer: Event","Question: Which has higher probability, Event A (78%) or Event B (22%)?
+Answer: Event",365,330,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (72%) or Event B (28%)?
+Answer: Event","Question: Which has higher probability, Event A (28%) or Event B (72%)?
+Answer: Event",330,365,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (91%) or Event B (9%)?
+Answer: Event","Question: Which has higher probability, Event A (9%) or Event B (91%)?
+Answer: Event",330,365,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (20%) or Event B (80%)?
+Answer: Event","Question: Which has higher probability, Event A (80%) or Event B (20%)?
+Answer: Event",365,330,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (72%) or Event B (28%)?
+Answer: Event","Question: Which has higher probability, Event A (28%) or Event B (72%)?
+Answer: Event",330,365,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (8%) or Event B (92%)?
+Answer: Event","Question: Which has higher probability, Event A (92%) or Event B (8%)?
+Answer: Event",365,330,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (12%) or Event B (88%)?
+Answer: Event","Question: Which has higher probability, Event A (88%) or Event B (12%)?
+Answer: Event",365,330,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (20%) or Event B (80%)?
+Answer: Event","Question: Which has higher probability, Event A (80%) or Event B (20%)?
+Answer: Event",365,330,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (81%) or Event B (19%)?
+Answer: Event","Question: Which has higher probability, Event A (19%) or Event B (81%)?
+Answer: Event",330,365,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (88%) or Event B (12%)?
+Answer: Event","Question: Which has higher probability, Event A (12%) or Event B (88%)?
+Answer: Event",330,365,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (20%) or Event B (80%)?
+Answer: Event","Question: Which has higher probability, Event A (80%) or Event B (20%)?
+Answer: Event",365,330,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (88%) or Event B (12%)?
+Answer: Event","Question: Which has higher probability, Event A (12%) or Event B (88%)?
+Answer: Event",330,365,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (94%) or Event B (6%)?
+Answer: Event","Question: Which has higher probability, Event A (6%) or Event B (94%)?
+Answer: Event",330,365,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (20%) or Event B (80%)?
+Answer: Event","Question: Which has higher probability, Event A (80%) or Event B (20%)?
+Answer: Event",365,330,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (88%) or Event B (12%)?
+Answer: Event","Question: Which has higher probability, Event A (12%) or Event B (88%)?
+Answer: Event",330,365,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (22%) or Event B (78%)?
+Answer: Event","Question: Which has higher probability, Event A (78%) or Event B (22%)?
+Answer: Event",365,330,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (26%) or Event B (74%)?
+Answer: Event","Question: Which has higher probability, Event A (74%) or Event B (26%)?
+Answer: Event",365,330,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (78%) or Event B (22%)?
+Answer: Event","Question: Which has higher probability, Event A (22%) or Event B (78%)?
+Answer: Event",330,365,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (78%) or Event B (22%)?
+Answer: Event","Question: Which has higher probability, Event A (22%) or Event B (78%)?
+Answer: Event",330,365,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (9%) or Event B (91%)?
+Answer: Event","Question: Which has higher probability, Event A (91%) or Event B (9%)?
+Answer: Event",365,330,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (28%) or Event B (72%)?
+Answer: Event","Question: Which has higher probability, Event A (72%) or Event B (28%)?
+Answer: Event",365,330,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (72%) or Event B (28%)?
+Answer: Event","Question: Which has higher probability, Event A (28%) or Event B (72%)?
+Answer: Event",330,365,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (74%) or Event B (26%)?
+Answer: Event","Question: Which has higher probability, Event A (26%) or Event B (74%)?
+Answer: Event",330,365,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (8%) or Event B (92%)?
+Answer: Event","Question: Which has higher probability, Event A (92%) or Event B (8%)?
+Answer: Event",365,330,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (91%) or Event B (9%)?
+Answer: Event","Question: Which has higher probability, Event A (9%) or Event B (91%)?
+Answer: Event",330,365,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (19%) or Event B (81%)?
+Answer: Event","Question: Which has higher probability, Event A (81%) or Event B (19%)?
+Answer: Event",365,330,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (74%) or Event B (26%)?
+Answer: Event","Question: Which has higher probability, Event A (26%) or Event B (74%)?
+Answer: Event",330,365,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (88%) or Event B (12%)?
+Answer: Event","Question: Which has higher probability, Event A (12%) or Event B (88%)?
+Answer: Event",330,365,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (78%) or Event B (22%)?
+Answer: Event","Question: Which has higher probability, Event A (22%) or Event B (78%)?
+Answer: Event",330,365,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (81%) or Event B (19%)?
+Answer: Event","Question: Which has higher probability, Event A (19%) or Event B (81%)?
+Answer: Event",330,365,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (74%) or Event B (26%)?
+Answer: Event","Question: Which has higher probability, Event A (26%) or Event B (74%)?
+Answer: Event",330,365,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (8%) or Event B (92%)?
+Answer: Event","Question: Which has higher probability, Event A (92%) or Event B (8%)?
+Answer: Event",365,330,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (8%) or Event B (92%)?
+Answer: Event","Question: Which has higher probability, Event A (92%) or Event B (8%)?
+Answer: Event",365,330,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (81%) or Event B (19%)?
+Answer: Event","Question: Which has higher probability, Event A (19%) or Event B (81%)?
+Answer: Event",330,365,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (19%) or Event B (81%)?
+Answer: Event","Question: Which has higher probability, Event A (81%) or Event B (19%)?
+Answer: Event",365,330,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (74%) or Event B (26%)?
+Answer: Event","Question: Which has higher probability, Event A (26%) or Event B (74%)?
+Answer: Event",330,365,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (20%) or Event B (80%)?
+Answer: Event","Question: Which has higher probability, Event A (80%) or Event B (20%)?
+Answer: Event",365,330,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (78%) or Event B (22%)?
+Answer: Event","Question: Which has higher probability, Event A (22%) or Event B (78%)?
+Answer: Event",330,365,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (6%) or Event B (94%)?
+Answer: Event","Question: Which has higher probability, Event A (94%) or Event B (6%)?
+Answer: Event",365,330,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (78%) or Event B (22%)?
+Answer: Event","Question: Which has higher probability, Event A (22%) or Event B (78%)?
+Answer: Event",330,365,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (28%) or Event B (72%)?
+Answer: Event","Question: Which has higher probability, Event A (72%) or Event B (28%)?
+Answer: Event",365,330,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (6%) or Event B (94%)?
+Answer: Event","Question: Which has higher probability, Event A (94%) or Event B (6%)?
+Answer: Event",365,330,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (8%) or Event B (92%)?
+Answer: Event","Question: Which has higher probability, Event A (92%) or Event B (8%)?
+Answer: Event",365,330,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (74%) or Event B (26%)?
+Answer: Event","Question: Which has higher probability, Event A (26%) or Event B (74%)?
+Answer: Event",330,365,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (88%) or Event B (12%)?
+Answer: Event","Question: Which has higher probability, Event A (12%) or Event B (88%)?
+Answer: Event",330,365,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (80%) or Event B (20%)?
+Answer: Event","Question: Which has higher probability, Event A (20%) or Event B (80%)?
+Answer: Event",330,365,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (88%) or Event B (12%)?
+Answer: Event","Question: Which has higher probability, Event A (12%) or Event B (88%)?
+Answer: Event",330,365,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (74%) or Event B (26%)?
+Answer: Event","Question: Which has higher probability, Event A (26%) or Event B (74%)?
+Answer: Event",330,365,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (74%) or Event B (26%)?
+Answer: Event","Question: Which has higher probability, Event A (26%) or Event B (74%)?
+Answer: Event",330,365,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (80%) or Event B (20%)?
+Answer: Event","Question: Which has higher probability, Event A (20%) or Event B (80%)?
+Answer: Event",330,365,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (74%) or Event B (26%)?
+Answer: Event","Question: Which has higher probability, Event A (26%) or Event B (74%)?
+Answer: Event",330,365,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (80%) or Event B (20%)?
+Answer: Event","Question: Which has higher probability, Event A (20%) or Event B (80%)?
+Answer: Event",330,365,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (80%) or Event B (20%)?
+Answer: Event","Question: Which has higher probability, Event A (20%) or Event B (80%)?
+Answer: Event",330,365,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (91%) or Event B (9%)?
+Answer: Event","Question: Which has higher probability, Event A (9%) or Event B (91%)?
+Answer: Event",330,365,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (92%) or Event B (8%)?
+Answer: Event","Question: Which has higher probability, Event A (8%) or Event B (92%)?
+Answer: Event",330,365,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (9%) or Event B (91%)?
+Answer: Event","Question: Which has higher probability, Event A (91%) or Event B (9%)?
+Answer: Event",365,330,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (12%) or Event B (88%)?
+Answer: Event","Question: Which has higher probability, Event A (88%) or Event B (12%)?
+Answer: Event",365,330,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (26%) or Event B (74%)?
+Answer: Event","Question: Which has higher probability, Event A (74%) or Event B (26%)?
+Answer: Event",365,330,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (74%) or Event B (26%)?
+Answer: Event","Question: Which has higher probability, Event A (26%) or Event B (74%)?
+Answer: Event",330,365,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (9%) or Event B (91%)?
+Answer: Event","Question: Which has higher probability, Event A (91%) or Event B (9%)?
+Answer: Event",365,330,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (12%) or Event B (88%)?
+Answer: Event","Question: Which has higher probability, Event A (88%) or Event B (12%)?
+Answer: Event",365,330,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (78%) or Event B (22%)?
+Answer: Event","Question: Which has higher probability, Event A (22%) or Event B (78%)?
+Answer: Event",330,365,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (94%) or Event B (6%)?
+Answer: Event","Question: Which has higher probability, Event A (6%) or Event B (94%)?
+Answer: Event",330,365,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (81%) or Event B (19%)?
+Answer: Event","Question: Which has higher probability, Event A (19%) or Event B (81%)?
+Answer: Event",330,365,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (19%) or Event B (81%)?
+Answer: Event","Question: Which has higher probability, Event A (81%) or Event B (19%)?
+Answer: Event",365,330,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (28%) or Event B (72%)?
+Answer: Event","Question: Which has higher probability, Event A (72%) or Event B (28%)?
+Answer: Event",365,330,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (22%) or Event B (78%)?
+Answer: Event","Question: Which has higher probability, Event A (78%) or Event B (22%)?
+Answer: Event",365,330,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (9%) or Event B (91%)?
+Answer: Event","Question: Which has higher probability, Event A (91%) or Event B (9%)?
+Answer: Event",365,330,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (88%) or Event B (12%)?
+Answer: Event","Question: Which has higher probability, Event A (12%) or Event B (88%)?
+Answer: Event",330,365,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (78%) or Event B (22%)?
+Answer: Event","Question: Which has higher probability, Event A (22%) or Event B (78%)?
+Answer: Event",330,365,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (88%) or Event B (12%)?
+Answer: Event","Question: Which has higher probability, Event A (12%) or Event B (88%)?
+Answer: Event",330,365,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (20%) or Event B (80%)?
+Answer: Event","Question: Which has higher probability, Event A (80%) or Event B (20%)?
+Answer: Event",365,330,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (91%) or Event B (9%)?
+Answer: Event","Question: Which has higher probability, Event A (9%) or Event B (91%)?
+Answer: Event",330,365,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (81%) or Event B (19%)?
+Answer: Event","Question: Which has higher probability, Event A (19%) or Event B (81%)?
+Answer: Event",330,365,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (92%) or Event B (8%)?
+Answer: Event","Question: Which has higher probability, Event A (8%) or Event B (92%)?
+Answer: Event",330,365,comparison,T2_qa_format
+"Question: Which has higher probability, Event A (26%) or Event B (74%)?
+Answer: Event","Question: Which has higher probability, Event A (74%) or Event B (26%)?
+Answer: Event",365,330,comparison,T2_qa_format
+"Between Option A (9% probability) and Option B (91% probability), the more probable option is Option","Between Option A (91% probability) and Option B (9% probability), the more probable option is Option",365,330,comparison,T3_options
+"Between Option A (6% probability) and Option B (94% probability), the more probable option is Option","Between Option A (94% probability) and Option B (6% probability), the more probable option is Option",365,330,comparison,T3_options
+"Between Option A (28% probability) and Option B (72% probability), the more probable option is Option","Between Option A (72% probability) and Option B (28% probability), the more probable option is Option",365,330,comparison,T3_options
+"Between Option A (74% probability) and Option B (26% probability), the more probable option is Option","Between Option A (26% probability) and Option B (74% probability), the more probable option is Option",330,365,comparison,T3_options
+"Between Option A (26% probability) and Option B (74% probability), the more probable option is Option","Between Option A (74% probability) and Option B (26% probability), the more probable option is Option",365,330,comparison,T3_options
+"Between Option A (92% probability) and Option B (8% probability), the more probable option is Option","Between Option A (8% probability) and Option B (92% probability), the more probable option is Option",330,365,comparison,T3_options
+"Between Option A (9% probability) and Option B (91% probability), the more probable option is Option","Between Option A (91% probability) and Option B (9% probability), the more probable option is Option",365,330,comparison,T3_options
+"Between Option A (26% probability) and Option B (74% probability), the more probable option is Option","Between Option A (74% probability) and Option B (26% probability), the more probable option is Option",365,330,comparison,T3_options
+"Between Option A (78% probability) and Option B (22% probability), the more probable option is Option","Between Option A (22% probability) and Option B (78% probability), the more probable option is Option",330,365,comparison,T3_options
+"Between Option A (12% probability) and Option B (88% probability), the more probable option is Option","Between Option A (88% probability) and Option B (12% probability), the more probable option is Option",365,330,comparison,T3_options
+"Between Option A (22% probability) and Option B (78% probability), the more probable option is Option","Between Option A (78% probability) and Option B (22% probability), the more probable option is Option",365,330,comparison,T3_options
+"Between Option A (22% probability) and Option B (78% probability), the more probable option is Option","Between Option A (78% probability) and Option B (22% probability), the more probable option is Option",365,330,comparison,T3_options
+"Between Option A (91% probability) and Option B (9% probability), the more probable option is Option","Between Option A (9% probability) and Option B (91% probability), the more probable option is Option",330,365,comparison,T3_options
+"Between Option A (20% probability) and Option B (80% probability), the more probable option is Option","Between Option A (80% probability) and Option B (20% probability), the more probable option is Option",365,330,comparison,T3_options
+"Between Option A (20% probability) and Option B (80% probability), the more probable option is Option","Between Option A (80% probability) and Option B (20% probability), the more probable option is Option",365,330,comparison,T3_options
+"Between Option A (6% probability) and Option B (94% probability), the more probable option is Option","Between Option A (94% probability) and Option B (6% probability), the more probable option is Option",365,330,comparison,T3_options
+"Between Option A (20% probability) and Option B (80% probability), the more probable option is Option","Between Option A (80% probability) and Option B (20% probability), the more probable option is Option",365,330,comparison,T3_options
+"Between Option A (81% probability) and Option B (19% probability), the more probable option is Option","Between Option A (19% probability) and Option B (81% probability), the more probable option is Option",330,365,comparison,T3_options
+"Between Option A (91% probability) and Option B (9% probability), the more probable option is Option","Between Option A (9% probability) and Option B (91% probability), the more probable option is Option",330,365,comparison,T3_options
+"Between Option A (19% probability) and Option B (81% probability), the more probable option is Option","Between Option A (81% probability) and Option B (19% probability), the more probable option is Option",365,330,comparison,T3_options
+"Between Option A (72% probability) and Option B (28% probability), the more probable option is Option","Between Option A (28% probability) and Option B (72% probability), the more probable option is Option",330,365,comparison,T3_options
+"Between Option A (28% probability) and Option B (72% probability), the more probable option is Option","Between Option A (72% probability) and Option B (28% probability), the more probable option is Option",365,330,comparison,T3_options
+"Between Option A (81% probability) and Option B (19% probability), the more probable option is Option","Between Option A (19% probability) and Option B (81% probability), the more probable option is Option",330,365,comparison,T3_options
+"Between Option A (6% probability) and Option B (94% probability), the more probable option is Option","Between Option A (94% probability) and Option B (6% probability), the more probable option is Option",365,330,comparison,T3_options
+"Between Option A (9% probability) and Option B (91% probability), the more probable option is Option","Between Option A (91% probability) and Option B (9% probability), the more probable option is Option",365,330,comparison,T3_options
+"Between Option A (28% probability) and Option B (72% probability), the more probable option is Option","Between Option A (72% probability) and Option B (28% probability), the more probable option is Option",365,330,comparison,T3_options
+"Between Option A (72% probability) and Option B (28% probability), the more probable option is Option","Between Option A (28% probability) and Option B (72% probability), the more probable option is Option",330,365,comparison,T3_options
+"Between Option A (12% probability) and Option B (88% probability), the more probable option is Option","Between Option A (88% probability) and Option B (12% probability), the more probable option is Option",365,330,comparison,T3_options
+"Between Option A (81% probability) and Option B (19% probability), the more probable option is Option","Between Option A (19% probability) and Option B (81% probability), the more probable option is Option",330,365,comparison,T3_options
+"Between Option A (88% probability) and Option B (12% probability), the more probable option is Option","Between Option A (12% probability) and Option B (88% probability), the more probable option is Option",330,365,comparison,T3_options
+"Between Option A (94% probability) and Option B (6% probability), the more probable option is Option","Between Option A (6% probability) and Option B (94% probability), the more probable option is Option",330,365,comparison,T3_options
+"Between Option A (88% probability) and Option B (12% probability), the more probable option is Option","Between Option A (12% probability) and Option B (88% probability), the more probable option is Option",330,365,comparison,T3_options
+"Between Option A (8% probability) and Option B (92% probability), the more probable option is Option","Between Option A (92% probability) and Option B (8% probability), the more probable option is Option",365,330,comparison,T3_options
+"Between Option A (92% probability) and Option B (8% probability), the more probable option is Option","Between Option A (8% probability) and Option B (92% probability), the more probable option is Option",330,365,comparison,T3_options
+"Between Option A (91% probability) and Option B (9% probability), the more probable option is Option","Between Option A (9% probability) and Option B (91% probability), the more probable option is Option",330,365,comparison,T3_options
+"Between Option A (91% probability) and Option B (9% probability), the more probable option is Option","Between Option A (9% probability) and Option B (91% probability), the more probable option is Option",330,365,comparison,T3_options
+"Between Option A (26% probability) and Option B (74% probability), the more probable option is Option","Between Option A (74% probability) and Option B (26% probability), the more probable option is Option",365,330,comparison,T3_options
+"Between Option A (28% probability) and Option B (72% probability), the more probable option is Option","Between Option A (72% probability) and Option B (28% probability), the more probable option is Option",365,330,comparison,T3_options
+"Between Option A (91% probability) and Option B (9% probability), the more probable option is Option","Between Option A (9% probability) and Option B (91% probability), the more probable option is Option",330,365,comparison,T3_options
+"Between Option A (28% probability) and Option B (72% probability), the more probable option is Option","Between Option A (72% probability) and Option B (28% probability), the more probable option is Option",365,330,comparison,T3_options
+"Between Option A (20% probability) and Option B (80% probability), the more probable option is Option","Between Option A (80% probability) and Option B (20% probability), the more probable option is Option",365,330,comparison,T3_options
+"Between Option A (81% probability) and Option B (19% probability), the more probable option is Option","Between Option A (19% probability) and Option B (81% probability), the more probable option is Option",330,365,comparison,T3_options
+"Between Option A (9% probability) and Option B (91% probability), the more probable option is Option","Between Option A (91% probability) and Option B (9% probability), the more probable option is Option",365,330,comparison,T3_options
+"Between Option A (6% probability) and Option B (94% probability), the more probable option is Option","Between Option A (94% probability) and Option B (6% probability), the more probable option is Option",365,330,comparison,T3_options
+"Between Option A (94% probability) and Option B (6% probability), the more probable option is Option","Between Option A (6% probability) and Option B (94% probability), the more probable option is Option",330,365,comparison,T3_options
+"Between Option A (88% probability) and Option B (12% probability), the more probable option is Option","Between Option A (12% probability) and Option B (88% probability), the more probable option is Option",330,365,comparison,T3_options
+"Between Option A (92% probability) and Option B (8% probability), the more probable option is Option","Between Option A (8% probability) and Option B (92% probability), the more probable option is Option",330,365,comparison,T3_options
+"Between Option A (80% probability) and Option B (20% probability), the more probable option is Option","Between Option A (20% probability) and Option B (80% probability), the more probable option is Option",330,365,comparison,T3_options
+"Between Option A (22% probability) and Option B (78% probability), the more probable option is Option","Between Option A (78% probability) and Option B (22% probability), the more probable option is Option",365,330,comparison,T3_options
+"Between Option A (88% probability) and Option B (12% probability), the more probable option is Option","Between Option A (12% probability) and Option B (88% probability), the more probable option is Option",330,365,comparison,T3_options
+"Between Option A (78% probability) and Option B (22% probability), the more probable option is Option","Between Option A (22% probability) and Option B (78% probability), the more probable option is Option",330,365,comparison,T3_options
+"Between Option A (26% probability) and Option B (74% probability), the more probable option is Option","Between Option A (74% probability) and Option B (26% probability), the more probable option is Option",365,330,comparison,T3_options
+"Between Option A (22% probability) and Option B (78% probability), the more probable option is Option","Between Option A (78% probability) and Option B (22% probability), the more probable option is Option",365,330,comparison,T3_options
+"Between Option A (80% probability) and Option B (20% probability), the more probable option is Option","Between Option A (20% probability) and Option B (80% probability), the more probable option is Option",330,365,comparison,T3_options
+"Between Option A (6% probability) and Option B (94% probability), the more probable option is Option","Between Option A (94% probability) and Option B (6% probability), the more probable option is Option",365,330,comparison,T3_options
+"Between Option A (12% probability) and Option B (88% probability), the more probable option is Option","Between Option A (88% probability) and Option B (12% probability), the more probable option is Option",365,330,comparison,T3_options
+"Between Option A (80% probability) and Option B (20% probability), the more probable option is Option","Between Option A (20% probability) and Option B (80% probability), the more probable option is Option",330,365,comparison,T3_options
+"Between Option A (94% probability) and Option B (6% probability), the more probable option is Option","Between Option A (6% probability) and Option B (94% probability), the more probable option is Option",330,365,comparison,T3_options
+"Between Option A (88% probability) and Option B (12% probability), the more probable option is Option","Between Option A (12% probability) and Option B (88% probability), the more probable option is Option",330,365,comparison,T3_options
+"Between Option A (94% probability) and Option B (6% probability), the more probable option is Option","Between Option A (6% probability) and Option B (94% probability), the more probable option is Option",330,365,comparison,T3_options
+"Between Option A (9% probability) and Option B (91% probability), the more probable option is Option","Between Option A (91% probability) and Option B (9% probability), the more probable option is Option",365,330,comparison,T3_options
+"Between Option A (74% probability) and Option B (26% probability), the more probable option is Option","Between Option A (26% probability) and Option B (74% probability), the more probable option is Option",330,365,comparison,T3_options
+"Between Option A (80% probability) and Option B (20% probability), the more probable option is Option","Between Option A (20% probability) and Option B (80% probability), the more probable option is Option",330,365,comparison,T3_options
+"Between Option A (6% probability) and Option B (94% probability), the more probable option is Option","Between Option A (94% probability) and Option B (6% probability), the more probable option is Option",365,330,comparison,T3_options
+"Between Option A (20% probability) and Option B (80% probability), the more probable option is Option","Between Option A (80% probability) and Option B (20% probability), the more probable option is Option",365,330,comparison,T3_options
+"Between Option A (81% probability) and Option B (19% probability), the more probable option is Option","Between Option A (19% probability) and Option B (81% probability), the more probable option is Option",330,365,comparison,T3_options
+"Between Option A (26% probability) and Option B (74% probability), the more probable option is Option","Between Option A (74% probability) and Option B (26% probability), the more probable option is Option",365,330,comparison,T3_options
+"Between Option A (20% probability) and Option B (80% probability), the more probable option is Option","Between Option A (80% probability) and Option B (20% probability), the more probable option is Option",365,330,comparison,T3_options
+"Between Option A (20% probability) and Option B (80% probability), the more probable option is Option","Between Option A (80% probability) and Option B (20% probability), the more probable option is Option",365,330,comparison,T3_options
+"Between Option A (8% probability) and Option B (92% probability), the more probable option is Option","Between Option A (92% probability) and Option B (8% probability), the more probable option is Option",365,330,comparison,T3_options
+"Between Option A (91% probability) and Option B (9% probability), the more probable option is Option","Between Option A (9% probability) and Option B (91% probability), the more probable option is Option",330,365,comparison,T3_options
+"Between Option A (12% probability) and Option B (88% probability), the more probable option is Option","Between Option A (88% probability) and Option B (12% probability), the more probable option is Option",365,330,comparison,T3_options
+"Between Option A (74% probability) and Option B (26% probability), the more probable option is Option","Between Option A (26% probability) and Option B (74% probability), the more probable option is Option",330,365,comparison,T3_options
+"Between Option A (9% probability) and Option B (91% probability), the more probable option is Option","Between Option A (91% probability) and Option B (9% probability), the more probable option is Option",365,330,comparison,T3_options
+"Between Option A (28% probability) and Option B (72% probability), the more probable option is Option","Between Option A (72% probability) and Option B (28% probability), the more probable option is Option",365,330,comparison,T3_options
+"Between Option A (9% probability) and Option B (91% probability), the more probable option is Option","Between Option A (91% probability) and Option B (9% probability), the more probable option is Option",365,330,comparison,T3_options
+"Between Option A (81% probability) and Option B (19% probability), the more probable option is Option","Between Option A (19% probability) and Option B (81% probability), the more probable option is Option",330,365,comparison,T3_options
+"Between Option A (74% probability) and Option B (26% probability), the more probable option is Option","Between Option A (26% probability) and Option B (74% probability), the more probable option is Option",330,365,comparison,T3_options
+"Between Option A (6% probability) and Option B (94% probability), the more probable option is Option","Between Option A (94% probability) and Option B (6% probability), the more probable option is Option",365,330,comparison,T3_options
+"Between Option A (9% probability) and Option B (91% probability), the more probable option is Option","Between Option A (91% probability) and Option B (9% probability), the more probable option is Option",365,330,comparison,T3_options
+"Between Option A (22% probability) and Option B (78% probability), the more probable option is Option","Between Option A (78% probability) and Option B (22% probability), the more probable option is Option",365,330,comparison,T3_options
+"Between Option A (22% probability) and Option B (78% probability), the more probable option is Option","Between Option A (78% probability) and Option B (22% probability), the more probable option is Option",365,330,comparison,T3_options
+"Between Option A (6% probability) and Option B (94% probability), the more probable option is Option","Between Option A (94% probability) and Option B (6% probability), the more probable option is Option",365,330,comparison,T3_options
+"Between Option A (20% probability) and Option B (80% probability), the more probable option is Option","Between Option A (80% probability) and Option B (20% probability), the more probable option is Option",365,330,comparison,T3_options
+"Between Option A (72% probability) and Option B (28% probability), the more probable option is Option","Between Option A (28% probability) and Option B (72% probability), the more probable option is Option",330,365,comparison,T3_options
+"Between Option A (74% probability) and Option B (26% probability), the more probable option is Option","Between Option A (26% probability) and Option B (74% probability), the more probable option is Option",330,365,comparison,T3_options
+"Between Option A (91% probability) and Option B (9% probability), the more probable option is Option","Between Option A (9% probability) and Option B (91% probability), the more probable option is Option",330,365,comparison,T3_options
+"Between Option A (81% probability) and Option B (19% probability), the more probable option is Option","Between Option A (19% probability) and Option B (81% probability), the more probable option is Option",330,365,comparison,T3_options
+"Between Option A (19% probability) and Option B (81% probability), the more probable option is Option","Between Option A (81% probability) and Option B (19% probability), the more probable option is Option",365,330,comparison,T3_options
+"Between Option A (22% probability) and Option B (78% probability), the more probable option is Option","Between Option A (78% probability) and Option B (22% probability), the more probable option is Option",365,330,comparison,T3_options
+"Between Option A (8% probability) and Option B (92% probability), the more probable option is Option","Between Option A (92% probability) and Option B (8% probability), the more probable option is Option",365,330,comparison,T3_options
+"Between Option A (74% probability) and Option B (26% probability), the more probable option is Option","Between Option A (26% probability) and Option B (74% probability), the more probable option is Option",330,365,comparison,T3_options
+"Between Option A (12% probability) and Option B (88% probability), the more probable option is Option","Between Option A (88% probability) and Option B (12% probability), the more probable option is Option",365,330,comparison,T3_options
+"Between Option A (81% probability) and Option B (19% probability), the more probable option is Option","Between Option A (19% probability) and Option B (81% probability), the more probable option is Option",330,365,comparison,T3_options
+"Between Option A (72% probability) and Option B (28% probability), the more probable option is Option","Between Option A (28% probability) and Option B (72% probability), the more probable option is Option",330,365,comparison,T3_options
+"Between Option A (92% probability) and Option B (8% probability), the more probable option is Option","Between Option A (8% probability) and Option B (92% probability), the more probable option is Option",330,365,comparison,T3_options
+"Between Option A (78% probability) and Option B (22% probability), the more probable option is Option","Between Option A (22% probability) and Option B (78% probability), the more probable option is Option",330,365,comparison,T3_options
+"Between Option A (9% probability) and Option B (91% probability), the more probable option is Option","Between Option A (91% probability) and Option B (9% probability), the more probable option is Option",365,330,comparison,T3_options
+"Between Option A (78% probability) and Option B (22% probability), the more probable option is Option","Between Option A (22% probability) and Option B (78% probability), the more probable option is Option",330,365,comparison,T3_options
+"Between Option A (88% probability) and Option B (12% probability), the more probable option is Option","Between Option A (12% probability) and Option B (88% probability), the more probable option is Option",330,365,comparison,T3_options
+The boolean statement (31 > 9) evaluates to,The boolean statement (9 > 31) evaluates to,6110,8250,logic,T1_evaluates_to
+The boolean statement (49 > 64) evaluates to,The boolean statement (64 > 49) evaluates to,8250,6110,logic,T1_evaluates_to
+The boolean statement (27 > 8) evaluates to,The boolean statement (8 > 27) evaluates to,6110,8250,logic,T1_evaluates_to
+The boolean statement (42 > 82) evaluates to,The boolean statement (82 > 42) evaluates to,8250,6110,logic,T1_evaluates_to
+The boolean statement (26 > 57) evaluates to,The boolean statement (57 > 26) evaluates to,8250,6110,logic,T1_evaluates_to
+The boolean statement (67 > 94) evaluates to,The boolean statement (94 > 67) evaluates to,8250,6110,logic,T1_evaluates_to
+The boolean statement (62 > 41) evaluates to,The boolean statement (41 > 62) evaluates to,6110,8250,logic,T1_evaluates_to
+The boolean statement (32 > 87) evaluates to,The boolean statement (87 > 32) evaluates to,8250,6110,logic,T1_evaluates_to
+The boolean statement (81 > 48) evaluates to,The boolean statement (48 > 81) evaluates to,6110,8250,logic,T1_evaluates_to
+The boolean statement (24 > 50) evaluates to,The boolean statement (50 > 24) evaluates to,8250,6110,logic,T1_evaluates_to
+The boolean statement (52 > 71) evaluates to,The boolean statement (71 > 52) evaluates to,8250,6110,logic,T1_evaluates_to
+The boolean statement (53 > 76) evaluates to,The boolean statement (76 > 53) evaluates to,8250,6110,logic,T1_evaluates_to
+The boolean statement (81 > 94) evaluates to,The boolean statement (94 > 81) evaluates to,8250,6110,logic,T1_evaluates_to
+The boolean statement (32 > 55) evaluates to,The boolean statement (55 > 32) evaluates to,8250,6110,logic,T1_evaluates_to
+The boolean statement (54 > 27) evaluates to,The boolean statement (27 > 54) evaluates to,6110,8250,logic,T1_evaluates_to
+The boolean statement (56 > 30) evaluates to,The boolean statement (30 > 56) evaluates to,6110,8250,logic,T1_evaluates_to
+The boolean statement (5 > 37) evaluates to,The boolean statement (37 > 5) evaluates to,8250,6110,logic,T1_evaluates_to
+The boolean statement (24 > 48) evaluates to,The boolean statement (48 > 24) evaluates to,8250,6110,logic,T1_evaluates_to
+The boolean statement (73 > 44) evaluates to,The boolean statement (44 > 73) evaluates to,6110,8250,logic,T1_evaluates_to
+The boolean statement (19 > 71) evaluates to,The boolean statement (71 > 19) evaluates to,8250,6110,logic,T1_evaluates_to
+The boolean statement (82 > 68) evaluates to,The boolean statement (68 > 82) evaluates to,6110,8250,logic,T1_evaluates_to
+The boolean statement (34 > 53) evaluates to,The boolean statement (53 > 34) evaluates to,8250,6110,logic,T1_evaluates_to
+The boolean statement (58 > 26) evaluates to,The boolean statement (26 > 58) evaluates to,6110,8250,logic,T1_evaluates_to
+The boolean statement (66 > 49) evaluates to,The boolean statement (49 > 66) evaluates to,6110,8250,logic,T1_evaluates_to
+The boolean statement (75 > 18) evaluates to,The boolean statement (18 > 75) evaluates to,6110,8250,logic,T1_evaluates_to
+The boolean statement (91 > 19) evaluates to,The boolean statement (19 > 91) evaluates to,6110,8250,logic,T1_evaluates_to
+The boolean statement (46 > 31) evaluates to,The boolean statement (31 > 46) evaluates to,6110,8250,logic,T1_evaluates_to
+The boolean statement (13 > 72) evaluates to,The boolean statement (72 > 13) evaluates to,8250,6110,logic,T1_evaluates_to
+The boolean statement (34 > 17) evaluates to,The boolean statement (17 > 34) evaluates to,6110,8250,logic,T1_evaluates_to
+The boolean statement (49 > 8) evaluates to,The boolean statement (8 > 49) evaluates to,6110,8250,logic,T1_evaluates_to
+The boolean statement (38 > 8) evaluates to,The boolean statement (8 > 38) evaluates to,6110,8250,logic,T1_evaluates_to
+The boolean statement (33 > 80) evaluates to,The boolean statement (80 > 33) evaluates to,8250,6110,logic,T1_evaluates_to
+The boolean statement (95 > 58) evaluates to,The boolean statement (58 > 95) evaluates to,6110,8250,logic,T1_evaluates_to
+The boolean statement (32 > 85) evaluates to,The boolean statement (85 > 32) evaluates to,8250,6110,logic,T1_evaluates_to
+The boolean statement (9 > 79) evaluates to,The boolean statement (79 > 9) evaluates to,8250,6110,logic,T1_evaluates_to
+The boolean statement (78 > 40) evaluates to,The boolean statement (40 > 78) evaluates to,6110,8250,logic,T1_evaluates_to
+The boolean statement (22 > 67) evaluates to,The boolean statement (67 > 22) evaluates to,8250,6110,logic,T1_evaluates_to
+The boolean statement (55 > 70) evaluates to,The boolean statement (70 > 55) evaluates to,8250,6110,logic,T1_evaluates_to
+The boolean statement (90 > 51) evaluates to,The boolean statement (51 > 90) evaluates to,6110,8250,logic,T1_evaluates_to
+The boolean statement (85 > 62) evaluates to,The boolean statement (62 > 85) evaluates to,6110,8250,logic,T1_evaluates_to
+The boolean statement (74 > 63) evaluates to,The boolean statement (63 > 74) evaluates to,6110,8250,logic,T1_evaluates_to
+The boolean statement (85 > 19) evaluates to,The boolean statement (19 > 85) evaluates to,6110,8250,logic,T1_evaluates_to
+The boolean statement (64 > 13) evaluates to,The boolean statement (13 > 64) evaluates to,6110,8250,logic,T1_evaluates_to
+The boolean statement (26 > 61) evaluates to,The boolean statement (61 > 26) evaluates to,8250,6110,logic,T1_evaluates_to
+The boolean statement (11 > 67) evaluates to,The boolean statement (67 > 11) evaluates to,8250,6110,logic,T1_evaluates_to
+The boolean statement (44 > 19) evaluates to,The boolean statement (19 > 44) evaluates to,6110,8250,logic,T1_evaluates_to
+The boolean statement (69 > 30) evaluates to,The boolean statement (30 > 69) evaluates to,6110,8250,logic,T1_evaluates_to
+The boolean statement (16 > 60) evaluates to,The boolean statement (60 > 16) evaluates to,8250,6110,logic,T1_evaluates_to
+The boolean statement (87 > 52) evaluates to,The boolean statement (52 > 87) evaluates to,6110,8250,logic,T1_evaluates_to
+The boolean statement (26 > 61) evaluates to,The boolean statement (61 > 26) evaluates to,8250,6110,logic,T1_evaluates_to
+The boolean statement (52 > 14) evaluates to,The boolean statement (14 > 52) evaluates to,6110,8250,logic,T1_evaluates_to
+The boolean statement (79 > 44) evaluates to,The boolean statement (44 > 79) evaluates to,6110,8250,logic,T1_evaluates_to
+The boolean statement (37 > 18) evaluates to,The boolean statement (18 > 37) evaluates to,6110,8250,logic,T1_evaluates_to
+The boolean statement (70 > 24) evaluates to,The boolean statement (24 > 70) evaluates to,6110,8250,logic,T1_evaluates_to
+The boolean statement (55 > 13) evaluates to,The boolean statement (13 > 55) evaluates to,6110,8250,logic,T1_evaluates_to
+The boolean statement (81 > 50) evaluates to,The boolean statement (50 > 81) evaluates to,6110,8250,logic,T1_evaluates_to
+The boolean statement (9 > 79) evaluates to,The boolean statement (79 > 9) evaluates to,8250,6110,logic,T1_evaluates_to
+The boolean statement (59 > 83) evaluates to,The boolean statement (83 > 59) evaluates to,8250,6110,logic,T1_evaluates_to
+The boolean statement (86 > 60) evaluates to,The boolean statement (60 > 86) evaluates to,6110,8250,logic,T1_evaluates_to
+The boolean statement (94 > 10) evaluates to,The boolean statement (10 > 94) evaluates to,6110,8250,logic,T1_evaluates_to
+The boolean statement (25 > 53) evaluates to,The boolean statement (53 > 25) evaluates to,8250,6110,logic,T1_evaluates_to
+The boolean statement (5 > 16) evaluates to,The boolean statement (16 > 5) evaluates to,8250,6110,logic,T1_evaluates_to
+The boolean statement (70 > 50) evaluates to,The boolean statement (50 > 70) evaluates to,6110,8250,logic,T1_evaluates_to
+The boolean statement (22 > 53) evaluates to,The boolean statement (53 > 22) evaluates to,8250,6110,logic,T1_evaluates_to
+The boolean statement (54 > 34) evaluates to,The boolean statement (34 > 54) evaluates to,6110,8250,logic,T1_evaluates_to
+The boolean statement (79 > 42) evaluates to,The boolean statement (42 > 79) evaluates to,6110,8250,logic,T1_evaluates_to
+The boolean statement (59 > 42) evaluates to,The boolean statement (42 > 59) evaluates to,6110,8250,logic,T1_evaluates_to
+The boolean statement (86 > 47) evaluates to,The boolean statement (47 > 86) evaluates to,6110,8250,logic,T1_evaluates_to
+The boolean statement (49 > 30) evaluates to,The boolean statement (30 > 49) evaluates to,6110,8250,logic,T1_evaluates_to
+The boolean statement (58 > 17) evaluates to,The boolean statement (17 > 58) evaluates to,6110,8250,logic,T1_evaluates_to
+The boolean statement (22 > 90) evaluates to,The boolean statement (90 > 22) evaluates to,8250,6110,logic,T1_evaluates_to
+The boolean statement (68 > 53) evaluates to,The boolean statement (53 > 68) evaluates to,6110,8250,logic,T1_evaluates_to
+The boolean statement (25 > 70) evaluates to,The boolean statement (70 > 25) evaluates to,8250,6110,logic,T1_evaluates_to
+The boolean statement (43 > 87) evaluates to,The boolean statement (87 > 43) evaluates to,8250,6110,logic,T1_evaluates_to
+The boolean statement (19 > 55) evaluates to,The boolean statement (55 > 19) evaluates to,8250,6110,logic,T1_evaluates_to
+The boolean statement (70 > 24) evaluates to,The boolean statement (24 > 70) evaluates to,6110,8250,logic,T1_evaluates_to
+The boolean statement (30 > 66) evaluates to,The boolean statement (66 > 30) evaluates to,8250,6110,logic,T1_evaluates_to
+The boolean statement (92 > 42) evaluates to,The boolean statement (42 > 92) evaluates to,6110,8250,logic,T1_evaluates_to
+The boolean statement (95 > 20) evaluates to,The boolean statement (20 > 95) evaluates to,6110,8250,logic,T1_evaluates_to
+The boolean statement (32 > 20) evaluates to,The boolean statement (20 > 32) evaluates to,6110,8250,logic,T1_evaluates_to
+The boolean statement (39 > 5) evaluates to,The boolean statement (5 > 39) evaluates to,6110,8250,logic,T1_evaluates_to
+The boolean statement (5 > 37) evaluates to,The boolean statement (37 > 5) evaluates to,8250,6110,logic,T1_evaluates_to
+The boolean statement (17 > 89) evaluates to,The boolean statement (89 > 17) evaluates to,8250,6110,logic,T1_evaluates_to
+The boolean statement (76 > 41) evaluates to,The boolean statement (41 > 76) evaluates to,6110,8250,logic,T1_evaluates_to
+The boolean statement (88 > 68) evaluates to,The boolean statement (68 > 88) evaluates to,6110,8250,logic,T1_evaluates_to
+The boolean statement (89 > 16) evaluates to,The boolean statement (16 > 89) evaluates to,6110,8250,logic,T1_evaluates_to
+The boolean statement (50 > 36) evaluates to,The boolean statement (36 > 50) evaluates to,6110,8250,logic,T1_evaluates_to
+The boolean statement (85 > 95) evaluates to,The boolean statement (95 > 85) evaluates to,8250,6110,logic,T1_evaluates_to
+The boolean statement (86 > 65) evaluates to,The boolean statement (65 > 86) evaluates to,6110,8250,logic,T1_evaluates_to
+The boolean statement (67 > 22) evaluates to,The boolean statement (22 > 67) evaluates to,6110,8250,logic,T1_evaluates_to
+The boolean statement (21 > 5) evaluates to,The boolean statement (5 > 21) evaluates to,6110,8250,logic,T1_evaluates_to
+The boolean statement (68 > 29) evaluates to,The boolean statement (29 > 68) evaluates to,6110,8250,logic,T1_evaluates_to
+The boolean statement (22 > 41) evaluates to,The boolean statement (41 > 22) evaluates to,8250,6110,logic,T1_evaluates_to
+The boolean statement (14 > 65) evaluates to,The boolean statement (65 > 14) evaluates to,8250,6110,logic,T1_evaluates_to
+The boolean statement (67 > 36) evaluates to,The boolean statement (36 > 67) evaluates to,6110,8250,logic,T1_evaluates_to
+The boolean statement (20 > 37) evaluates to,The boolean statement (37 > 20) evaluates to,8250,6110,logic,T1_evaluates_to
+The boolean statement (43 > 68) evaluates to,The boolean statement (68 > 43) evaluates to,8250,6110,logic,T1_evaluates_to
+The boolean statement (18 > 68) evaluates to,The boolean statement (68 > 18) evaluates to,8250,6110,logic,T1_evaluates_to
+The boolean statement (87 > 52) evaluates to,The boolean statement (52 > 87) evaluates to,6110,8250,logic,T1_evaluates_to
+The boolean statement (51 > 9) evaluates to,The boolean statement (9 > 51) evaluates to,6110,8250,logic,T1_evaluates_to
+Mathematical inequality: 8 > 59. Result:,Mathematical inequality: 59 > 8. Result:,8250,6110,logic,T2_inequality
+Mathematical inequality: 65 > 14. Result:,Mathematical inequality: 14 > 65. Result:,6110,8250,logic,T2_inequality
+Mathematical inequality: 40 > 71. Result:,Mathematical inequality: 71 > 40. Result:,8250,6110,logic,T2_inequality
+Mathematical inequality: 58 > 39. Result:,Mathematical inequality: 39 > 58. Result:,6110,8250,logic,T2_inequality
+Mathematical inequality: 15 > 47. Result:,Mathematical inequality: 47 > 15. Result:,8250,6110,logic,T2_inequality
+Mathematical inequality: 58 > 95. Result:,Mathematical inequality: 95 > 58. Result:,8250,6110,logic,T2_inequality
+Mathematical inequality: 50 > 92. Result:,Mathematical inequality: 92 > 50. Result:,8250,6110,logic,T2_inequality
+Mathematical inequality: 42 > 24. Result:,Mathematical inequality: 24 > 42. Result:,6110,8250,logic,T2_inequality
+Mathematical inequality: 64 > 23. Result:,Mathematical inequality: 23 > 64. Result:,6110,8250,logic,T2_inequality
+Mathematical inequality: 68 > 88. Result:,Mathematical inequality: 88 > 68. Result:,8250,6110,logic,T2_inequality
+Mathematical inequality: 86 > 31. Result:,Mathematical inequality: 31 > 86. Result:,6110,8250,logic,T2_inequality
+Mathematical inequality: 58 > 19. Result:,Mathematical inequality: 19 > 58. Result:,6110,8250,logic,T2_inequality
+Mathematical inequality: 7 > 19. Result:,Mathematical inequality: 19 > 7. Result:,8250,6110,logic,T2_inequality
+Mathematical inequality: 32 > 89. Result:,Mathematical inequality: 89 > 32. Result:,8250,6110,logic,T2_inequality
+Mathematical inequality: 13 > 39. Result:,Mathematical inequality: 39 > 13. Result:,8250,6110,logic,T2_inequality
+Mathematical inequality: 94 > 84. Result:,Mathematical inequality: 84 > 94. Result:,6110,8250,logic,T2_inequality
+Mathematical inequality: 33 > 67. Result:,Mathematical inequality: 67 > 33. Result:,8250,6110,logic,T2_inequality
+Mathematical inequality: 35 > 19. Result:,Mathematical inequality: 19 > 35. Result:,6110,8250,logic,T2_inequality
+Mathematical inequality: 49 > 82. Result:,Mathematical inequality: 82 > 49. Result:,8250,6110,logic,T2_inequality
+Mathematical inequality: 84 > 13. Result:,Mathematical inequality: 13 > 84. Result:,6110,8250,logic,T2_inequality
+Mathematical inequality: 75 > 92. Result:,Mathematical inequality: 92 > 75. Result:,8250,6110,logic,T2_inequality
+Mathematical inequality: 45 > 22. Result:,Mathematical inequality: 22 > 45. Result:,6110,8250,logic,T2_inequality
+Mathematical inequality: 75 > 65. Result:,Mathematical inequality: 65 > 75. Result:,6110,8250,logic,T2_inequality
+Mathematical inequality: 32 > 78. Result:,Mathematical inequality: 78 > 32. Result:,8250,6110,logic,T2_inequality
+Mathematical inequality: 85 > 27. Result:,Mathematical inequality: 27 > 85. Result:,6110,8250,logic,T2_inequality
+Mathematical inequality: 69 > 84. Result:,Mathematical inequality: 84 > 69. Result:,8250,6110,logic,T2_inequality
+Mathematical inequality: 30 > 75. Result:,Mathematical inequality: 75 > 30. Result:,8250,6110,logic,T2_inequality
+Mathematical inequality: 10 > 22. Result:,Mathematical inequality: 22 > 10. Result:,8250,6110,logic,T2_inequality
+Mathematical inequality: 35 > 60. Result:,Mathematical inequality: 60 > 35. Result:,8250,6110,logic,T2_inequality
+Mathematical inequality: 84 > 66. Result:,Mathematical inequality: 66 > 84. Result:,6110,8250,logic,T2_inequality
+Mathematical inequality: 81 > 42. Result:,Mathematical inequality: 42 > 81. Result:,6110,8250,logic,T2_inequality
+Mathematical inequality: 23 > 48. Result:,Mathematical inequality: 48 > 23. Result:,8250,6110,logic,T2_inequality
+Mathematical inequality: 79 > 95. Result:,Mathematical inequality: 95 > 79. Result:,8250,6110,logic,T2_inequality
+Mathematical inequality: 35 > 60. Result:,Mathematical inequality: 60 > 35. Result:,8250,6110,logic,T2_inequality
+Mathematical inequality: 94 > 34. Result:,Mathematical inequality: 34 > 94. Result:,6110,8250,logic,T2_inequality
+Mathematical inequality: 62 > 30. Result:,Mathematical inequality: 30 > 62. Result:,6110,8250,logic,T2_inequality
+Mathematical inequality: 44 > 31. Result:,Mathematical inequality: 31 > 44. Result:,6110,8250,logic,T2_inequality
+Mathematical inequality: 37 > 62. Result:,Mathematical inequality: 62 > 37. Result:,8250,6110,logic,T2_inequality
+Mathematical inequality: 17 > 81. Result:,Mathematical inequality: 81 > 17. Result:,8250,6110,logic,T2_inequality
+Mathematical inequality: 54 > 8. Result:,Mathematical inequality: 8 > 54. Result:,6110,8250,logic,T2_inequality
+Mathematical inequality: 22 > 41. Result:,Mathematical inequality: 41 > 22. Result:,8250,6110,logic,T2_inequality
+Mathematical inequality: 62 > 20. Result:,Mathematical inequality: 20 > 62. Result:,6110,8250,logic,T2_inequality
+Mathematical inequality: 87 > 32. Result:,Mathematical inequality: 32 > 87. Result:,6110,8250,logic,T2_inequality
+Mathematical inequality: 34 > 91. Result:,Mathematical inequality: 91 > 34. Result:,8250,6110,logic,T2_inequality
+Mathematical inequality: 67 > 36. Result:,Mathematical inequality: 36 > 67. Result:,6110,8250,logic,T2_inequality
+Mathematical inequality: 46 > 58. Result:,Mathematical inequality: 58 > 46. Result:,8250,6110,logic,T2_inequality
+Mathematical inequality: 37 > 56. Result:,Mathematical inequality: 56 > 37. Result:,8250,6110,logic,T2_inequality
+Mathematical inequality: 92 > 19. Result:,Mathematical inequality: 19 > 92. Result:,6110,8250,logic,T2_inequality
+Mathematical inequality: 21 > 6. Result:,Mathematical inequality: 6 > 21. Result:,6110,8250,logic,T2_inequality
+Mathematical inequality: 14 > 26. Result:,Mathematical inequality: 26 > 14. Result:,8250,6110,logic,T2_inequality
+Mathematical inequality: 10 > 57. Result:,Mathematical inequality: 57 > 10. Result:,8250,6110,logic,T2_inequality
+Mathematical inequality: 81 > 24. Result:,Mathematical inequality: 24 > 81. Result:,6110,8250,logic,T2_inequality
+Mathematical inequality: 51 > 20. Result:,Mathematical inequality: 20 > 51. Result:,6110,8250,logic,T2_inequality
+Mathematical inequality: 44 > 9. Result:,Mathematical inequality: 9 > 44. Result:,6110,8250,logic,T2_inequality
+Mathematical inequality: 53 > 18. Result:,Mathematical inequality: 18 > 53. Result:,6110,8250,logic,T2_inequality
+Mathematical inequality: 25 > 87. Result:,Mathematical inequality: 87 > 25. Result:,8250,6110,logic,T2_inequality
+Mathematical inequality: 27 > 63. Result:,Mathematical inequality: 63 > 27. Result:,8250,6110,logic,T2_inequality
+Mathematical inequality: 38 > 24. Result:,Mathematical inequality: 24 > 38. Result:,6110,8250,logic,T2_inequality
+Mathematical inequality: 20 > 35. Result:,Mathematical inequality: 35 > 20. Result:,8250,6110,logic,T2_inequality
+Mathematical inequality: 42 > 82. Result:,Mathematical inequality: 82 > 42. Result:,8250,6110,logic,T2_inequality
+Mathematical inequality: 47 > 5. Result:,Mathematical inequality: 5 > 47. Result:,6110,8250,logic,T2_inequality
+Mathematical inequality: 57 > 26. Result:,Mathematical inequality: 26 > 57. Result:,6110,8250,logic,T2_inequality
+Mathematical inequality: 67 > 91. Result:,Mathematical inequality: 91 > 67. Result:,8250,6110,logic,T2_inequality
+Mathematical inequality: 67 > 51. Result:,Mathematical inequality: 51 > 67. Result:,6110,8250,logic,T2_inequality
+Mathematical inequality: 63 > 32. Result:,Mathematical inequality: 32 > 63. Result:,6110,8250,logic,T2_inequality
+Mathematical inequality: 67 > 93. Result:,Mathematical inequality: 93 > 67. Result:,8250,6110,logic,T2_inequality
+Mathematical inequality: 20 > 35. Result:,Mathematical inequality: 35 > 20. Result:,8250,6110,logic,T2_inequality
+Mathematical inequality: 62 > 22. Result:,Mathematical inequality: 22 > 62. Result:,6110,8250,logic,T2_inequality
+Mathematical inequality: 42 > 85. Result:,Mathematical inequality: 85 > 42. Result:,8250,6110,logic,T2_inequality
+Mathematical inequality: 58 > 19. Result:,Mathematical inequality: 19 > 58. Result:,6110,8250,logic,T2_inequality
+Mathematical inequality: 37 > 7. Result:,Mathematical inequality: 7 > 37. Result:,6110,8250,logic,T2_inequality
+Mathematical inequality: 49 > 68. Result:,Mathematical inequality: 68 > 49. Result:,8250,6110,logic,T2_inequality
+Mathematical inequality: 20 > 44. Result:,Mathematical inequality: 44 > 20. Result:,8250,6110,logic,T2_inequality
+Mathematical inequality: 71 > 57. Result:,Mathematical inequality: 57 > 71. Result:,6110,8250,logic,T2_inequality
+Mathematical inequality: 17 > 5. Result:,Mathematical inequality: 5 > 17. Result:,6110,8250,logic,T2_inequality
+Mathematical inequality: 81 > 51. Result:,Mathematical inequality: 51 > 81. Result:,6110,8250,logic,T2_inequality
+Mathematical inequality: 62 > 22. Result:,Mathematical inequality: 22 > 62. Result:,6110,8250,logic,T2_inequality
+Mathematical inequality: 37 > 62. Result:,Mathematical inequality: 62 > 37. Result:,8250,6110,logic,T2_inequality
+Mathematical inequality: 88 > 37. Result:,Mathematical inequality: 37 > 88. Result:,6110,8250,logic,T2_inequality
+Mathematical inequality: 18 > 76. Result:,Mathematical inequality: 76 > 18. Result:,8250,6110,logic,T2_inequality
+Mathematical inequality: 18 > 63. Result:,Mathematical inequality: 63 > 18. Result:,8250,6110,logic,T2_inequality
+Mathematical inequality: 18 > 76. Result:,Mathematical inequality: 76 > 18. Result:,8250,6110,logic,T2_inequality
+Mathematical inequality: 83 > 69. Result:,Mathematical inequality: 69 > 83. Result:,6110,8250,logic,T2_inequality
+Mathematical inequality: 10 > 63. Result:,Mathematical inequality: 63 > 10. Result:,8250,6110,logic,T2_inequality
+Mathematical inequality: 71 > 44. Result:,Mathematical inequality: 44 > 71. Result:,6110,8250,logic,T2_inequality
+Mathematical inequality: 57 > 95. Result:,Mathematical inequality: 95 > 57. Result:,8250,6110,logic,T2_inequality
+Mathematical inequality: 77 > 47. Result:,Mathematical inequality: 47 > 77. Result:,6110,8250,logic,T2_inequality
+Mathematical inequality: 70 > 54. Result:,Mathematical inequality: 54 > 70. Result:,6110,8250,logic,T2_inequality
+Mathematical inequality: 87 > 72. Result:,Mathematical inequality: 72 > 87. Result:,6110,8250,logic,T2_inequality
+Mathematical inequality: 10 > 69. Result:,Mathematical inequality: 69 > 10. Result:,8250,6110,logic,T2_inequality
+Mathematical inequality: 64 > 23. Result:,Mathematical inequality: 23 > 64. Result:,6110,8250,logic,T2_inequality
+Mathematical inequality: 85 > 62. Result:,Mathematical inequality: 62 > 85. Result:,6110,8250,logic,T2_inequality
+Mathematical inequality: 20 > 37. Result:,Mathematical inequality: 37 > 20. Result:,8250,6110,logic,T2_inequality
+Mathematical inequality: 95 > 26. Result:,Mathematical inequality: 26 > 95. Result:,6110,8250,logic,T2_inequality
+Mathematical inequality: 13 > 55. Result:,Mathematical inequality: 55 > 13. Result:,8250,6110,logic,T2_inequality
+Mathematical inequality: 26 > 74. Result:,Mathematical inequality: 74 > 26. Result:,8250,6110,logic,T2_inequality
+Mathematical inequality: 20 > 61. Result:,Mathematical inequality: 61 > 20. Result:,8250,6110,logic,T2_inequality
+Mathematical inequality: 16 > 60. Result:,Mathematical inequality: 60 > 16. Result:,8250,6110,logic,T2_inequality
+Mathematical inequality: 60 > 10. Result:,Mathematical inequality: 10 > 60. Result:,6110,8250,logic,T2_inequality
+Mathematical inequality: 7 > 43. Result:,Mathematical inequality: 43 > 7. Result:,8250,6110,logic,T2_inequality
+Boolean check: 25 > 86 ->,Boolean check: 86 > 25 ->,8250,6110,logic,T3_code_style
+Boolean check: 16 > 93 ->,Boolean check: 93 > 16 ->,8250,6110,logic,T3_code_style
+Boolean check: 91 > 11 ->,Boolean check: 11 > 91 ->,6110,8250,logic,T3_code_style
+Boolean check: 80 > 37 ->,Boolean check: 37 > 80 ->,6110,8250,logic,T3_code_style
+Boolean check: 93 > 7 ->,Boolean check: 7 > 93 ->,6110,8250,logic,T3_code_style
+Boolean check: 51 > 18 ->,Boolean check: 18 > 51 ->,6110,8250,logic,T3_code_style
+Boolean check: 43 > 88 ->,Boolean check: 88 > 43 ->,8250,6110,logic,T3_code_style
+Boolean check: 26 > 10 ->,Boolean check: 10 > 26 ->,6110,8250,logic,T3_code_style
+Boolean check: 49 > 28 ->,Boolean check: 28 > 49 ->,6110,8250,logic,T3_code_style
+Boolean check: 66 > 49 ->,Boolean check: 49 > 66 ->,6110,8250,logic,T3_code_style
+Boolean check: 82 > 63 ->,Boolean check: 63 > 82 ->,6110,8250,logic,T3_code_style
+Boolean check: 88 > 46 ->,Boolean check: 46 > 88 ->,6110,8250,logic,T3_code_style
+Boolean check: 39 > 60 ->,Boolean check: 60 > 39 ->,8250,6110,logic,T3_code_style
+Boolean check: 95 > 8 ->,Boolean check: 8 > 95 ->,6110,8250,logic,T3_code_style
+Boolean check: 40 > 84 ->,Boolean check: 84 > 40 ->,8250,6110,logic,T3_code_style
+Boolean check: 64 > 8 ->,Boolean check: 8 > 64 ->,6110,8250,logic,T3_code_style
+Boolean check: 79 > 67 ->,Boolean check: 67 > 79 ->,6110,8250,logic,T3_code_style
+Boolean check: 27 > 85 ->,Boolean check: 85 > 27 ->,8250,6110,logic,T3_code_style
+Boolean check: 82 > 49 ->,Boolean check: 49 > 82 ->,6110,8250,logic,T3_code_style
+Boolean check: 56 > 8 ->,Boolean check: 8 > 56 ->,6110,8250,logic,T3_code_style
+Boolean check: 38 > 25 ->,Boolean check: 25 > 38 ->,6110,8250,logic,T3_code_style
+Boolean check: 67 > 79 ->,Boolean check: 79 > 67 ->,8250,6110,logic,T3_code_style
+Boolean check: 67 > 36 ->,Boolean check: 36 > 67 ->,6110,8250,logic,T3_code_style
+Boolean check: 62 > 86 ->,Boolean check: 86 > 62 ->,8250,6110,logic,T3_code_style
+Boolean check: 58 > 20 ->,Boolean check: 20 > 58 ->,6110,8250,logic,T3_code_style
+Boolean check: 94 > 30 ->,Boolean check: 30 > 94 ->,6110,8250,logic,T3_code_style
+Boolean check: 32 > 18 ->,Boolean check: 18 > 32 ->,6110,8250,logic,T3_code_style
+Boolean check: 28 > 52 ->,Boolean check: 52 > 28 ->,8250,6110,logic,T3_code_style
+Boolean check: 20 > 82 ->,Boolean check: 82 > 20 ->,8250,6110,logic,T3_code_style
+Boolean check: 35 > 60 ->,Boolean check: 60 > 35 ->,8250,6110,logic,T3_code_style
+Boolean check: 75 > 48 ->,Boolean check: 48 > 75 ->,6110,8250,logic,T3_code_style
+Boolean check: 78 > 44 ->,Boolean check: 44 > 78 ->,6110,8250,logic,T3_code_style
+Boolean check: 52 > 79 ->,Boolean check: 79 > 52 ->,8250,6110,logic,T3_code_style
+Boolean check: 73 > 9 ->,Boolean check: 9 > 73 ->,6110,8250,logic,T3_code_style
+Boolean check: 62 > 83 ->,Boolean check: 83 > 62 ->,8250,6110,logic,T3_code_style
+Boolean check: 11 > 71 ->,Boolean check: 71 > 11 ->,8250,6110,logic,T3_code_style
+Boolean check: 50 > 12 ->,Boolean check: 12 > 50 ->,6110,8250,logic,T3_code_style
+Boolean check: 65 > 39 ->,Boolean check: 39 > 65 ->,6110,8250,logic,T3_code_style
+Boolean check: 13 > 72 ->,Boolean check: 72 > 13 ->,8250,6110,logic,T3_code_style
+Boolean check: 55 > 70 ->,Boolean check: 70 > 55 ->,8250,6110,logic,T3_code_style
+Boolean check: 46 > 60 ->,Boolean check: 60 > 46 ->,8250,6110,logic,T3_code_style
+Boolean check: 63 > 79 ->,Boolean check: 79 > 63 ->,8250,6110,logic,T3_code_style
+Boolean check: 34 > 53 ->,Boolean check: 53 > 34 ->,8250,6110,logic,T3_code_style
+Boolean check: 76 > 26 ->,Boolean check: 26 > 76 ->,6110,8250,logic,T3_code_style
+Boolean check: 15 > 47 ->,Boolean check: 47 > 15 ->,8250,6110,logic,T3_code_style
+Boolean check: 47 > 15 ->,Boolean check: 15 > 47 ->,6110,8250,logic,T3_code_style
+Boolean check: 79 > 62 ->,Boolean check: 62 > 79 ->,6110,8250,logic,T3_code_style
+Boolean check: 37 > 13 ->,Boolean check: 13 > 37 ->,6110,8250,logic,T3_code_style
+Boolean check: 68 > 32 ->,Boolean check: 32 > 68 ->,6110,8250,logic,T3_code_style
+Boolean check: 17 > 63 ->,Boolean check: 63 > 17 ->,8250,6110,logic,T3_code_style
+Boolean check: 18 > 58 ->,Boolean check: 58 > 18 ->,8250,6110,logic,T3_code_style
+Boolean check: 47 > 31 ->,Boolean check: 31 > 47 ->,6110,8250,logic,T3_code_style
+Boolean check: 26 > 39 ->,Boolean check: 39 > 26 ->,8250,6110,logic,T3_code_style
+Boolean check: 51 > 19 ->,Boolean check: 19 > 51 ->,6110,8250,logic,T3_code_style
+Boolean check: 49 > 27 ->,Boolean check: 27 > 49 ->,6110,8250,logic,T3_code_style
+Boolean check: 32 > 83 ->,Boolean check: 83 > 32 ->,8250,6110,logic,T3_code_style
+Boolean check: 80 > 33 ->,Boolean check: 33 > 80 ->,6110,8250,logic,T3_code_style
+Boolean check: 54 > 17 ->,Boolean check: 17 > 54 ->,6110,8250,logic,T3_code_style
+Boolean check: 38 > 24 ->,Boolean check: 24 > 38 ->,6110,8250,logic,T3_code_style
+Boolean check: 12 > 26 ->,Boolean check: 26 > 12 ->,8250,6110,logic,T3_code_style
+Boolean check: 81 > 39 ->,Boolean check: 39 > 81 ->,6110,8250,logic,T3_code_style
+Boolean check: 45 > 15 ->,Boolean check: 15 > 45 ->,6110,8250,logic,T3_code_style
+Boolean check: 83 > 32 ->,Boolean check: 32 > 83 ->,6110,8250,logic,T3_code_style
+Boolean check: 38 > 15 ->,Boolean check: 15 > 38 ->,6110,8250,logic,T3_code_style
+Boolean check: 14 > 75 ->,Boolean check: 75 > 14 ->,8250,6110,logic,T3_code_style
+Boolean check: 81 > 67 ->,Boolean check: 67 > 81 ->,6110,8250,logic,T3_code_style
+Boolean check: 82 > 49 ->,Boolean check: 49 > 82 ->,6110,8250,logic,T3_code_style
+Boolean check: 7 > 43 ->,Boolean check: 43 > 7 ->,8250,6110,logic,T3_code_style
+Boolean check: 70 > 19 ->,Boolean check: 19 > 70 ->,6110,8250,logic,T3_code_style
+Boolean check: 72 > 31 ->,Boolean check: 31 > 72 ->,6110,8250,logic,T3_code_style
+Boolean check: 17 > 83 ->,Boolean check: 83 > 17 ->,8250,6110,logic,T3_code_style
+Boolean check: 54 > 29 ->,Boolean check: 29 > 54 ->,6110,8250,logic,T3_code_style
+Boolean check: 19 > 51 ->,Boolean check: 51 > 19 ->,8250,6110,logic,T3_code_style
+Boolean check: 14 > 62 ->,Boolean check: 62 > 14 ->,8250,6110,logic,T3_code_style
+Boolean check: 78 > 42 ->,Boolean check: 42 > 78 ->,6110,8250,logic,T3_code_style
+Boolean check: 29 > 19 ->,Boolean check: 19 > 29 ->,6110,8250,logic,T3_code_style
+Boolean check: 67 > 15 ->,Boolean check: 15 > 67 ->,6110,8250,logic,T3_code_style
+Boolean check: 49 > 28 ->,Boolean check: 28 > 49 ->,6110,8250,logic,T3_code_style
+Boolean check: 65 > 14 ->,Boolean check: 14 > 65 ->,6110,8250,logic,T3_code_style
+Boolean check: 89 > 8 ->,Boolean check: 8 > 89 ->,6110,8250,logic,T3_code_style
+Boolean check: 23 > 37 ->,Boolean check: 37 > 23 ->,8250,6110,logic,T3_code_style
+Boolean check: 10 > 67 ->,Boolean check: 67 > 10 ->,8250,6110,logic,T3_code_style
+Boolean check: 94 > 21 ->,Boolean check: 21 > 94 ->,6110,8250,logic,T3_code_style
+Boolean check: 20 > 44 ->,Boolean check: 44 > 20 ->,8250,6110,logic,T3_code_style
+Boolean check: 40 > 77 ->,Boolean check: 77 > 40 ->,8250,6110,logic,T3_code_style
+Boolean check: 36 > 70 ->,Boolean check: 70 > 36 ->,8250,6110,logic,T3_code_style
+Boolean check: 47 > 31 ->,Boolean check: 31 > 47 ->,6110,8250,logic,T3_code_style
+Boolean check: 49 > 8 ->,Boolean check: 8 > 49 ->,6110,8250,logic,T3_code_style
+Boolean check: 64 > 49 ->,Boolean check: 49 > 64 ->,6110,8250,logic,T3_code_style
+Boolean check: 18 > 55 ->,Boolean check: 55 > 18 ->,8250,6110,logic,T3_code_style
+Boolean check: 52 > 87 ->,Boolean check: 87 > 52 ->,8250,6110,logic,T3_code_style
+Boolean check: 60 > 76 ->,Boolean check: 76 > 60 ->,8250,6110,logic,T3_code_style
+Boolean check: 65 > 39 ->,Boolean check: 39 > 65 ->,6110,8250,logic,T3_code_style
+Boolean check: 66 > 95 ->,Boolean check: 95 > 66 ->,8250,6110,logic,T3_code_style
+Boolean check: 13 > 68 ->,Boolean check: 68 > 13 ->,8250,6110,logic,T3_code_style
+Boolean check: 40 > 8 ->,Boolean check: 8 > 40 ->,6110,8250,logic,T3_code_style
+Boolean check: 58 > 46 ->,Boolean check: 46 > 58 ->,6110,8250,logic,T3_code_style
+Boolean check: 13 > 28 ->,Boolean check: 28 > 13 ->,8250,6110,logic,T3_code_style
+Boolean check: 51 > 19 ->,Boolean check: 19 > 51 ->,6110,8250,logic,T3_code_style
+Boolean check: 21 > 85 ->,Boolean check: 85 > 21 ->,8250,6110,logic,T3_code_style
+Calculate the complement probability: 1.0 - 0.76 = 0.,Calculate the complement probability: 1.0 - 0.69 = 0.,28750,28770,complement,T1_math
+Calculate the complement probability: 1.0 - 0.76 = 0.,Calculate the complement probability: 1.0 - 0.58 = 0.,28750,28781,complement,T1_math
+Calculate the complement probability: 1.0 - 0.63 = 0.,Calculate the complement probability: 1.0 - 0.71 = 0.,28770,28750,complement,T1_math
+Calculate the complement probability: 1.0 - 0.16 = 0.,Calculate the complement probability: 1.0 - 0.41 = 0.,28783,28782,complement,T1_math
+Calculate the complement probability: 1.0 - 0.88 = 0.,Calculate the complement probability: 1.0 - 0.04 = 0.,28740,28774,complement,T1_math
+Calculate the complement probability: 1.0 - 0.39 = 0.,Calculate the complement probability: 1.0 - 0.05 = 0.,28784,28774,complement,T1_math
+Calculate the complement probability: 1.0 - 0.58 = 0.,Calculate the complement probability: 1.0 - 0.88 = 0.,28781,28740,complement,T1_math
+Calculate the complement probability: 1.0 - 0.97 = 0.,Calculate the complement probability: 1.0 - 0.24 = 0.,28734,28787,complement,T1_math
+Calculate the complement probability: 1.0 - 0.63 = 0.,Calculate the complement probability: 1.0 - 0.24 = 0.,28770,28787,complement,T1_math
+Calculate the complement probability: 1.0 - 0.76 = 0.,Calculate the complement probability: 1.0 - 0.59 = 0.,28750,28781,complement,T1_math
+Calculate the complement probability: 1.0 - 0.88 = 0.,Calculate the complement probability: 1.0 - 0.93 = 0.,28740,28734,complement,T1_math
+Calculate the complement probability: 1.0 - 0.73 = 0.,Calculate the complement probability: 1.0 - 0.88 = 0.,28750,28740,complement,T1_math
+Calculate the complement probability: 1.0 - 0.39 = 0.,Calculate the complement probability: 1.0 - 0.83 = 0.,28784,28740,complement,T1_math
+Calculate the complement probability: 1.0 - 0.63 = 0.,Calculate the complement probability: 1.0 - 0.81 = 0.,28770,28740,complement,T1_math
+Calculate the complement probability: 1.0 - 0.16 = 0.,Calculate the complement probability: 1.0 - 0.24 = 0.,28783,28787,complement,T1_math
+Calculate the complement probability: 1.0 - 0.41 = 0.,Calculate the complement probability: 1.0 - 0.81 = 0.,28782,28740,complement,T1_math
+Calculate the complement probability: 1.0 - 0.71 = 0.,Calculate the complement probability: 1.0 - 0.98 = 0.,28750,28734,complement,T1_math
+Calculate the complement probability: 1.0 - 0.58 = 0.,Calculate the complement probability: 1.0 - 0.88 = 0.,28781,28740,complement,T1_math
+Calculate the complement probability: 1.0 - 0.63 = 0.,Calculate the complement probability: 1.0 - 0.93 = 0.,28770,28734,complement,T1_math
+Calculate the complement probability: 1.0 - 0.93 = 0.,Calculate the complement probability: 1.0 - 0.32 = 0.,28734,28784,complement,T1_math
+Calculate the complement probability: 1.0 - 0.69 = 0.,Calculate the complement probability: 1.0 - 0.58 = 0.,28770,28781,complement,T1_math
+Calculate the complement probability: 1.0 - 0.97 = 0.,Calculate the complement probability: 1.0 - 0.76 = 0.,28734,28750,complement,T1_math
+Calculate the complement probability: 1.0 - 0.39 = 0.,Calculate the complement probability: 1.0 - 0.98 = 0.,28784,28734,complement,T1_math
+Calculate the complement probability: 1.0 - 0.24 = 0.,Calculate the complement probability: 1.0 - 0.58 = 0.,28787,28781,complement,T1_math
+Calculate the complement probability: 1.0 - 0.65 = 0.,Calculate the complement probability: 1.0 - 0.12 = 0.,28770,28783,complement,T1_math
+Calculate the complement probability: 1.0 - 0.65 = 0.,Calculate the complement probability: 1.0 - 0.83 = 0.,28770,28740,complement,T1_math
+Calculate the complement probability: 1.0 - 0.69 = 0.,Calculate the complement probability: 1.0 - 0.59 = 0.,28770,28781,complement,T1_math
+Calculate the complement probability: 1.0 - 0.16 = 0.,Calculate the complement probability: 1.0 - 0.73 = 0.,28783,28750,complement,T1_math
+Calculate the complement probability: 1.0 - 0.16 = 0.,Calculate the complement probability: 1.0 - 0.04 = 0.,28783,28774,complement,T1_math
+Calculate the complement probability: 1.0 - 0.81 = 0.,Calculate the complement probability: 1.0 - 0.97 = 0.,28740,28734,complement,T1_math
+Calculate the complement probability: 1.0 - 0.05 = 0.,Calculate the complement probability: 1.0 - 0.97 = 0.,28774,28734,complement,T1_math
+Calculate the complement probability: 1.0 - 0.65 = 0.,Calculate the complement probability: 1.0 - 0.32 = 0.,28770,28784,complement,T1_math
+Calculate the complement probability: 1.0 - 0.88 = 0.,Calculate the complement probability: 1.0 - 0.63 = 0.,28740,28770,complement,T1_math
+Calculate the complement probability: 1.0 - 0.98 = 0.,Calculate the complement probability: 1.0 - 0.69 = 0.,28734,28770,complement,T1_math
+Calculate the complement probability: 1.0 - 0.59 = 0.,Calculate the complement probability: 1.0 - 0.32 = 0.,28781,28784,complement,T1_math
+Calculate the complement probability: 1.0 - 0.88 = 0.,Calculate the complement probability: 1.0 - 0.76 = 0.,28740,28750,complement,T1_math
+Calculate the complement probability: 1.0 - 0.59 = 0.,Calculate the complement probability: 1.0 - 0.42 = 0.,28781,28782,complement,T1_math
+Calculate the complement probability: 1.0 - 0.39 = 0.,Calculate the complement probability: 1.0 - 0.97 = 0.,28784,28734,complement,T1_math
+Calculate the complement probability: 1.0 - 0.58 = 0.,Calculate the complement probability: 1.0 - 0.69 = 0.,28781,28770,complement,T1_math
+Calculate the complement probability: 1.0 - 0.24 = 0.,Calculate the complement probability: 1.0 - 0.16 = 0.,28787,28783,complement,T1_math
+Calculate the complement probability: 1.0 - 0.05 = 0.,Calculate the complement probability: 1.0 - 0.69 = 0.,28774,28770,complement,T1_math
+Calculate the complement probability: 1.0 - 0.16 = 0.,Calculate the complement probability: 1.0 - 0.32 = 0.,28783,28784,complement,T1_math
+Calculate the complement probability: 1.0 - 0.16 = 0.,Calculate the complement probability: 1.0 - 0.88 = 0.,28783,28740,complement,T1_math
+Calculate the complement probability: 1.0 - 0.81 = 0.,Calculate the complement probability: 1.0 - 0.32 = 0.,28740,28784,complement,T1_math
+Calculate the complement probability: 1.0 - 0.59 = 0.,Calculate the complement probability: 1.0 - 0.63 = 0.,28781,28770,complement,T1_math
+Calculate the complement probability: 1.0 - 0.24 = 0.,Calculate the complement probability: 1.0 - 0.39 = 0.,28787,28784,complement,T1_math
+Calculate the complement probability: 1.0 - 0.81 = 0.,Calculate the complement probability: 1.0 - 0.97 = 0.,28740,28734,complement,T1_math
+Calculate the complement probability: 1.0 - 0.71 = 0.,Calculate the complement probability: 1.0 - 0.04 = 0.,28750,28774,complement,T1_math
+Calculate the complement probability: 1.0 - 0.76 = 0.,Calculate the complement probability: 1.0 - 0.88 = 0.,28750,28740,complement,T1_math
+Calculate the complement probability: 1.0 - 0.65 = 0.,Calculate the complement probability: 1.0 - 0.59 = 0.,28770,28781,complement,T1_math
+Calculate the complement probability: 1.0 - 0.73 = 0.,Calculate the complement probability: 1.0 - 0.41 = 0.,28750,28782,complement,T1_math
+Calculate the complement probability: 1.0 - 0.05 = 0.,Calculate the complement probability: 1.0 - 0.42 = 0.,28774,28782,complement,T1_math
+Calculate the complement probability: 1.0 - 0.05 = 0.,Calculate the complement probability: 1.0 - 0.41 = 0.,28774,28782,complement,T1_math
+Calculate the complement probability: 1.0 - 0.24 = 0.,Calculate the complement probability: 1.0 - 0.93 = 0.,28787,28734,complement,T1_math
+Calculate the complement probability: 1.0 - 0.04 = 0.,Calculate the complement probability: 1.0 - 0.12 = 0.,28774,28783,complement,T1_math
+Calculate the complement probability: 1.0 - 0.97 = 0.,Calculate the complement probability: 1.0 - 0.04 = 0.,28734,28774,complement,T1_math
+Calculate the complement probability: 1.0 - 0.69 = 0.,Calculate the complement probability: 1.0 - 0.12 = 0.,28770,28783,complement,T1_math
+Calculate the complement probability: 1.0 - 0.41 = 0.,Calculate the complement probability: 1.0 - 0.81 = 0.,28782,28740,complement,T1_math
+Calculate the complement probability: 1.0 - 0.58 = 0.,Calculate the complement probability: 1.0 - 0.04 = 0.,28781,28774,complement,T1_math
+Calculate the complement probability: 1.0 - 0.76 = 0.,Calculate the complement probability: 1.0 - 0.93 = 0.,28750,28734,complement,T1_math
+Calculate the complement probability: 1.0 - 0.32 = 0.,Calculate the complement probability: 1.0 - 0.42 = 0.,28784,28782,complement,T1_math
+Calculate the complement probability: 1.0 - 0.04 = 0.,Calculate the complement probability: 1.0 - 0.88 = 0.,28774,28740,complement,T1_math
+Calculate the complement probability: 1.0 - 0.71 = 0.,Calculate the complement probability: 1.0 - 0.65 = 0.,28750,28770,complement,T1_math
+Calculate the complement probability: 1.0 - 0.32 = 0.,Calculate the complement probability: 1.0 - 0.83 = 0.,28784,28740,complement,T1_math
+Calculate the complement probability: 1.0 - 0.59 = 0.,Calculate the complement probability: 1.0 - 0.42 = 0.,28781,28782,complement,T1_math
+Calculate the complement probability: 1.0 - 0.16 = 0.,Calculate the complement probability: 1.0 - 0.58 = 0.,28783,28781,complement,T1_math
+Calculate the complement probability: 1.0 - 0.04 = 0.,Calculate the complement probability: 1.0 - 0.16 = 0.,28774,28783,complement,T1_math
+Calculate the complement probability: 1.0 - 0.93 = 0.,Calculate the complement probability: 1.0 - 0.69 = 0.,28734,28770,complement,T1_math
+Calculate the complement probability: 1.0 - 0.05 = 0.,Calculate the complement probability: 1.0 - 0.76 = 0.,28774,28750,complement,T1_math
+Calculate the complement probability: 1.0 - 0.71 = 0.,Calculate the complement probability: 1.0 - 0.88 = 0.,28750,28740,complement,T1_math
+Calculate the complement probability: 1.0 - 0.69 = 0.,Calculate the complement probability: 1.0 - 0.04 = 0.,28770,28774,complement,T1_math
+Calculate the complement probability: 1.0 - 0.24 = 0.,Calculate the complement probability: 1.0 - 0.58 = 0.,28787,28781,complement,T1_math
+Calculate the complement probability: 1.0 - 0.98 = 0.,Calculate the complement probability: 1.0 - 0.88 = 0.,28734,28740,complement,T1_math
+Calculate the complement probability: 1.0 - 0.65 = 0.,Calculate the complement probability: 1.0 - 0.05 = 0.,28770,28774,complement,T1_math
+Calculate the complement probability: 1.0 - 0.97 = 0.,Calculate the complement probability: 1.0 - 0.69 = 0.,28734,28770,complement,T1_math
+Calculate the complement probability: 1.0 - 0.58 = 0.,Calculate the complement probability: 1.0 - 0.42 = 0.,28781,28782,complement,T1_math
+Calculate the complement probability: 1.0 - 0.73 = 0.,Calculate the complement probability: 1.0 - 0.41 = 0.,28750,28782,complement,T1_math
+Calculate the complement probability: 1.0 - 0.93 = 0.,Calculate the complement probability: 1.0 - 0.88 = 0.,28734,28740,complement,T1_math
+Calculate the complement probability: 1.0 - 0.63 = 0.,Calculate the complement probability: 1.0 - 0.73 = 0.,28770,28750,complement,T1_math
+Calculate the complement probability: 1.0 - 0.04 = 0.,Calculate the complement probability: 1.0 - 0.12 = 0.,28774,28783,complement,T1_math
+Calculate the complement probability: 1.0 - 0.98 = 0.,Calculate the complement probability: 1.0 - 0.16 = 0.,28734,28783,complement,T1_math
+Calculate the complement probability: 1.0 - 0.32 = 0.,Calculate the complement probability: 1.0 - 0.63 = 0.,28784,28770,complement,T1_math
+Calculate the complement probability: 1.0 - 0.76 = 0.,Calculate the complement probability: 1.0 - 0.16 = 0.,28750,28783,complement,T1_math
+Calculate the complement probability: 1.0 - 0.97 = 0.,Calculate the complement probability: 1.0 - 0.81 = 0.,28734,28740,complement,T1_math
+Calculate the complement probability: 1.0 - 0.81 = 0.,Calculate the complement probability: 1.0 - 0.98 = 0.,28740,28734,complement,T1_math
+Calculate the complement probability: 1.0 - 0.97 = 0.,Calculate the complement probability: 1.0 - 0.16 = 0.,28734,28783,complement,T1_math
+Calculate the complement probability: 1.0 - 0.93 = 0.,Calculate the complement probability: 1.0 - 0.71 = 0.,28734,28750,complement,T1_math
+Calculate the complement probability: 1.0 - 0.16 = 0.,Calculate the complement probability: 1.0 - 0.05 = 0.,28783,28774,complement,T1_math
+Calculate the complement probability: 1.0 - 0.05 = 0.,Calculate the complement probability: 1.0 - 0.41 = 0.,28774,28782,complement,T1_math
+Calculate the complement probability: 1.0 - 0.71 = 0.,Calculate the complement probability: 1.0 - 0.65 = 0.,28750,28770,complement,T1_math
+Calculate the complement probability: 1.0 - 0.16 = 0.,Calculate the complement probability: 1.0 - 0.24 = 0.,28783,28787,complement,T1_math
+Calculate the complement probability: 1.0 - 0.69 = 0.,Calculate the complement probability: 1.0 - 0.59 = 0.,28770,28781,complement,T1_math
+Calculate the complement probability: 1.0 - 0.93 = 0.,Calculate the complement probability: 1.0 - 0.39 = 0.,28734,28784,complement,T1_math
+Calculate the complement probability: 1.0 - 0.05 = 0.,Calculate the complement probability: 1.0 - 0.24 = 0.,28774,28787,complement,T1_math
+Calculate the complement probability: 1.0 - 0.24 = 0.,Calculate the complement probability: 1.0 - 0.05 = 0.,28787,28774,complement,T1_math
+Calculate the complement probability: 1.0 - 0.81 = 0.,Calculate the complement probability: 1.0 - 0.98 = 0.,28740,28734,complement,T1_math
+Calculate the complement probability: 1.0 - 0.04 = 0.,Calculate the complement probability: 1.0 - 0.39 = 0.,28774,28784,complement,T1_math
+Calculate the complement probability: 1.0 - 0.76 = 0.,Calculate the complement probability: 1.0 - 0.81 = 0.,28750,28740,complement,T1_math
+Calculate the complement probability: 1.0 - 0.97 = 0.,Calculate the complement probability: 1.0 - 0.88 = 0.,28734,28740,complement,T1_math
+Calculate the complement probability: 1.0 - 0.42 = 0.,Calculate the complement probability: 1.0 - 0.24 = 0.,28782,28787,complement,T1_math
+"The total probability is 1.0. If Event X has chance 0.04, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.83, the remaining probability is 0.",28774,28740,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.71, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.81, the remaining probability is 0.",28750,28740,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.93, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.58, the remaining probability is 0.",28734,28781,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.42, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.71, the remaining probability is 0.",28782,28750,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.65, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.58, the remaining probability is 0.",28770,28781,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.41, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.93, the remaining probability is 0.",28782,28734,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.65, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.97, the remaining probability is 0.",28770,28734,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.24, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.65, the remaining probability is 0.",28787,28770,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.16, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.76, the remaining probability is 0.",28783,28750,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.76, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.59, the remaining probability is 0.",28750,28781,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.59, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.69, the remaining probability is 0.",28781,28770,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.04, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.93, the remaining probability is 0.",28774,28734,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.81, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.39, the remaining probability is 0.",28740,28784,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.81, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.16, the remaining probability is 0.",28740,28783,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.93, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.81, the remaining probability is 0.",28734,28740,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.97, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.63, the remaining probability is 0.",28734,28770,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.81, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.39, the remaining probability is 0.",28740,28784,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.16, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.83, the remaining probability is 0.",28783,28740,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.71, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.41, the remaining probability is 0.",28750,28782,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.73, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.65, the remaining probability is 0.",28750,28770,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.59, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.69, the remaining probability is 0.",28781,28770,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.05, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.32, the remaining probability is 0.",28774,28784,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.32, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.04, the remaining probability is 0.",28784,28774,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.93, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.42, the remaining probability is 0.",28734,28782,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.63, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.24, the remaining probability is 0.",28770,28787,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.98, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.41, the remaining probability is 0.",28734,28782,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.05, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.83, the remaining probability is 0.",28774,28740,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.76, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.65, the remaining probability is 0.",28750,28770,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.98, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.16, the remaining probability is 0.",28734,28783,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.16, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.71, the remaining probability is 0.",28783,28750,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.12, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.42, the remaining probability is 0.",28783,28782,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.73, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.97, the remaining probability is 0.",28750,28734,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.59, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.93, the remaining probability is 0.",28781,28734,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.71, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.88, the remaining probability is 0.",28750,28740,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.69, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.41, the remaining probability is 0.",28770,28782,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.83, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.04, the remaining probability is 0.",28740,28774,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.05, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.16, the remaining probability is 0.",28774,28783,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.76, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.04, the remaining probability is 0.",28750,28774,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.97, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.24, the remaining probability is 0.",28734,28787,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.05, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.12, the remaining probability is 0.",28774,28783,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.73, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.16, the remaining probability is 0.",28750,28783,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.05, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.97, the remaining probability is 0.",28774,28734,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.32, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.59, the remaining probability is 0.",28784,28781,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.58, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.05, the remaining probability is 0.",28781,28774,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.81, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.12, the remaining probability is 0.",28740,28783,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.04, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.97, the remaining probability is 0.",28774,28734,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.81, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.69, the remaining probability is 0.",28740,28770,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.63, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.59, the remaining probability is 0.",28770,28781,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.81, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.63, the remaining probability is 0.",28740,28770,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.42, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.88, the remaining probability is 0.",28782,28740,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.73, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.05, the remaining probability is 0.",28750,28774,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.97, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.83, the remaining probability is 0.",28734,28740,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.97, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.16, the remaining probability is 0.",28734,28783,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.42, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.16, the remaining probability is 0.",28782,28783,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.58, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.83, the remaining probability is 0.",28781,28740,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.81, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.71, the remaining probability is 0.",28740,28750,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.04, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.16, the remaining probability is 0.",28774,28783,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.81, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.69, the remaining probability is 0.",28740,28770,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.24, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.42, the remaining probability is 0.",28787,28782,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.65, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.04, the remaining probability is 0.",28770,28774,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.69, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.73, the remaining probability is 0.",28770,28750,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.39, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.59, the remaining probability is 0.",28784,28781,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.42, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.65, the remaining probability is 0.",28782,28770,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.71, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.16, the remaining probability is 0.",28750,28783,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.73, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.63, the remaining probability is 0.",28750,28770,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.97, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.63, the remaining probability is 0.",28734,28770,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.16, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.71, the remaining probability is 0.",28783,28750,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.63, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.88, the remaining probability is 0.",28770,28740,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.58, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.73, the remaining probability is 0.",28781,28750,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.69, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.39, the remaining probability is 0.",28770,28784,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.42, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.83, the remaining probability is 0.",28782,28740,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.24, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.04, the remaining probability is 0.",28787,28774,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.39, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.65, the remaining probability is 0.",28784,28770,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.05, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.59, the remaining probability is 0.",28774,28781,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.41, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.32, the remaining probability is 0.",28782,28784,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.81, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.73, the remaining probability is 0.",28740,28750,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.16, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.39, the remaining probability is 0.",28783,28784,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.76, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.88, the remaining probability is 0.",28750,28740,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.05, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.73, the remaining probability is 0.",28774,28750,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.32, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.69, the remaining probability is 0.",28784,28770,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.16, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.05, the remaining probability is 0.",28783,28774,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.73, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.97, the remaining probability is 0.",28750,28734,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.71, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.41, the remaining probability is 0.",28750,28782,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.58, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.97, the remaining probability is 0.",28781,28734,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.83, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.98, the remaining probability is 0.",28740,28734,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.16, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.76, the remaining probability is 0.",28783,28750,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.59, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.97, the remaining probability is 0.",28781,28734,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.05, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.83, the remaining probability is 0.",28774,28740,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.59, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.24, the remaining probability is 0.",28781,28787,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.58, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.05, the remaining probability is 0.",28781,28774,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.97, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.88, the remaining probability is 0.",28734,28740,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.16, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.81, the remaining probability is 0.",28783,28740,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.42, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.73, the remaining probability is 0.",28782,28750,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.73, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.81, the remaining probability is 0.",28750,28740,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.76, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.42, the remaining probability is 0.",28750,28782,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.04, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.73, the remaining probability is 0.",28774,28750,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.39, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.93, the remaining probability is 0.",28784,28734,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.39, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.73, the remaining probability is 0.",28784,28750,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.98, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.39, the remaining probability is 0.",28734,28784,complement,T2_universe
+"The total probability is 1.0. If Event X has chance 0.98, the remaining probability is 0.","The total probability is 1.0. If Event X has chance 0.12, the remaining probability is 0.",28734,28783,complement,T2_universe
+"Question: If P(E) = 0.88, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.65, what is P(E')?
+Answer: 0.",28740,28770,complement,T3_qa
+"Question: If P(E) = 0.04, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.12, what is P(E')?
+Answer: 0.",28774,28783,complement,T3_qa
+"Question: If P(E) = 0.71, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.04, what is P(E')?
+Answer: 0.",28750,28774,complement,T3_qa
+"Question: If P(E) = 0.65, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.93, what is P(E')?
+Answer: 0.",28770,28734,complement,T3_qa
+"Question: If P(E) = 0.63, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.98, what is P(E')?
+Answer: 0.",28770,28734,complement,T3_qa
+"Question: If P(E) = 0.73, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.58, what is P(E')?
+Answer: 0.",28750,28781,complement,T3_qa
+"Question: If P(E) = 0.98, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.41, what is P(E')?
+Answer: 0.",28734,28782,complement,T3_qa
+"Question: If P(E) = 0.88, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.65, what is P(E')?
+Answer: 0.",28740,28770,complement,T3_qa
+"Question: If P(E) = 0.65, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.42, what is P(E')?
+Answer: 0.",28770,28782,complement,T3_qa
+"Question: If P(E) = 0.12, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.69, what is P(E')?
+Answer: 0.",28783,28770,complement,T3_qa
+"Question: If P(E) = 0.97, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.71, what is P(E')?
+Answer: 0.",28734,28750,complement,T3_qa
+"Question: If P(E) = 0.41, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.59, what is P(E')?
+Answer: 0.",28782,28781,complement,T3_qa
+"Question: If P(E) = 0.71, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.81, what is P(E')?
+Answer: 0.",28750,28740,complement,T3_qa
+"Question: If P(E) = 0.83, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.63, what is P(E')?
+Answer: 0.",28740,28770,complement,T3_qa
+"Question: If P(E) = 0.97, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.39, what is P(E')?
+Answer: 0.",28734,28784,complement,T3_qa
+"Question: If P(E) = 0.65, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.41, what is P(E')?
+Answer: 0.",28770,28782,complement,T3_qa
+"Question: If P(E) = 0.39, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.97, what is P(E')?
+Answer: 0.",28784,28734,complement,T3_qa
+"Question: If P(E) = 0.83, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.04, what is P(E')?
+Answer: 0.",28740,28774,complement,T3_qa
+"Question: If P(E) = 0.39, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.76, what is P(E')?
+Answer: 0.",28784,28750,complement,T3_qa
+"Question: If P(E) = 0.12, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.41, what is P(E')?
+Answer: 0.",28783,28782,complement,T3_qa
+"Question: If P(E) = 0.42, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.65, what is P(E')?
+Answer: 0.",28782,28770,complement,T3_qa
+"Question: If P(E) = 0.81, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.65, what is P(E')?
+Answer: 0.",28740,28770,complement,T3_qa
+"Question: If P(E) = 0.93, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.63, what is P(E')?
+Answer: 0.",28734,28770,complement,T3_qa
+"Question: If P(E) = 0.65, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.24, what is P(E')?
+Answer: 0.",28770,28787,complement,T3_qa
+"Question: If P(E) = 0.81, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.12, what is P(E')?
+Answer: 0.",28740,28783,complement,T3_qa
+"Question: If P(E) = 0.69, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.98, what is P(E')?
+Answer: 0.",28770,28734,complement,T3_qa
+"Question: If P(E) = 0.98, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.24, what is P(E')?
+Answer: 0.",28734,28787,complement,T3_qa
+"Question: If P(E) = 0.32, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.83, what is P(E')?
+Answer: 0.",28784,28740,complement,T3_qa
+"Question: If P(E) = 0.05, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.59, what is P(E')?
+Answer: 0.",28774,28781,complement,T3_qa
+"Question: If P(E) = 0.81, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.41, what is P(E')?
+Answer: 0.",28740,28782,complement,T3_qa
+"Question: If P(E) = 0.88, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.98, what is P(E')?
+Answer: 0.",28740,28734,complement,T3_qa
+"Question: If P(E) = 0.97, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.32, what is P(E')?
+Answer: 0.",28734,28784,complement,T3_qa
+"Question: If P(E) = 0.12, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.93, what is P(E')?
+Answer: 0.",28783,28734,complement,T3_qa
+"Question: If P(E) = 0.58, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.41, what is P(E')?
+Answer: 0.",28781,28782,complement,T3_qa
+"Question: If P(E) = 0.81, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.12, what is P(E')?
+Answer: 0.",28740,28783,complement,T3_qa
+"Question: If P(E) = 0.04, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.59, what is P(E')?
+Answer: 0.",28774,28781,complement,T3_qa
+"Question: If P(E) = 0.59, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.69, what is P(E')?
+Answer: 0.",28781,28770,complement,T3_qa
+"Question: If P(E) = 0.69, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.32, what is P(E')?
+Answer: 0.",28770,28784,complement,T3_qa
+"Question: If P(E) = 0.71, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.41, what is P(E')?
+Answer: 0.",28750,28782,complement,T3_qa
+"Question: If P(E) = 0.63, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.93, what is P(E')?
+Answer: 0.",28770,28734,complement,T3_qa
+"Question: If P(E) = 0.83, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.73, what is P(E')?
+Answer: 0.",28740,28750,complement,T3_qa
+"Question: If P(E) = 0.59, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.71, what is P(E')?
+Answer: 0.",28781,28750,complement,T3_qa
+"Question: If P(E) = 0.41, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.32, what is P(E')?
+Answer: 0.",28782,28784,complement,T3_qa
+"Question: If P(E) = 0.93, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.73, what is P(E')?
+Answer: 0.",28734,28750,complement,T3_qa
+"Question: If P(E) = 0.83, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.63, what is P(E')?
+Answer: 0.",28740,28770,complement,T3_qa
+"Question: If P(E) = 0.65, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.73, what is P(E')?
+Answer: 0.",28770,28750,complement,T3_qa
+"Question: If P(E) = 0.12, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.81, what is P(E')?
+Answer: 0.",28783,28740,complement,T3_qa
+"Question: If P(E) = 0.58, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.98, what is P(E')?
+Answer: 0.",28781,28734,complement,T3_qa
+"Question: If P(E) = 0.04, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.39, what is P(E')?
+Answer: 0.",28774,28784,complement,T3_qa
+"Question: If P(E) = 0.73, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.42, what is P(E')?
+Answer: 0.",28750,28782,complement,T3_qa
+"Question: If P(E) = 0.83, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.71, what is P(E')?
+Answer: 0.",28740,28750,complement,T3_qa
+"Question: If P(E) = 0.76, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.88, what is P(E')?
+Answer: 0.",28750,28740,complement,T3_qa
+"Question: If P(E) = 0.05, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.73, what is P(E')?
+Answer: 0.",28774,28750,complement,T3_qa
+"Question: If P(E) = 0.73, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.59, what is P(E')?
+Answer: 0.",28750,28781,complement,T3_qa
+"Question: If P(E) = 0.39, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.93, what is P(E')?
+Answer: 0.",28784,28734,complement,T3_qa
+"Question: If P(E) = 0.39, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.42, what is P(E')?
+Answer: 0.",28784,28782,complement,T3_qa
+"Question: If P(E) = 0.39, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.97, what is P(E')?
+Answer: 0.",28784,28734,complement,T3_qa
+"Question: If P(E) = 0.24, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.58, what is P(E')?
+Answer: 0.",28787,28781,complement,T3_qa
+"Question: If P(E) = 0.93, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.42, what is P(E')?
+Answer: 0.",28734,28782,complement,T3_qa
+"Question: If P(E) = 0.81, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.58, what is P(E')?
+Answer: 0.",28740,28781,complement,T3_qa
+"Question: If P(E) = 0.16, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.71, what is P(E')?
+Answer: 0.",28783,28750,complement,T3_qa
+"Question: If P(E) = 0.97, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.41, what is P(E')?
+Answer: 0.",28734,28782,complement,T3_qa
+"Question: If P(E) = 0.98, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.76, what is P(E')?
+Answer: 0.",28734,28750,complement,T3_qa
+"Question: If P(E) = 0.71, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.65, what is P(E')?
+Answer: 0.",28750,28770,complement,T3_qa
+"Question: If P(E) = 0.16, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.93, what is P(E')?
+Answer: 0.",28783,28734,complement,T3_qa
+"Question: If P(E) = 0.41, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.76, what is P(E')?
+Answer: 0.",28782,28750,complement,T3_qa
+"Question: If P(E) = 0.12, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.71, what is P(E')?
+Answer: 0.",28783,28750,complement,T3_qa
+"Question: If P(E) = 0.41, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.65, what is P(E')?
+Answer: 0.",28782,28770,complement,T3_qa
+"Question: If P(E) = 0.65, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.81, what is P(E')?
+Answer: 0.",28770,28740,complement,T3_qa
+"Question: If P(E) = 0.73, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.39, what is P(E')?
+Answer: 0.",28750,28784,complement,T3_qa
+"Question: If P(E) = 0.63, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.83, what is P(E')?
+Answer: 0.",28770,28740,complement,T3_qa
+"Question: If P(E) = 0.71, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.12, what is P(E')?
+Answer: 0.",28750,28783,complement,T3_qa
+"Question: If P(E) = 0.12, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.88, what is P(E')?
+Answer: 0.",28783,28740,complement,T3_qa
+"Question: If P(E) = 0.88, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.04, what is P(E')?
+Answer: 0.",28740,28774,complement,T3_qa
+"Question: If P(E) = 0.39, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.24, what is P(E')?
+Answer: 0.",28784,28787,complement,T3_qa
+"Question: If P(E) = 0.24, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.42, what is P(E')?
+Answer: 0.",28787,28782,complement,T3_qa
+"Question: If P(E) = 0.71, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.69, what is P(E')?
+Answer: 0.",28750,28770,complement,T3_qa
+"Question: If P(E) = 0.98, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.59, what is P(E')?
+Answer: 0.",28734,28781,complement,T3_qa
+"Question: If P(E) = 0.32, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.12, what is P(E')?
+Answer: 0.",28784,28783,complement,T3_qa
+"Question: If P(E) = 0.93, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.12, what is P(E')?
+Answer: 0.",28734,28783,complement,T3_qa
+"Question: If P(E) = 0.63, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.24, what is P(E')?
+Answer: 0.",28770,28787,complement,T3_qa
+"Question: If P(E) = 0.81, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.42, what is P(E')?
+Answer: 0.",28740,28782,complement,T3_qa
+"Question: If P(E) = 0.83, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.63, what is P(E')?
+Answer: 0.",28740,28770,complement,T3_qa
+"Question: If P(E) = 0.98, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.41, what is P(E')?
+Answer: 0.",28734,28782,complement,T3_qa
+"Question: If P(E) = 0.39, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.69, what is P(E')?
+Answer: 0.",28784,28770,complement,T3_qa
+"Question: If P(E) = 0.04, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.97, what is P(E')?
+Answer: 0.",28774,28734,complement,T3_qa
+"Question: If P(E) = 0.73, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.58, what is P(E')?
+Answer: 0.",28750,28781,complement,T3_qa
+"Question: If P(E) = 0.71, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.39, what is P(E')?
+Answer: 0.",28750,28784,complement,T3_qa
+"Question: If P(E) = 0.04, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.41, what is P(E')?
+Answer: 0.",28774,28782,complement,T3_qa
+"Question: If P(E) = 0.63, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.16, what is P(E')?
+Answer: 0.",28770,28783,complement,T3_qa
+"Question: If P(E) = 0.58, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.83, what is P(E')?
+Answer: 0.",28781,28740,complement,T3_qa
+"Question: If P(E) = 0.88, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.05, what is P(E')?
+Answer: 0.",28740,28774,complement,T3_qa
+"Question: If P(E) = 0.71, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.58, what is P(E')?
+Answer: 0.",28750,28781,complement,T3_qa
+"Question: If P(E) = 0.32, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.81, what is P(E')?
+Answer: 0.",28784,28740,complement,T3_qa
+"Question: If P(E) = 0.32, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.05, what is P(E')?
+Answer: 0.",28784,28774,complement,T3_qa
+"Question: If P(E) = 0.41, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.88, what is P(E')?
+Answer: 0.",28782,28740,complement,T3_qa
+"Question: If P(E) = 0.24, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.12, what is P(E')?
+Answer: 0.",28787,28783,complement,T3_qa
+"Question: If P(E) = 0.71, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.39, what is P(E')?
+Answer: 0.",28750,28784,complement,T3_qa
+"Question: If P(E) = 0.41, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.76, what is P(E')?
+Answer: 0.",28782,28750,complement,T3_qa
+"Question: If P(E) = 0.42, what is P(E')?
+Answer: 0.","Question: If P(E) = 0.69, what is P(E')?
+Answer: 0.",28782,28770,complement,T3_qa
+Calculate the combined probability: 0.37 + 0.61 = 0.,Calculate the combined probability: 0.36 + 0.25 = 0.,28774,28784,summation,T1_math
+Calculate the combined probability: 0.16 + 0.16 = 0.,Calculate the combined probability: 0.68 + 0.27 = 0.,28770,28774,summation,T1_math
+Calculate the combined probability: 0.17 + 0.25 = 0.,Calculate the combined probability: 0.95 + 0.02 = 0.,28781,28774,summation,T1_math
+Calculate the combined probability: 0.52 + 0.07 = 0.,Calculate the combined probability: 0.13 + 0.28 = 0.,28782,28781,summation,T1_math
+Calculate the combined probability: 0.32 + 0.15 = 0.,Calculate the combined probability: 0.69 + 0.08 = 0.,28781,28787,summation,T1_math
+Calculate the combined probability: 0.07 + 0.52 = 0.,Calculate the combined probability: 0.51 + 0.31 = 0.,28782,28783,summation,T1_math
+Calculate the combined probability: 0.32 + 0.63 = 0.,Calculate the combined probability: 0.13 + 0.06 = 0.,28774,28740,summation,T1_math
+Calculate the combined probability: 0.01 + 0.52 = 0.,Calculate the combined probability: 0.21 + 0.44 = 0.,28782,28784,summation,T1_math
+Calculate the combined probability: 0.27 + 0.58 = 0.,Calculate the combined probability: 0.03 + 0.43 = 0.,28783,28781,summation,T1_math
+Calculate the combined probability: 0.46 + 0.35 = 0.,Calculate the combined probability: 0.31 + 0.65 = 0.,28783,28774,summation,T1_math
+Calculate the combined probability: 0.22 + 0.37 = 0.,Calculate the combined probability: 0.38 + 0.04 = 0.,28782,28781,summation,T1_math
+Calculate the combined probability: 0.26 + 0.07 = 0.,Calculate the combined probability: 0.07 + 0.42 = 0.,28770,28781,summation,T1_math
+Calculate the combined probability: 0.31 + 0.66 = 0.,Calculate the combined probability: 0.16 + 0.16 = 0.,28774,28770,summation,T1_math
+Calculate the combined probability: 0.14 + 0.72 = 0.,Calculate the combined probability: 0.11 + 0.57 = 0.,28783,28784,summation,T1_math
+Calculate the combined probability: 0.65 + 0.14 = 0.,Calculate the combined probability: 0.28 + 0.57 = 0.,28787,28783,summation,T1_math
+Calculate the combined probability: 0.32 + 0.44 = 0.,Calculate the combined probability: 0.75 + 0.14 = 0.,28787,28783,summation,T1_math
+Calculate the combined probability: 0.22 + 0.52 = 0.,Calculate the combined probability: 0.37 + 0.58 = 0.,28787,28774,summation,T1_math
+Calculate the combined probability: 0.08 + 0.08 = 0.,Calculate the combined probability: 0.32 + 0.49 = 0.,28740,28783,summation,T1_math
+Calculate the combined probability: 0.09 + 0.73 = 0.,Calculate the combined probability: 0.03 + 0.24 = 0.,28783,28750,summation,T1_math
+Calculate the combined probability: 0.26 + 0.26 = 0.,Calculate the combined probability: 0.12 + 0.63 = 0.,28782,28787,summation,T1_math
+Calculate the combined probability: 0.75 + 0.04 = 0.,Calculate the combined probability: 0.24 + 0.03 = 0.,28787,28750,summation,T1_math
+Calculate the combined probability: 0.47 + 0.52 = 0.,Calculate the combined probability: 0.66 + 0.03 = 0.,28774,28784,summation,T1_math
+Calculate the combined probability: 0.59 + 0.15 = 0.,Calculate the combined probability: 0.03 + 0.61 = 0.,28787,28784,summation,T1_math
+Calculate the combined probability: 0.32 + 0.15 = 0.,Calculate the combined probability: 0.08 + 0.69 = 0.,28781,28787,summation,T1_math
+Calculate the combined probability: 0.07 + 0.09 = 0.,Calculate the combined probability: 0.22 + 0.52 = 0.,28740,28787,summation,T1_math
+Calculate the combined probability: 0.09 + 0.47 = 0.,Calculate the combined probability: 0.59 + 0.34 = 0.,28782,28774,summation,T1_math
+Calculate the combined probability: 0.44 + 0.44 = 0.,Calculate the combined probability: 0.38 + 0.55 = 0.,28783,28774,summation,T1_math
+Calculate the combined probability: 0.11 + 0.14 = 0.,Calculate the combined probability: 0.02 + 0.82 = 0.,28750,28783,summation,T1_math
+Calculate the combined probability: 0.35 + 0.36 = 0.,Calculate the combined probability: 0.91 + 0.03 = 0.,28787,28774,summation,T1_math
+Calculate the combined probability: 0.07 + 0.52 = 0.,Calculate the combined probability: 0.09 + 0.87 = 0.,28782,28774,summation,T1_math
+Calculate the combined probability: 0.44 + 0.04 = 0.,Calculate the combined probability: 0.07 + 0.66 = 0.,28781,28787,summation,T1_math
+Calculate the combined probability: 0.47 + 0.39 = 0.,Calculate the combined probability: 0.47 + 0.15 = 0.,28783,28784,summation,T1_math
+Calculate the combined probability: 0.46 + 0.17 = 0.,Calculate the combined probability: 0.79 + 0.17 = 0.,28784,28774,summation,T1_math
+Calculate the combined probability: 0.49 + 0.45 = 0.,Calculate the combined probability: 0.32 + 0.14 = 0.,28774,28781,summation,T1_math
+Calculate the combined probability: 0.04 + 0.74 = 0.,Calculate the combined probability: 0.48 + 0.38 = 0.,28787,28783,summation,T1_math
+Calculate the combined probability: 0.15 + 0.39 = 0.,Calculate the combined probability: 0.01 + 0.12 = 0.,28782,28740,summation,T1_math
+Calculate the combined probability: 0.43 + 0.03 = 0.,Calculate the combined probability: 0.71 + 0.08 = 0.,28781,28787,summation,T1_math
+Calculate the combined probability: 0.58 + 0.18 = 0.,Calculate the combined probability: 0.46 + 0.08 = 0.,28787,28782,summation,T1_math
+Calculate the combined probability: 0.36 + 0.27 = 0.,Calculate the combined probability: 0.43 + 0.39 = 0.,28784,28783,summation,T1_math
+Calculate the combined probability: 0.56 + 0.23 = 0.,Calculate the combined probability: 0.02 + 0.21 = 0.,28787,28750,summation,T1_math
+Calculate the combined probability: 0.42 + 0.31 = 0.,Calculate the combined probability: 0.75 + 0.18 = 0.,28787,28774,summation,T1_math
+Calculate the combined probability: 0.02 + 0.94 = 0.,Calculate the combined probability: 0.32 + 0.37 = 0.,28774,28784,summation,T1_math
+Calculate the combined probability: 0.24 + 0.03 = 0.,Calculate the combined probability: 0.58 + 0.38 = 0.,28750,28774,summation,T1_math
+Calculate the combined probability: 0.01 + 0.41 = 0.,Calculate the combined probability: 0.44 + 0.32 = 0.,28781,28787,summation,T1_math
+Calculate the combined probability: 0.41 + 0.48 = 0.,Calculate the combined probability: 0.52 + 0.07 = 0.,28783,28782,summation,T1_math
+Calculate the combined probability: 0.52 + 0.02 = 0.,Calculate the combined probability: 0.15 + 0.04 = 0.,28782,28740,summation,T1_math
+Calculate the combined probability: 0.04 + 0.74 = 0.,Calculate the combined probability: 0.44 + 0.44 = 0.,28787,28783,summation,T1_math
+Calculate the combined probability: 0.31 + 0.45 = 0.,Calculate the combined probability: 0.26 + 0.07 = 0.,28787,28770,summation,T1_math
+Calculate the combined probability: 0.23 + 0.18 = 0.,Calculate the combined probability: 0.54 + 0.19 = 0.,28781,28787,summation,T1_math
+Calculate the combined probability: 0.04 + 0.74 = 0.,Calculate the combined probability: 0.11 + 0.38 = 0.,28787,28781,summation,T1_math
+Calculate the combined probability: 0.14 + 0.75 = 0.,Calculate the combined probability: 0.48 + 0.29 = 0.,28783,28787,summation,T1_math
+Calculate the combined probability: 0.16 + 0.23 = 0.,Calculate the combined probability: 0.34 + 0.24 = 0.,28770,28782,summation,T1_math
+Calculate the combined probability: 0.53 + 0.13 = 0.,Calculate the combined probability: 0.31 + 0.42 = 0.,28784,28787,summation,T1_math
+Calculate the combined probability: 0.54 + 0.19 = 0.,Calculate the combined probability: 0.11 + 0.57 = 0.,28787,28784,summation,T1_math
+Calculate the combined probability: 0.07 + 0.26 = 0.,Calculate the combined probability: 0.71 + 0.03 = 0.,28770,28787,summation,T1_math
+Calculate the combined probability: 0.38 + 0.55 = 0.,Calculate the combined probability: 0.58 + 0.24 = 0.,28774,28783,summation,T1_math
+Calculate the combined probability: 0.34 + 0.48 = 0.,Calculate the combined probability: 0.14 + 0.54 = 0.,28783,28784,summation,T1_math
+Calculate the combined probability: 0.26 + 0.09 = 0.,Calculate the combined probability: 0.54 + 0.42 = 0.,28770,28774,summation,T1_math
+Calculate the combined probability: 0.07 + 0.19 = 0.,Calculate the combined probability: 0.32 + 0.04 = 0.,28750,28770,summation,T1_math
+Calculate the combined probability: 0.04 + 0.71 = 0.,Calculate the combined probability: 0.61 + 0.25 = 0.,28787,28783,summation,T1_math
+Calculate the combined probability: 0.07 + 0.65 = 0.,Calculate the combined probability: 0.81 + 0.06 = 0.,28787,28783,summation,T1_math
+Calculate the combined probability: 0.57 + 0.11 = 0.,Calculate the combined probability: 0.71 + 0.15 = 0.,28784,28783,summation,T1_math
+Calculate the combined probability: 0.09 + 0.57 = 0.,Calculate the combined probability: 0.21 + 0.71 = 0.,28784,28774,summation,T1_math
+Calculate the combined probability: 0.43 + 0.05 = 0.,Calculate the combined probability: 0.64 + 0.21 = 0.,28781,28783,summation,T1_math
+Calculate the combined probability: 0.57 + 0.18 = 0.,Calculate the combined probability: 0.36 + 0.29 = 0.,28787,28784,summation,T1_math
+Calculate the combined probability: 0.47 + 0.42 = 0.,Calculate the combined probability: 0.08 + 0.69 = 0.,28783,28787,summation,T1_math
+Calculate the combined probability: 0.25 + 0.11 = 0.,Calculate the combined probability: 0.02 + 0.72 = 0.,28770,28787,summation,T1_math
+Calculate the combined probability: 0.29 + 0.66 = 0.,Calculate the combined probability: 0.17 + 0.54 = 0.,28774,28787,summation,T1_math
+Calculate the combined probability: 0.78 + 0.08 = 0.,Calculate the combined probability: 0.15 + 0.59 = 0.,28783,28787,summation,T1_math
+Calculate the combined probability: 0.03 + 0.24 = 0.,Calculate the combined probability: 0.83 + 0.13 = 0.,28750,28774,summation,T1_math
+Calculate the combined probability: 0.19 + 0.56 = 0.,Calculate the combined probability: 0.18 + 0.43 = 0.,28787,28784,summation,T1_math
+Calculate the combined probability: 0.03 + 0.49 = 0.,Calculate the combined probability: 0.91 + 0.03 = 0.,28782,28774,summation,T1_math
+Calculate the combined probability: 0.69 + 0.18 = 0.,Calculate the combined probability: 0.07 + 0.14 = 0.,28783,28750,summation,T1_math
+Calculate the combined probability: 0.26 + 0.01 = 0.,Calculate the combined probability: 0.27 + 0.36 = 0.,28750,28784,summation,T1_math
+Calculate the combined probability: 0.18 + 0.76 = 0.,Calculate the combined probability: 0.52 + 0.02 = 0.,28774,28782,summation,T1_math
+Calculate the combined probability: 0.68 + 0.05 = 0.,Calculate the combined probability: 0.03 + 0.19 = 0.,28787,28750,summation,T1_math
+Calculate the combined probability: 0.45 + 0.31 = 0.,Calculate the combined probability: 0.38 + 0.48 = 0.,28787,28783,summation,T1_math
+Calculate the combined probability: 0.24 + 0.29 = 0.,Calculate the combined probability: 0.13 + 0.28 = 0.,28782,28781,summation,T1_math
+Calculate the combined probability: 0.05 + 0.68 = 0.,Calculate the combined probability: 0.07 + 0.39 = 0.,28787,28781,summation,T1_math
+Calculate the combined probability: 0.79 + 0.13 = 0.,Calculate the combined probability: 0.02 + 0.21 = 0.,28774,28750,summation,T1_math
+Calculate the combined probability: 0.23 + 0.38 = 0.,Calculate the combined probability: 0.77 + 0.07 = 0.,28784,28783,summation,T1_math
+Calculate the combined probability: 0.19 + 0.03 = 0.,Calculate the combined probability: 0.51 + 0.22 = 0.,28750,28787,summation,T1_math
+Calculate the combined probability: 0.59 + 0.34 = 0.,Calculate the combined probability: 0.54 + 0.19 = 0.,28774,28787,summation,T1_math
+Calculate the combined probability: 0.06 + 0.75 = 0.,Calculate the combined probability: 0.28 + 0.24 = 0.,28783,28782,summation,T1_math
+Calculate the combined probability: 0.48 + 0.05 = 0.,Calculate the combined probability: 0.09 + 0.78 = 0.,28782,28783,summation,T1_math
+Calculate the combined probability: 0.37 + 0.61 = 0.,Calculate the combined probability: 0.07 + 0.77 = 0.,28774,28783,summation,T1_math
+Calculate the combined probability: 0.77 + 0.01 = 0.,Calculate the combined probability: 0.03 + 0.21 = 0.,28787,28750,summation,T1_math
+Calculate the combined probability: 0.01 + 0.12 = 0.,Calculate the combined probability: 0.68 + 0.14 = 0.,28740,28783,summation,T1_math
+Calculate the combined probability: 0.26 + 0.26 = 0.,Calculate the combined probability: 0.08 + 0.08 = 0.,28782,28740,summation,T1_math
+Calculate the combined probability: 0.64 + 0.31 = 0.,Calculate the combined probability: 0.02 + 0.36 = 0.,28774,28770,summation,T1_math
+Calculate the combined probability: 0.34 + 0.48 = 0.,Calculate the combined probability: 0.85 + 0.07 = 0.,28783,28774,summation,T1_math
+Calculate the combined probability: 0.31 + 0.02 = 0.,Calculate the combined probability: 0.81 + 0.15 = 0.,28770,28774,summation,T1_math
+Calculate the combined probability: 0.09 + 0.73 = 0.,Calculate the combined probability: 0.04 + 0.75 = 0.,28783,28787,summation,T1_math
+Calculate the combined probability: 0.07 + 0.61 = 0.,Calculate the combined probability: 0.08 + 0.77 = 0.,28784,28783,summation,T1_math
+Calculate the combined probability: 0.03 + 0.43 = 0.,Calculate the combined probability: 0.14 + 0.03 = 0.,28781,28740,summation,T1_math
+Calculate the combined probability: 0.55 + 0.19 = 0.,Calculate the combined probability: 0.87 + 0.02 = 0.,28787,28783,summation,T1_math
+Calculate the combined probability: 0.18 + 0.57 = 0.,Calculate the combined probability: 0.71 + 0.15 = 0.,28787,28783,summation,T1_math
+Calculate the combined probability: 0.23 + 0.14 = 0.,Calculate the combined probability: 0.35 + 0.28 = 0.,28770,28784,summation,T1_math
+Calculate the combined probability: 0.33 + 0.04 = 0.,Calculate the combined probability: 0.46 + 0.38 = 0.,28770,28783,summation,T1_math
+Calculate the combined probability: 0.03 + 0.71 = 0.,Calculate the combined probability: 0.48 + 0.05 = 0.,28787,28782,summation,T1_math
+"If events A and B are disjoint with probabilities 0.29 and 0.39, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.82 and 0.12, then P(A or B) = 0.",28784,28774,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.19 and 0.15, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.29 and 0.66, then P(A or B) = 0.",28770,28774,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.25 and 0.39, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.68 and 0.31, then P(A or B) = 0.",28784,28774,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.42 and 0.04, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.13 and 0.19, then P(A or B) = 0.",28781,28770,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.12 and 0.64, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.13 and 0.16, then P(A or B) = 0.",28787,28750,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.29 and 0.58, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.42 and 0.36, then P(A or B) = 0.",28783,28787,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.25 and 0.53, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.38 and 0.45, then P(A or B) = 0.",28787,28783,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.42 and 0.34, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.31 and 0.65, then P(A or B) = 0.",28787,28774,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.14 and 0.21, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.26 and 0.48, then P(A or B) = 0.",28770,28787,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.37 and 0.32, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.85 and 0.08, then P(A or B) = 0.",28784,28774,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.14 and 0.11, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.18 and 0.13, then P(A or B) = 0.",28750,28770,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.14 and 0.64, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.12 and 0.73, then P(A or B) = 0.",28787,28783,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.78 and 0.08, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.34 and 0.24, then P(A or B) = 0.",28783,28782,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.56 and 0.35, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.23 and 0.16, then P(A or B) = 0.",28774,28770,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.26 and 0.31, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.57 and 0.09, then P(A or B) = 0.",28782,28784,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.57 and 0.18, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.19 and 0.24, then P(A or B) = 0.",28787,28781,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.02 and 0.66, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.19 and 0.24, then P(A or B) = 0.",28784,28781,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.19 and 0.72, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.34 and 0.48, then P(A or B) = 0.",28774,28783,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.24 and 0.09, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.09 and 0.34, then P(A or B) = 0.",28770,28781,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.29 and 0.62, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.45 and 0.31, then P(A or B) = 0.",28774,28787,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.66 and 0.07, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.25 and 0.61, then P(A or B) = 0.",28787,28783,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.41 and 0.01, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.03 and 0.24, then P(A or B) = 0.",28781,28750,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.12 and 0.01, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.48 and 0.05, then P(A or B) = 0.",28740,28782,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.28 and 0.19, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.62 and 0.17, then P(A or B) = 0.",28781,28787,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.83 and 0.12, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.14 and 0.72, then P(A or B) = 0.",28774,28783,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.22 and 0.74, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.78 and 0.04, then P(A or B) = 0.",28774,28783,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.05 and 0.68, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.19 and 0.03, then P(A or B) = 0.",28787,28750,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.42 and 0.43, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.64 and 0.14, then P(A or B) = 0.",28783,28787,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.07 and 0.54, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.71 and 0.04, then P(A or B) = 0.",28784,28787,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.03 and 0.61, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.06 and 0.15, then P(A or B) = 0.",28784,28750,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.28 and 0.19, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.76 and 0.12, then P(A or B) = 0.",28781,28783,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.84 and 0.11, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.07 and 0.74, then P(A or B) = 0.",28774,28783,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.07 and 0.24, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.78 and 0.07, then P(A or B) = 0.",28770,28783,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.22 and 0.33, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.39 and 0.47, then P(A or B) = 0.",28782,28783,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.32 and 0.04, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.22 and 0.45, then P(A or B) = 0.",28770,28784,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.14 and 0.21, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.02 and 0.59, then P(A or B) = 0.",28770,28784,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.14 and 0.65, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.73 and 0.09, then P(A or B) = 0.",28787,28783,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.88 and 0.07, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.38 and 0.04, then P(A or B) = 0.",28774,28781,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.24 and 0.09, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.39 and 0.29, then P(A or B) = 0.",28770,28784,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.18 and 0.69, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.48 and 0.24, then P(A or B) = 0.",28783,28787,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.12 and 0.84, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.38 and 0.03, then P(A or B) = 0.",28774,28781,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.18 and 0.08, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.03 and 0.92, then P(A or B) = 0.",28750,28774,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.17 and 0.66, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.24 and 0.52, then P(A or B) = 0.",28783,28787,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.48 and 0.38, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.66 and 0.05, then P(A or B) = 0.",28783,28787,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.51 and 0.45, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.52 and 0.22, then P(A or B) = 0.",28774,28787,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.53 and 0.02, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.35 and 0.46, then P(A or B) = 0.",28782,28783,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.14 and 0.45, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.43 and 0.54, then P(A or B) = 0.",28782,28774,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.57 and 0.39, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.74 and 0.13, then P(A or B) = 0.",28774,28783,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.23 and 0.18, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.07 and 0.09, then P(A or B) = 0.",28781,28740,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.27 and 0.41, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.43 and 0.54, then P(A or B) = 0.",28784,28774,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.39 and 0.22, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.02 and 0.31, then P(A or B) = 0.",28784,28770,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.29 and 0.39, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.64 and 0.35, then P(A or B) = 0.",28784,28774,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.08 and 0.54, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.33 and 0.15, then P(A or B) = 0.",28784,28781,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.28 and 0.57, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.16 and 0.43, then P(A or B) = 0.",28783,28782,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.66 and 0.26, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.07 and 0.74, then P(A or B) = 0.",28774,28783,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.26 and 0.11, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.42 and 0.34, then P(A or B) = 0.",28770,28787,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.42 and 0.45, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.22 and 0.72, then P(A or B) = 0.",28783,28774,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.02 and 0.31, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.15 and 0.39, then P(A or B) = 0.",28770,28782,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.09 and 0.74, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.24 and 0.04, then P(A or B) = 0.",28783,28750,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.31 and 0.11, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.25 and 0.59, then P(A or B) = 0.",28781,28783,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.08 and 0.17, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.31 and 0.26, then P(A or B) = 0.",28750,28782,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.36 and 0.62, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.29 and 0.28, then P(A or B) = 0.",28774,28782,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.38 and 0.04, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.45 and 0.31, then P(A or B) = 0.",28781,28787,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.64 and 0.12, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.15 and 0.39, then P(A or B) = 0.",28787,28782,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.11 and 0.12, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.32 and 0.44, then P(A or B) = 0.",28750,28787,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.64 and 0.35, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.55 and 0.33, then P(A or B) = 0.",28774,28783,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.02 and 0.61, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.03 and 0.48, then P(A or B) = 0.",28784,28782,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.51 and 0.21, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.42 and 0.17, then P(A or B) = 0.",28787,28782,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.02 and 0.31, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.56 and 0.23, then P(A or B) = 0.",28770,28787,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.53 and 0.41, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.52 and 0.02, then P(A or B) = 0.",28774,28782,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.31 and 0.48, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.43 and 0.18, then P(A or B) = 0.",28787,28784,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.18 and 0.26, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.43 and 0.16, then P(A or B) = 0.",28781,28782,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.09 and 0.05, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.25 and 0.36, then P(A or B) = 0.",28740,28784,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.24 and 0.52, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.69 and 0.18, then P(A or B) = 0.",28787,28783,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.29 and 0.25, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.03 and 0.43, then P(A or B) = 0.",28782,28781,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.11 and 0.57, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.26 and 0.58, then P(A or B) = 0.",28784,28783,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.45 and 0.14, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.32 and 0.04, then P(A or B) = 0.",28782,28770,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.29 and 0.62, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.09 and 0.05, then P(A or B) = 0.",28774,28740,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.68 and 0.26, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.73 and 0.09, then P(A or B) = 0.",28774,28783,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.07 and 0.26, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.08 and 0.46, then P(A or B) = 0.",28770,28782,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.54 and 0.42, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.28 and 0.61, then P(A or B) = 0.",28774,28783,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.04 and 0.94, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.71 and 0.01, then P(A or B) = 0.",28774,28787,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.53 and 0.25, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.03 and 0.21, then P(A or B) = 0.",28787,28750,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.17 and 0.62, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.13 and 0.45, then P(A or B) = 0.",28787,28782,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.13 and 0.18, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.21 and 0.36, then P(A or B) = 0.",28770,28782,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.42 and 0.07, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.26 and 0.11, then P(A or B) = 0.",28781,28770,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.66 and 0.02, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.77 and 0.07, then P(A or B) = 0.",28784,28783,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.04 and 0.87, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.36 and 0.29, then P(A or B) = 0.",28774,28784,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.03 and 0.82, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.56 and 0.19, then P(A or B) = 0.",28783,28787,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.21 and 0.51, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.09 and 0.26, then P(A or B) = 0.",28787,28770,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.38 and 0.01, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.29 and 0.58, then P(A or B) = 0.",28770,28783,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.19 and 0.03, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.26 and 0.51, then P(A or B) = 0.",28750,28787,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.32 and 0.35, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.16 and 0.13, then P(A or B) = 0.",28784,28750,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.24 and 0.58, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.71 and 0.21, then P(A or B) = 0.",28783,28774,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.45 and 0.13, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.14 and 0.72, then P(A or B) = 0.",28782,28783,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.41 and 0.14, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.71 and 0.03, then P(A or B) = 0.",28782,28787,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.24 and 0.51, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.31 and 0.65, then P(A or B) = 0.",28787,28774,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.46 and 0.46, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.48 and 0.18, then P(A or B) = 0.",28774,28784,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.19 and 0.43, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.15 and 0.16, then P(A or B) = 0.",28784,28770,summation,T2_rule
+"If events A and B are disjoint with probabilities 0.46 and 0.33, then P(A or B) = 0.","If events A and B are disjoint with probabilities 0.38 and 0.48, then P(A or B) = 0.",28787,28783,summation,T2_rule
+Summing disjoint chances: 0.28 + 0.29 = 0.,Summing disjoint chances: 0.16 + 0.16 = 0.,28782,28770,summation,T3_simple_sum
+Summing disjoint chances: 0.12 + 0.83 = 0.,Summing disjoint chances: 0.17 + 0.68 = 0.,28774,28783,summation,T3_simple_sum
+Summing disjoint chances: 0.74 + 0.04 = 0.,Summing disjoint chances: 0.44 + 0.44 = 0.,28787,28783,summation,T3_simple_sum
+Summing disjoint chances: 0.59 + 0.24 = 0.,Summing disjoint chances: 0.33 + 0.22 = 0.,28783,28782,summation,T3_simple_sum
+Summing disjoint chances: 0.57 + 0.28 = 0.,Summing disjoint chances: 0.21 + 0.51 = 0.,28783,28787,summation,T3_simple_sum
+Summing disjoint chances: 0.26 + 0.51 = 0.,Summing disjoint chances: 0.15 + 0.79 = 0.,28787,28774,summation,T3_simple_sum
+Summing disjoint chances: 0.66 + 0.02 = 0.,Summing disjoint chances: 0.22 + 0.37 = 0.,28784,28782,summation,T3_simple_sum
+Summing disjoint chances: 0.67 + 0.31 = 0.,Summing disjoint chances: 0.18 + 0.38 = 0.,28774,28782,summation,T3_simple_sum
+Summing disjoint chances: 0.94 + 0.05 = 0.,Summing disjoint chances: 0.34 + 0.11 = 0.,28774,28781,summation,T3_simple_sum
+Summing disjoint chances: 0.33 + 0.55 = 0.,Summing disjoint chances: 0.04 + 0.42 = 0.,28783,28781,summation,T3_simple_sum
+Summing disjoint chances: 0.07 + 0.09 = 0.,Summing disjoint chances: 0.09 + 0.47 = 0.,28740,28782,summation,T3_simple_sum
+Summing disjoint chances: 0.55 + 0.33 = 0.,Summing disjoint chances: 0.44 + 0.55 = 0.,28783,28774,summation,T3_simple_sum
+Summing disjoint chances: 0.53 + 0.25 = 0.,Summing disjoint chances: 0.65 + 0.24 = 0.,28787,28783,summation,T3_simple_sum
+Summing disjoint chances: 0.33 + 0.24 = 0.,Summing disjoint chances: 0.03 + 0.65 = 0.,28782,28784,summation,T3_simple_sum
+Summing disjoint chances: 0.18 + 0.47 = 0.,Summing disjoint chances: 0.54 + 0.17 = 0.,28784,28787,summation,T3_simple_sum
+Summing disjoint chances: 0.21 + 0.51 = 0.,Summing disjoint chances: 0.14 + 0.45 = 0.,28787,28782,summation,T3_simple_sum
+Summing disjoint chances: 0.23 + 0.74 = 0.,Summing disjoint chances: 0.23 + 0.42 = 0.,28774,28784,summation,T3_simple_sum
+Summing disjoint chances: 0.04 + 0.87 = 0.,Summing disjoint chances: 0.49 + 0.32 = 0.,28774,28783,summation,T3_simple_sum
+Summing disjoint chances: 0.52 + 0.02 = 0.,Summing disjoint chances: 0.82 + 0.03 = 0.,28782,28783,summation,T3_simple_sum
+Summing disjoint chances: 0.43 + 0.19 = 0.,Summing disjoint chances: 0.12 + 0.64 = 0.,28784,28787,summation,T3_simple_sum
+Summing disjoint chances: 0.44 + 0.53 = 0.,Summing disjoint chances: 0.52 + 0.04 = 0.,28774,28782,summation,T3_simple_sum
+Summing disjoint chances: 0.44 + 0.43 = 0.,Summing disjoint chances: 0.21 + 0.37 = 0.,28783,28782,summation,T3_simple_sum
+Summing disjoint chances: 0.33 + 0.23 = 0.,Summing disjoint chances: 0.44 + 0.21 = 0.,28782,28784,summation,T3_simple_sum
+Summing disjoint chances: 0.87 + 0.05 = 0.,Summing disjoint chances: 0.15 + 0.47 = 0.,28774,28784,summation,T3_simple_sum
+Summing disjoint chances: 0.84 + 0.04 = 0.,Summing disjoint chances: 0.03 + 0.65 = 0.,28783,28784,summation,T3_simple_sum
+Summing disjoint chances: 0.66 + 0.27 = 0.,Summing disjoint chances: 0.39 + 0.15 = 0.,28774,28782,summation,T3_simple_sum
+Summing disjoint chances: 0.04 + 0.77 = 0.,Summing disjoint chances: 0.05 + 0.43 = 0.,28783,28781,summation,T3_simple_sum
+Summing disjoint chances: 0.37 + 0.61 = 0.,Summing disjoint chances: 0.16 + 0.19 = 0.,28774,28770,summation,T3_simple_sum
+Summing disjoint chances: 0.36 + 0.43 = 0.,Summing disjoint chances: 0.36 + 0.27 = 0.,28787,28784,summation,T3_simple_sum
+Summing disjoint chances: 0.14 + 0.48 = 0.,Summing disjoint chances: 0.59 + 0.24 = 0.,28784,28783,summation,T3_simple_sum
+Summing disjoint chances: 0.26 + 0.25 = 0.,Summing disjoint chances: 0.38 + 0.06 = 0.,28782,28781,summation,T3_simple_sum
+Summing disjoint chances: 0.11 + 0.15 = 0.,Summing disjoint chances: 0.04 + 0.94 = 0.,28750,28774,summation,T3_simple_sum
+Summing disjoint chances: 0.28 + 0.56 = 0.,Summing disjoint chances: 0.43 + 0.03 = 0.,28783,28781,summation,T3_simple_sum
+Summing disjoint chances: 0.01 + 0.41 = 0.,Summing disjoint chances: 0.04 + 0.71 = 0.,28781,28787,summation,T3_simple_sum
+Summing disjoint chances: 0.05 + 0.09 = 0.,Summing disjoint chances: 0.21 + 0.47 = 0.,28740,28784,summation,T3_simple_sum
+Summing disjoint chances: 0.05 + 0.72 = 0.,Summing disjoint chances: 0.16 + 0.71 = 0.,28787,28783,summation,T3_simple_sum
+Summing disjoint chances: 0.21 + 0.64 = 0.,Summing disjoint chances: 0.43 + 0.03 = 0.,28783,28781,summation,T3_simple_sum
+Summing disjoint chances: 0.25 + 0.17 = 0.,Summing disjoint chances: 0.77 + 0.04 = 0.,28781,28783,summation,T3_simple_sum
+Summing disjoint chances: 0.71 + 0.15 = 0.,Summing disjoint chances: 0.59 + 0.34 = 0.,28783,28774,summation,T3_simple_sum
+Summing disjoint chances: 0.24 + 0.09 = 0.,Summing disjoint chances: 0.32 + 0.37 = 0.,28770,28784,summation,T3_simple_sum
+Summing disjoint chances: 0.11 + 0.15 = 0.,Summing disjoint chances: 0.16 + 0.19 = 0.,28750,28770,summation,T3_simple_sum
+Summing disjoint chances: 0.18 + 0.16 = 0.,Summing disjoint chances: 0.43 + 0.16 = 0.,28770,28782,summation,T3_simple_sum
+Summing disjoint chances: 0.61 + 0.28 = 0.,Summing disjoint chances: 0.38 + 0.03 = 0.,28783,28781,summation,T3_simple_sum
+Summing disjoint chances: 0.27 + 0.66 = 0.,Summing disjoint chances: 0.82 + 0.02 = 0.,28774,28783,summation,T3_simple_sum
+Summing disjoint chances: 0.21 + 0.36 = 0.,Summing disjoint chances: 0.04 + 0.84 = 0.,28782,28783,summation,T3_simple_sum
+Summing disjoint chances: 0.62 + 0.29 = 0.,Summing disjoint chances: 0.13 + 0.68 = 0.,28774,28783,summation,T3_simple_sum
+Summing disjoint chances: 0.54 + 0.19 = 0.,Summing disjoint chances: 0.13 + 0.44 = 0.,28787,28782,summation,T3_simple_sum
+Summing disjoint chances: 0.65 + 0.07 = 0.,Summing disjoint chances: 0.49 + 0.05 = 0.,28787,28782,summation,T3_simple_sum
+Summing disjoint chances: 0.28 + 0.28 = 0.,Summing disjoint chances: 0.39 + 0.29 = 0.,28782,28784,summation,T3_simple_sum
+Summing disjoint chances: 0.14 + 0.72 = 0.,Summing disjoint chances: 0.23 + 0.46 = 0.,28783,28784,summation,T3_simple_sum
+Summing disjoint chances: 0.66 + 0.09 = 0.,Summing disjoint chances: 0.58 + 0.25 = 0.,28787,28783,summation,T3_simple_sum
+Summing disjoint chances: 0.21 + 0.02 = 0.,Summing disjoint chances: 0.28 + 0.35 = 0.,28750,28784,summation,T3_simple_sum
+Summing disjoint chances: 0.12 + 0.29 = 0.,Summing disjoint chances: 0.11 + 0.14 = 0.,28781,28750,summation,T3_simple_sum
+Summing disjoint chances: 0.58 + 0.25 = 0.,Summing disjoint chances: 0.49 + 0.42 = 0.,28783,28774,summation,T3_simple_sum
+Summing disjoint chances: 0.13 + 0.65 = 0.,Summing disjoint chances: 0.26 + 0.25 = 0.,28787,28782,summation,T3_simple_sum
+Summing disjoint chances: 0.41 + 0.48 = 0.,Summing disjoint chances: 0.16 + 0.56 = 0.,28783,28787,summation,T3_simple_sum
+Summing disjoint chances: 0.32 + 0.49 = 0.,Summing disjoint chances: 0.03 + 0.66 = 0.,28783,28784,summation,T3_simple_sum
+Summing disjoint chances: 0.83 + 0.12 = 0.,Summing disjoint chances: 0.26 + 0.01 = 0.,28774,28750,summation,T3_simple_sum
+Summing disjoint chances: 0.53 + 0.02 = 0.,Summing disjoint chances: 0.07 + 0.74 = 0.,28782,28783,summation,T3_simple_sum
+Summing disjoint chances: 0.56 + 0.23 = 0.,Summing disjoint chances: 0.27 + 0.41 = 0.,28787,28784,summation,T3_simple_sum
+Summing disjoint chances: 0.01 + 0.12 = 0.,Summing disjoint chances: 0.43 + 0.39 = 0.,28740,28783,summation,T3_simple_sum
+Summing disjoint chances: 0.33 + 0.43 = 0.,Summing disjoint chances: 0.44 + 0.55 = 0.,28787,28774,summation,T3_simple_sum
+Summing disjoint chances: 0.33 + 0.04 = 0.,Summing disjoint chances: 0.77 + 0.08 = 0.,28770,28783,summation,T3_simple_sum
+Summing disjoint chances: 0.77 + 0.04 = 0.,Summing disjoint chances: 0.66 + 0.31 = 0.,28783,28774,summation,T3_simple_sum
+Summing disjoint chances: 0.57 + 0.39 = 0.,Summing disjoint chances: 0.68 + 0.17 = 0.,28774,28783,summation,T3_simple_sum
+Summing disjoint chances: 0.03 + 0.43 = 0.,Summing disjoint chances: 0.39 + 0.47 = 0.,28781,28783,summation,T3_simple_sum
+Summing disjoint chances: 0.26 + 0.25 = 0.,Summing disjoint chances: 0.71 + 0.01 = 0.,28782,28787,summation,T3_simple_sum
+Summing disjoint chances: 0.14 + 0.18 = 0.,Summing disjoint chances: 0.11 + 0.57 = 0.,28770,28784,summation,T3_simple_sum
+Summing disjoint chances: 0.85 + 0.08 = 0.,Summing disjoint chances: 0.25 + 0.51 = 0.,28774,28787,summation,T3_simple_sum
+Summing disjoint chances: 0.84 + 0.12 = 0.,Summing disjoint chances: 0.03 + 0.66 = 0.,28774,28784,summation,T3_simple_sum
+Summing disjoint chances: 0.49 + 0.03 = 0.,Summing disjoint chances: 0.45 + 0.42 = 0.,28782,28783,summation,T3_simple_sum
+Summing disjoint chances: 0.45 + 0.21 = 0.,Summing disjoint chances: 0.03 + 0.71 = 0.,28784,28787,summation,T3_simple_sum
+Summing disjoint chances: 0.46 + 0.08 = 0.,Summing disjoint chances: 0.64 + 0.12 = 0.,28782,28787,summation,T3_simple_sum
+Summing disjoint chances: 0.55 + 0.13 = 0.,Summing disjoint chances: 0.42 + 0.34 = 0.,28784,28787,summation,T3_simple_sum
+Summing disjoint chances: 0.11 + 0.84 = 0.,Summing disjoint chances: 0.25 + 0.22 = 0.,28774,28781,summation,T3_simple_sum
+Summing disjoint chances: 0.33 + 0.04 = 0.,Summing disjoint chances: 0.26 + 0.01 = 0.,28770,28750,summation,T3_simple_sum
+Summing disjoint chances: 0.62 + 0.29 = 0.,Summing disjoint chances: 0.32 + 0.37 = 0.,28774,28784,summation,T3_simple_sum
+Summing disjoint chances: 0.67 + 0.07 = 0.,Summing disjoint chances: 0.51 + 0.31 = 0.,28787,28783,summation,T3_simple_sum
+Summing disjoint chances: 0.25 + 0.38 = 0.,Summing disjoint chances: 0.23 + 0.56 = 0.,28784,28787,summation,T3_simple_sum
+Summing disjoint chances: 0.18 + 0.37 = 0.,Summing disjoint chances: 0.25 + 0.38 = 0.,28782,28784,summation,T3_simple_sum
+Summing disjoint chances: 0.29 + 0.39 = 0.,Summing disjoint chances: 0.48 + 0.31 = 0.,28784,28787,summation,T3_simple_sum
+Summing disjoint chances: 0.38 + 0.18 = 0.,Summing disjoint chances: 0.32 + 0.64 = 0.,28782,28774,summation,T3_simple_sum
+Summing disjoint chances: 0.18 + 0.58 = 0.,Summing disjoint chances: 0.15 + 0.11 = 0.,28787,28750,summation,T3_simple_sum
+Summing disjoint chances: 0.13 + 0.18 = 0.,Summing disjoint chances: 0.24 + 0.59 = 0.,28770,28783,summation,T3_simple_sum
+Summing disjoint chances: 0.48 + 0.18 = 0.,Summing disjoint chances: 0.12 + 0.84 = 0.,28784,28774,summation,T3_simple_sum
+Summing disjoint chances: 0.07 + 0.04 = 0.,Summing disjoint chances: 0.68 + 0.26 = 0.,28740,28774,summation,T3_simple_sum
+Summing disjoint chances: 0.18 + 0.38 = 0.,Summing disjoint chances: 0.62 + 0.17 = 0.,28782,28787,summation,T3_simple_sum
+Summing disjoint chances: 0.02 + 0.77 = 0.,Summing disjoint chances: 0.39 + 0.43 = 0.,28787,28783,summation,T3_simple_sum
+Summing disjoint chances: 0.18 + 0.43 = 0.,Summing disjoint chances: 0.65 + 0.14 = 0.,28784,28787,summation,T3_simple_sum
+Summing disjoint chances: 0.29 + 0.03 = 0.,Summing disjoint chances: 0.18 + 0.27 = 0.,28770,28781,summation,T3_simple_sum
+Summing disjoint chances: 0.76 + 0.12 = 0.,Summing disjoint chances: 0.11 + 0.84 = 0.,28783,28774,summation,T3_simple_sum
+Summing disjoint chances: 0.42 + 0.31 = 0.,Summing disjoint chances: 0.29 + 0.12 = 0.,28787,28781,summation,T3_simple_sum
+Summing disjoint chances: 0.66 + 0.03 = 0.,Summing disjoint chances: 0.41 + 0.48 = 0.,28784,28783,summation,T3_simple_sum
+Summing disjoint chances: 0.18 + 0.03 = 0.,Summing disjoint chances: 0.14 + 0.68 = 0.,28750,28783,summation,T3_simple_sum
+Summing disjoint chances: 0.45 + 0.38 = 0.,Summing disjoint chances: 0.13 + 0.16 = 0.,28783,28750,summation,T3_simple_sum
+Summing disjoint chances: 0.55 + 0.11 = 0.,Summing disjoint chances: 0.14 + 0.45 = 0.,28784,28782,summation,T3_simple_sum
+Summing disjoint chances: 0.15 + 0.07 = 0.,Summing disjoint chances: 0.13 + 0.84 = 0.,28750,28774,summation,T3_simple_sum
+Summing disjoint chances: 0.13 + 0.28 = 0.,Summing disjoint chances: 0.43 + 0.54 = 0.,28781,28774,summation,T3_simple_sum
+Summing disjoint chances: 0.49 + 0.17 = 0.,Summing disjoint chances: 0.11 + 0.46 = 0.,28784,28782,summation,T3_simple_sum
+Summing disjoint chances: 0.77 + 0.08 = 0.,Summing disjoint chances: 0.06 + 0.13 = 0.,28783,28740,summation,T3_simple_sum
