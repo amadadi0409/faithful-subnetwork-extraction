@@ -1,0 +1,5 @@
+model,task,k_requested,edges_after_prune,nodes_after_prune,total_real_edges,pct_of_edges_after_prune,val_recovery,reached_target
+Mistral-7B-v0.1,comparison,47786,47470,728,1592881,2.980134736995419,0.8693805932998657,True
+Mistral-7B-v0.1,logic,15928,15745,713,1592881,0.9884605315776884,0.8693205714225769,True
+Mistral-7B-v0.1,complement,1592,1500,162,1592881,0.0941689931639589,0.8596805930137634,True
+Mistral-7B-v0.1,summation,7964,7910,580,1592881,0.4965844906179432,0.9418292045593262,True

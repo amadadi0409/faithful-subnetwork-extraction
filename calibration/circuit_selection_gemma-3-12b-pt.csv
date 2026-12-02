@@ -1,0 +1,5 @@
+model,task,k_requested,edges_after_prune,nodes_after_prune,total_real_edges,pct_of_edges_after_prune,val_recovery,reached_target
+gemma-3-12b-pt,comparison,179276,179276,697,943561,18.999937470921328,0.8753576874732971,True
+gemma-3-12b-pt,logic,103791,103791,577,943561,10.999924753142617,0.8536818623542786,True
+gemma-3-12b-pt,complement,18871,18381,352,943561,1.948045754328549,0.9269731640815735,True
+gemma-3-12b-pt,summation,18871,18625,350,943561,1.9739052377111814,0.9365528225898743,True
